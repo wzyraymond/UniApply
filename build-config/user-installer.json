@@ -1,0 +1,49 @@
+{
+  "appId": "com.local.uniapply",
+  "productName": "UniApply",
+  "executableName": "UniApply",
+  "compression": "maximum",
+  "asar": true,
+  "directories": {
+    "output": "C:/Temp/UniApplyInstallerBuild/user-release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "icon": "build/icon.ico",
+    "signAndEditExecutable": false,
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "allowElevation": true,
+    "perMachine": false,
+    "unicode": true,
+    "displayLanguageSelector": false,
+    "installerLanguages": [
+      "zh_CN"
+    ],
+    "language": "2052",
+    "license": "build/license.txt",
+    "include": "build/installer.nsh",
+    "script": "build/installer.nsi",
+    "installerIcon": "build/icon.ico",
+    "uninstallerIcon": "build/icon.ico",
+    "installerHeader": "build/installerHeader.bmp",
+    "installerSidebar": "build/installerSidebar.bmp",
+    "artifactName": "UniApply-User-Installer.exe",
+    "uninstallDisplayName": "UniApply"
+  }
+}

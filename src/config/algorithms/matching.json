@@ -1,0 +1,53 @@
+{
+  "levelScores": [35, 55, 70, 84, 94],
+  "studentScoreWeights": {
+    "academic": 0.45,
+    "background": 0.35,
+    "majorFit": 0.2
+  },
+  "academicComponentWeights": {
+    "gpa": 0.25,
+    "english": 0.25,
+    "standardized": 0.2,
+    "courseRigor": 0.02
+  },
+  "backgroundComponentWeights": {
+    "activity": 0.15,
+    "award": 0.12,
+    "research": 0.08
+  },
+  "penaltyMultipliers": {
+    "difficultyGap": 0.8,
+    "country": 1.2,
+    "climate": 0.5,
+    "budget": 1.0,
+    "safety": 0.5
+  },
+  "penaltyScales": {
+    "climateDistanceStep": 8,
+    "budgetOverRatioToPenalty": 30,
+    "budgetPenaltyMax": 30,
+    "countryPenaltyGlobal": 10,
+    "countryPenaltyLocal": 14,
+    "safetyBaseTarget": 50,
+    "safetyPriorityFactor": 0.45,
+    "safetyGapDivisor": 3,
+    "safetyPenaltyMax": 15
+  },
+  "bandDifficultyOffsets": {
+    "safetyMax": -8,
+    "matchMax": 4,
+    "reachMax": 10
+  },
+  "bandRankingLift": {
+    "top10": 4,
+    "top30": 3,
+    "top50": 2,
+    "top100": 1
+  },
+  "bandThresholds": {
+    "safetyMin": 88,
+    "matchMin": 73,
+    "reachMin": 55
+  }
+}

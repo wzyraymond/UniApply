@@ -1,0 +1,4416 @@
+{
+  "generatedAt": "2026-04-08T10:45:48.360Z",
+  "cities": {
+    "cambridge|united states": {
+      "qid": "Q49111",
+      "cityZh": "剑桥",
+      "cityPopulation": 118403,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies"
+      ]
+    },
+    "stanford|united states": {
+      "qid": "Q99",
+      "cityZh": "加利福尼亚州",
+      "cityPopulation": 39538223,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Nvidia"
+      ]
+    },
+    "oxford|united kingdom": {
+      "qid": "Q34217",
+      "cityZh": "牛津",
+      "cityPopulation": 147500,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Morris Motors",
+        "Oxford BioLabs",
+        "Solid State Logic"
+      ]
+    },
+    "cambridge|united kingdom": {
+      "qid": "Q23112",
+      "cityZh": "剑桥郡",
+      "cityPopulation": 859830,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Creightons",
+        "Pico Technology"
+      ]
+    },
+    "berkeley|united states": {
+      "qid": "Q484678",
+      "cityZh": "伯克利",
+      "cityPopulation": 124321,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Berkeley Repertory Theatre"
+      ]
+    },
+    "london|united kingdom": {
+      "qid": "Q150120",
+      "cityZh": "布卢姆茨伯里",
+      "cityPopulation": 10892,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Treadwell's Bookshop"
+      ]
+    },
+    "seattle|united states": {
+      "qid": "Q5083",
+      "cityZh": "西雅图",
+      "cityPopulation": 737015,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Amazon"
+      ]
+    },
+    "new haven|united states": {
+      "qid": "Q49145",
+      "cityZh": "纽黑文",
+      "cityPopulation": 134023,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Yale University",
+        "New York, New Haven and Hartford Railroad",
+        "Achievement First"
+      ]
+    },
+    "new york city|united states": {
+      "qid": "Q11299",
+      "cityZh": "曼哈顿",
+      "cityPopulation": 1694251,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Consolidated Edison"
+      ]
+    },
+    "beijing|china": {
+      "qid": "Q956",
+      "cityZh": "北京市",
+      "cityPopulation": 21893095,
+      "cityIndustries": [
+        "automotive",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Sinopec",
+        "China South Industries Group",
+        "Foton Motor"
+      ]
+    },
+    "los angeles|united states": {
+      "qid": "Q65",
+      "cityZh": "洛杉矶",
+      "cityPopulation": 3898747,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "baltimore|united states": {
+      "qid": "Q5092",
+      "cityZh": "巴尔的摩",
+      "cityPopulation": 585708,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "T. Rowe Price"
+      ]
+    },
+    "philadelphia|united states": {
+      "qid": "Q1345",
+      "cityZh": "费城",
+      "cityPopulation": 1603797,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "ithaca|united states": {
+      "qid": "Q217346",
+      "cityZh": "伊萨卡",
+      "cityPopulation": 32108,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Animusic",
+        "Mohawk Airlines",
+        "GrammaTech"
+      ]
+    },
+    "princeton|united states": {
+      "qid": "Q138518",
+      "cityZh": "普林斯顿",
+      "cityPopulation": 30681,
+      "cityIndustries": [],
+      "localCompanies": [
+        "NRG Energy"
+      ]
+    },
+    "san francisco|united states": {
+      "qid": "Q62",
+      "cityZh": "旧金山",
+      "cityPopulation": 808988,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Wells Fargo"
+      ]
+    },
+    "toronto|canada": {
+      "qid": "Q172",
+      "cityZh": "多伦多",
+      "cityPopulation": 2794356,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Thomson Reuters",
+        "Kirkland Lake Gold",
+        "COPPER MOUNTAIN MINING CORPORATION"
+      ]
+    },
+    "singapore|singapore": {
+      "qid": "Q334",
+      "cityZh": "新加坡",
+      "cityPopulation": 5866139,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Trafigura",
+        "Kenon Holdings Ltd"
+      ]
+    },
+    "la jolla|united states": {
+      "qid": "Q840668",
+      "cityZh": "拉霍亚",
+      "cityPopulation": 42808,
+      "cityIndustries": [
+        "biotech",
+        "electronics",
+        "software",
+        "media"
+      ],
+      "localCompanies": [
+        "Altium Limited",
+        "WildStorm",
+        "Synthetic Genomics"
+      ]
+    },
+    "ann arbor|united states": {
+      "qid": "Q485172",
+      "cityZh": "安阿伯",
+      "cityPopulation": 123851,
+      "cityIndustries": [
+        "logistics",
+        "retail"
+      ],
+      "localCompanies": [
+        "Humane Society of Huron Valley",
+        "Borders Group",
+        "Con-way"
+      ]
+    },
+    "pasadena|united states": {
+      "qid": "Q485176",
+      "cityZh": "帕萨迪纳",
+      "cityPopulation": 138699,
+      "cityIndustries": [
+        "software",
+        "finance",
+        "media"
+      ],
+      "localCompanies": [
+        "OneWest Bank",
+        "Phoenix Technologies",
+        "EarthLink"
+      ]
+    },
+    "evanston|united states": {
+      "qid": "Q462799",
+      "cityZh": "埃文斯顿",
+      "cityPopulation": 78110,
+      "cityIndustries": [
+        "finance",
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Magnetar Capital",
+        "Nabih's Inc.",
+        "Rapleaf"
+      ]
+    },
+    "chicago|united states": {
+      "qid": "Q1297",
+      "cityZh": "芝加哥",
+      "cityPopulation": 2746388,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Boeing"
+      ]
+    },
+    "durham|united states": {
+      "qid": "Q49229",
+      "cityZh": "达勒姆",
+      "cityPopulation": 283506,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Wolfspeed",
+        "Self-Help Credit Union",
+        "National Press Photographers Association"
+      ]
+    },
+    "sydney|australia": {
+      "qid": "Q3224",
+      "cityZh": "新南威尔士州",
+      "cityPopulation": 8545100,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Australian Pharmaceutical Industries",
+        "Atn LLC",
+        "Dick Smith"
+      ]
+    },
+    "parkville|australia": {
+      "qid": "Q3141",
+      "cityZh": "墨尔本",
+      "cityPopulation": 5350705,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "CSL Limited"
+      ]
+    },
+    "st louis|united states": {
+      "qid": "Q38022",
+      "cityZh": "圣路易斯",
+      "cityPopulation": 301578,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Centene Corporation"
+      ]
+    },
+    "amsterdam|netherlands": {
+      "qid": "Q9899",
+      "cityZh": "阿姆斯特丹",
+      "cityPopulation": 917923,
+      "cityIndustries": [],
+      "localCompanies": [
+        "AEB Amsterdam",
+        "Nederlandsche Suikerraffinaderij",
+        "Q14405459"
+      ]
+    },
+    "kensington|australia": {
+      "qid": "Q3224",
+      "cityZh": "新南威尔士州",
+      "cityPopulation": 8545100,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Australian Pharmaceutical Industries",
+        "Atn LLC",
+        "Dick Smith"
+      ]
+    },
+    "zurich|switzerland": {
+      "qid": "Q72",
+      "cityZh": "苏黎世",
+      "cityPopulation": 452421,
+      "cityIndustries": [
+        "finance",
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Zurich Insurance Group",
+        "ABB Group",
+        "Amcor"
+      ]
+    },
+    "shatin|hong kong": {
+      "qid": "Q15019",
+      "cityZh": "沙田区",
+      "cityPopulation": 684800,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "A.S. Watson Group",
+        "Solomon Systech",
+        "Athenex (China)"
+      ]
+    },
+    "clayton|australia": {
+      "qid": "Q3141",
+      "cityZh": "墨尔本",
+      "cityPopulation": 5350705,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "CSL Limited"
+      ]
+    },
+    "edinburgh|united kingdom": {
+      "qid": "Q2379199",
+      "cityZh": "爱丁堡市议会",
+      "cityPopulation": 524930,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q94893"
+      ]
+    },
+    "vancouver|canada": {
+      "qid": "Q24639",
+      "cityZh": "温哥华",
+      "cityPopulation": 662248,
+      "cityIndustries": [],
+      "localCompanies": [
+        "SSR Mining",
+        "NexGen Energy",
+        "CounterPath Corporation"
+      ]
+    },
+    "copenhagen|denmark": {
+      "qid": "Q504125",
+      "cityZh": "哥本哈根市镇",
+      "cityPopulation": 633021,
+      "cityIndustries": [],
+      "localCompanies": [
+        "The Royal Academy of Fine Arts, The Academy Council",
+        "Fotografisk Center",
+        "E-Boks"
+      ]
+    },
+    "brisbane|australia": {
+      "qid": "Q34932",
+      "cityZh": "布里斯班",
+      "cityPopulation": 2706966,
+      "cityIndustries": [
+        "finance",
+        "logistics",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Suncorp Group",
+        "ALS Limited",
+        "Aurizon"
+      ]
+    },
+    "pok fu lam|hong kong": {
+      "qid": "Q312485",
+      "cityZh": "中西区",
+      "cityPopulation": 236000,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "hangzhou|china": {
+      "qid": "Q4970",
+      "cityZh": "杭州市",
+      "cityPopulation": 11936010,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Wanxiang",
+        "Geely Auto",
+        "Nongfu Spring"
+      ]
+    },
+    "shanghai|china": {
+      "qid": "Q8686",
+      "cityZh": "上海市",
+      "cityPopulation": 24870895,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "SAIC Motor",
+        "Greenland Holdings Corp., Ltd."
+      ]
+    },
+    "berlin|germany": {
+      "qid": "Q148499",
+      "cityZh": "勃兰登堡侯爵",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "paris|france": {
+      "qid": "Q90",
+      "cityZh": "巴黎",
+      "cityPopulation": 2103778,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Hermès"
+      ]
+    },
+    "utrecht|netherlands": {
+      "qid": "Q803",
+      "cityZh": "乌得勒支",
+      "cityPopulation": 359370,
+      "cityIndustries": [
+        "logistics",
+        "finance"
+      ],
+      "localCompanies": [
+        "Nederlandse Spoorwegen",
+        "Rabobank"
+      ]
+    },
+    "leuven|belgium": {
+      "qid": "Q118958",
+      "cityZh": "鲁汶",
+      "cityPopulation": 101032,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "AVEVE",
+        "Interuniversity Microelectronics Centre",
+        "Q1798214"
+      ]
+    },
+    "chapel hill|united states": {
+      "qid": "Q507957",
+      "cityZh": "奥兰治县",
+      "cityPopulation": 148696,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "stockholm|sweden": {
+      "qid": "Q109010",
+      "cityZh": "索尔纳市镇",
+      "cityPopulation": 86441,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Coop",
+        "Coop B&S",
+        "EuroMaint"
+      ]
+    },
+    "pittsburgh|united states": {
+      "qid": "Q1342",
+      "cityZh": "匹兹堡",
+      "cityPopulation": 302971,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Kraft Heinz"
+      ]
+    },
+    "kowloon|hong kong": {
+      "qid": "Q8646",
+      "cityZh": "香港",
+      "cityPopulation": 7413070,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "CITIC Limited",
+        "China Hongqiao",
+        "CNOOC Limited"
+      ]
+    },
+    "leiden|netherlands": {
+      "qid": "Q43631",
+      "cityZh": "莱顿",
+      "cityPopulation": 124093,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Airbus SE"
+      ]
+    },
+    "munich|germany": {
+      "qid": "Q10562",
+      "cityZh": "上巴伐利亚行政区",
+      "cityPopulation": 4588944,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "heidelberg|germany": {
+      "qid": "Q8165",
+      "cityZh": "卡尔斯鲁厄行政区",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "montreal|canada": {
+      "qid": "Q340",
+      "cityZh": "蒙特利尔",
+      "cityPopulation": 1895211,
+      "cityIndustries": [
+        "logistics",
+        "electronics"
+      ],
+      "localCompanies": [
+        "WSP Global",
+        "Cogeco",
+        "CHAMPION IRON LIMITED"
+      ]
+    },
+    "glasgow|united kingdom": {
+      "qid": "Q55934339",
+      "cityZh": "格拉斯哥城",
+      "cityPopulation": 633120,
+      "cityIndustries": [],
+      "localCompanies": [
+        "MC Metals",
+        "Saracen Foundry",
+        "Bellrock Technology (United Kingdom)"
+      ]
+    },
+    "austin|united states": {
+      "qid": "Q490450",
+      "cityZh": "毛尔县",
+      "cityPopulation": 40029,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "columbus|united states": {
+      "qid": "Q16567",
+      "cityZh": "哥伦布",
+      "cityPopulation": 905748,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Columbus Museum of Art"
+      ]
+    },
+    "nashville|united states": {
+      "qid": "Q23197",
+      "cityZh": "纳什维尔",
+      "cityPopulation": 689447,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "HCA Corporation"
+      ]
+    },
+    "manchester|united kingdom": {
+      "qid": "Q18125",
+      "cityZh": "曼彻斯特",
+      "cityPopulation": 547627,
+      "cityIndustries": [],
+      "localCompanies": [
+        "City Football Group",
+        "Manchester United plc",
+        "Mines Advisory Group"
+      ]
+    },
+    "atlanta|united states": {
+      "qid": "Q23556",
+      "cityZh": "亚特兰大",
+      "cityPopulation": 498715,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Delta Air Lines"
+      ]
+    },
+    "hefei|china": {
+      "qid": "Q185684",
+      "cityZh": "合肥市",
+      "cityPopulation": 9369881,
+      "cityIndustries": [
+        "automotive",
+        "software"
+      ],
+      "localCompanies": [
+        "Nio Inc.",
+        "Ankai",
+        "JAC Group"
+      ]
+    },
+    "college park|united states": {
+      "qid": "Q1428",
+      "cityZh": "佐治亚州",
+      "cityPopulation": 10711908,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Q491516",
+        "Charleston and Western Carolina Railway",
+        "Albany and Northern Railway"
+      ]
+    },
+    "minneapolis|united states": {
+      "qid": "Q36091",
+      "cityZh": "明尼阿波利斯",
+      "cityPopulation": 429954,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "U.S. Bancorp",
+        "Sezzle"
+      ]
+    },
+    "madison|united states": {
+      "qid": "Q43788",
+      "cityZh": "麦迪逊",
+      "cityPopulation": 269840,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Credit Union National Association Mutual Group (United States)",
+        "ioGenetics (United States)",
+        "Learning Multi Systems (United States)"
+      ]
+    },
+    "groningen|netherlands": {
+      "qid": "Q892526",
+      "cityZh": "格罗宁根行政区",
+      "cityPopulation": 233273,
+      "cityIndustries": [],
+      "localCompanies": [
+        "De Zwarte Hond",
+        "Gas Transport Services",
+        "Q138847687"
+      ]
+    },
+    "rotterdam|netherlands": {
+      "qid": "Q2680952",
+      "cityZh": "鹿特丹政府",
+      "cityPopulation": 655468,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Aluchemie",
+        "Theater Zuidplein",
+        "Rnul Interactive"
+      ]
+    },
+    "saint aubin|france": {
+      "qid": "Q372281",
+      "cityZh": "奥赛",
+      "cityPopulation": 16498,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Vocapia Research",
+        "R2E",
+        "Theranexus (France)"
+      ]
+    },
+    "barcelona|spain": {
+      "qid": "Q1492",
+      "cityZh": "巴塞罗那",
+      "cityPopulation": 1731649,
+      "cityIndustries": [
+        "retail",
+        "energy"
+      ],
+      "localCompanies": [
+        "Caixa d'Enginyers",
+        "Cobega Group",
+        "Caprabo"
+      ]
+    },
+    "ultimo|australia": {
+      "qid": "Q3224",
+      "cityZh": "新南威尔士州",
+      "cityPopulation": 8545100,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Australian Pharmaceutical Industries",
+        "Atn LLC",
+        "Dick Smith"
+      ]
+    },
+    "tokyo|japan": {
+      "qid": "Q3108376",
+      "cityZh": "本鄉",
+      "cityPopulation": 20670,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "TwitCasting",
+        "Inpakuto Shuppankai",
+        "Community Network"
+      ]
+    },
+    "guangzhou|china": {
+      "qid": "Q16572",
+      "cityZh": "广州市",
+      "cityPopulation": 18676605,
+      "cityIndustries": [
+        "automotive",
+        "retail"
+      ],
+      "localCompanies": [
+        "Guangzhou Automobile Industry Group",
+        "XPeng",
+        "GAC Group"
+      ]
+    },
+    "canberra|australia": {
+      "qid": "Q3114",
+      "cityZh": "堪培拉",
+      "cityPopulation": 473855,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Australian National University",
+        "National Australia Day Council"
+      ]
+    },
+    "boston|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "lausanne|switzerland": {
+      "qid": "Q11911",
+      "cityZh": "伯恩州",
+      "cityPopulation": 1063533,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q1555264"
+      ]
+    },
+    "nanjing|china": {
+      "qid": "Q16666",
+      "cityZh": "南京市",
+      "cityPopulation": 9314685,
+      "cityIndustries": [
+        "automotive",
+        "retail"
+      ],
+      "localCompanies": [
+        "Suning.com",
+        "ET Solar",
+        "Nanjing Fiat Automobile"
+      ]
+    },
+    "wuhan|china": {
+      "qid": "Q11746",
+      "cityZh": "武汉市",
+      "cityPopulation": 12447718,
+      "cityIndustries": [
+        "automotive",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Dongfeng Motor Corporation",
+        "China Three Gorges Corporation",
+        "Dongfeng Stellantis"
+      ]
+    },
+    "university park|united states": {
+      "qid": "Q1187041",
+      "cityZh": "斯泰特科利奇",
+      "cityPopulation": 40501,
+      "cityIndustries": [],
+      "localCompanies": [
+        "AccuWeather",
+        "HRB Systems",
+        "KCF Technologies"
+      ]
+    },
+    "santa barbara|united states": {
+      "qid": "Q108106",
+      "cityZh": "圣巴巴拉县",
+      "cityPopulation": 448229,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "birmingham|united kingdom": {
+      "qid": "Q2256",
+      "cityZh": "伯明翰",
+      "cityPopulation": 1137100,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "GKN Aerospace",
+        "Abingdon Motorcycles",
+        "Accles-Turrell"
+      ]
+    },
+    "davis|united states": {
+      "qid": "Q668546",
+      "cityZh": "戴维斯",
+      "cityPopulation": 66850,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Freedom from Hunger",
+        "Rabbit Semiconductor",
+        "Blue Oak Energy"
+      ]
+    },
+    "irvine|united states": {
+      "qid": "Q49219",
+      "cityZh": "欧文",
+      "cityPopulation": 307670,
+      "cityIndustries": [
+        "electronics",
+        "software"
+      ],
+      "localCompanies": [
+        "Broadcom",
+        "TRI Pointe Group",
+        "Reality Labs"
+      ]
+    },
+    "crawley|australia": {
+      "qid": "Q1855330",
+      "cityZh": "珀斯城",
+      "cityPopulation": 28463,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "adelaide|australia": {
+      "qid": "Q35715",
+      "cityZh": "南澳大利亚州",
+      "cityPopulation": 1891700,
+      "cityIndustries": [
+        "finance",
+        "software"
+      ],
+      "localCompanies": [
+        "Cibo Espresso",
+        "Beyond Bank",
+        "FieldCraft"
+      ]
+    },
+    "oslo|norway": {
+      "qid": "Q585",
+      "cityZh": "奥斯陆",
+      "cityPopulation": 717710,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Veidekke",
+        "NorgesGruppen",
+        "Coop Norge SA"
+      ]
+    },
+    "hong kong|hong kong": {
+      "qid": "Q148",
+      "cityZh": "中华人民共和国",
+      "cityPopulation": 1442965000,
+      "cityIndustries": [
+        "automotive",
+        "electronics",
+        "finance",
+        "media"
+      ],
+      "localCompanies": [
+        "EHang",
+        "Shanghai Airlines Cargo",
+        "Feiyue"
+      ]
+    },
+    "jeddah|saudi arabia": {
+      "qid": "Q374365",
+      "cityZh": "吉达",
+      "cityPopulation": 4697000,
+      "cityIndustries": [
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Bupa Arabia",
+        "Savola Group"
+      ]
+    },
+    "dallas|united states": {
+      "qid": "Q111168",
+      "cityZh": "达拉斯县",
+      "cityPopulation": 2613539,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "bristol|united kingdom": {
+      "qid": "Q21693433",
+      "cityZh": null,
+      "cityPopulation": 479024,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Garment Quarter",
+        "Aptcore (United Kingdom)",
+        "Clean Energy Prospector (United Kingdom)"
+      ]
+    },
+    "gent|belgium": {
+      "qid": "Q1296",
+      "cityZh": "根特",
+      "cityPopulation": 272657,
+      "cityIndustries": [
+        "automotive",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Argenx",
+        "Volvo Cars gent",
+        "Tale of Tales"
+      ]
+    },
+    "boulder|united states": {
+      "qid": "Q192517",
+      "cityZh": "博尔德",
+      "cityPopulation": 108250,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Ball Aerospace & Technologies",
+        "Spyder",
+        "Backflip Studios"
+      ]
+    },
+    "changsha|china": {
+      "qid": "Q174091",
+      "cityZh": "长沙市",
+      "cityPopulation": 10047914,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive",
+        "media"
+      ],
+      "localCompanies": [
+        "Broad Group",
+        "Changfeng Motor",
+        "GAC Fiat Chrysler"
+      ]
+    },
+    "gainesville|united states": {
+      "qid": "Q487999",
+      "cityZh": "盖恩斯维尔",
+      "cityPopulation": 141085,
+      "cityIndustries": [
+        "biotech",
+        "software"
+      ],
+      "localCompanies": [
+        "Artificial Studios",
+        "Sumtotal Systems",
+        "CPAConnect"
+      ]
+    },
+    "champaign|united states": {
+      "qid": "Q577964",
+      "cityZh": "尚佩恩",
+      "cityPopulation": 88302,
+      "cityIndustries": [
+        "software",
+        "biotech",
+        "consulting"
+      ],
+      "localCompanies": [
+        "Wolfram Research",
+        "Q1458317",
+        "Spyglass"
+      ]
+    },
+    "thuwal|saudi arabia": {
+      "qid": "Q234167",
+      "cityZh": "麦加省",
+      "cityPopulation": 8557766,
+      "cityIndustries": [],
+      "localCompanies": [
+        "First City for Information Technology"
+      ]
+    },
+    "helsinki|finland": {
+      "qid": "Q38511",
+      "cityZh": "图尔库",
+      "cityPopulation": 206420,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q137188333",
+        "SeaWind Line",
+        "Wingo xprs"
+      ]
+    },
+    "bern|switzerland": {
+      "qid": "Q70",
+      "cityZh": "伯尔尼",
+      "cityPopulation": 146455,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Intersport"
+      ]
+    },
+    "tucson|united states": {
+      "qid": "Q18575",
+      "cityZh": "图森",
+      "cityPopulation": 542629,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Sky Island Alliance (United States)",
+        "Borderlands Theater"
+      ]
+    },
+    "wageningen|netherlands": {
+      "qid": "Q1305",
+      "cityZh": "瓦赫宁恩",
+      "cityPopulation": 39635,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Maritime Research Institute Netherlands",
+        "Menzis",
+        "Wageningen Academic Publishers"
+      ]
+    },
+    "aarhus|denmark": {
+      "qid": "Q240262",
+      "cityZh": "奧胡斯市鎮",
+      "cityPopulation": 361544,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Terma A/S",
+        "Q12300114",
+        "Kaufmann"
+      ]
+    },
+    "southampton|united kingdom": {
+      "qid": "Q21683230",
+      "cityZh": null,
+      "cityPopulation": 252689,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "geneva|switzerland": {
+      "qid": "Q71",
+      "cityZh": "日内瓦",
+      "cityPopulation": 209061,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Vitol"
+      ]
+    },
+    "lund|sweden": {
+      "qid": "Q505018",
+      "cityZh": "隆德市镇",
+      "cityPopulation": 132429,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q10691916",
+        "Q125857294"
+      ]
+    },
+    "nijmegen|netherlands": {
+      "qid": "Q47887",
+      "cityZh": "奈梅亨",
+      "cityPopulation": 177359,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q18011733",
+        "WSG Holding B.V.",
+        "Buck Consultants International"
+      ]
+    },
+    "shenzhen|china": {
+      "qid": "Q11112387",
+      "cityZh": "桃源街道",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "exeter|united kingdom": {
+      "qid": "Q21886091",
+      "cityZh": "埃克塞特",
+      "cityPopulation": 134939,
+      "cityIndustries": [],
+      "localCompanies": [
+        "eCow Devon (United Kingdom)"
+      ]
+    },
+    "harbin|china": {
+      "qid": "Q42956",
+      "cityZh": "哈尔滨市",
+      "cityPopulation": 10009854,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Orient Group",
+        "Hafei Motor Co.",
+        "Harbin Brewery"
+      ]
+    },
+    "houston|united states": {
+      "qid": "Q16555",
+      "cityZh": "休斯敦",
+      "cityPopulation": 2304580,
+      "cityIndustries": [],
+      "localCompanies": [
+        "SLB"
+      ]
+    },
+    "rehovot|israel": {
+      "qid": "Q207350",
+      "cityZh": "雷霍沃特",
+      "cityPopulation": 141600,
+      "cityIndustries": [
+        "biotech",
+        "electronics",
+        "energy"
+      ],
+      "localCompanies": [
+        "Nova Ltd.",
+        "Evogene Ltd",
+        "Objet Geometries"
+      ]
+    },
+    "east lansing|united states": {
+      "qid": "Q1166",
+      "cityZh": "密歇根州",
+      "cityPopulation": 10077331,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Amway",
+        "Gibbs",
+        "Sunlight Productions"
+      ]
+    },
+    "seoul|south korea": {
+      "qid": "Q50353",
+      "cityZh": "冠岳区",
+      "cityPopulation": 482692,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "santa cruz|united states": {
+      "qid": "Q159232",
+      "cityZh": "圣克鲁斯",
+      "cityPopulation": 62956,
+      "cityIndustries": [
+        "electronics",
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Chronic Logic",
+        "NHS, Inc.",
+        "Plantronics"
+      ]
+    },
+    "leeds|united kingdom": {
+      "qid": "Q39121",
+      "cityZh": "利兹",
+      "cityPopulation": 822483,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Virgin Money UK plc"
+      ]
+    },
+    "chengdu|china": {
+      "qid": "Q19770",
+      "cityZh": "四川省",
+      "cityPopulation": 83674866,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ching's Secret",
+        "China Lumena New Materials Corp.",
+        "Sichuan Road and Bridge Group"
+      ]
+    },
+    "liverpool|united kingdom": {
+      "qid": "Q21665571",
+      "cityZh": "利物浦",
+      "cityPopulation": 496770,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Boodles"
+      ]
+    },
+    "padua|italy": {
+      "qid": "Q617",
+      "cityZh": "帕多瓦",
+      "cityPopulation": 206496,
+      "cityIndustries": [
+        "automotive",
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "SBF Visa Group",
+        "Q787811",
+        "Marino vehicles"
+      ]
+    },
+    "charlottesville|united states": {
+      "qid": "Q123766",
+      "cityZh": "夏洛茨维尔",
+      "cityPopulation": 46553,
+      "cityIndustries": [
+        "biotech",
+        "retail"
+      ],
+      "localCompanies": [
+        "GE's Automation & Controls",
+        "Perrone Robotics",
+        "Biovista"
+      ]
+    },
+    "bologna|italy": {
+      "qid": "Q1891",
+      "cityZh": "博洛尼亚",
+      "cityPopulation": 387971,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Ducati",
+        "Automobili Turismo e Sport",
+        "La Perla"
+      ]
+    },
+    "hamburg|germany": {
+      "qid": "Q1055",
+      "cityZh": "汉堡",
+      "cityPopulation": 1910160,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "HHLA"
+      ]
+    },
+    "salt lake city|united states": {
+      "qid": "Q23337",
+      "cityZh": "盐湖城",
+      "cityPopulation": 199723,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Boart Longyear",
+        "Zions Bancorporation",
+        "Incognito Entertainment"
+      ]
+    },
+    "uppsala|sweden": {
+      "qid": "Q59091",
+      "cityZh": "乌普萨拉市镇",
+      "cityPopulation": 249836,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q10531852",
+        "Lindvalls kafferosteri",
+        "Q10562696"
+      ]
+    },
+    "xi an|china": {
+      "qid": "Q5826",
+      "cityZh": "西安市",
+      "cityPopulation": 12952907,
+      "cityIndustries": [
+        "automotive",
+        "energy"
+      ],
+      "localCompanies": [
+        "Shaanxi Coal and Chemical Industry",
+        "Air Changan",
+        "China Northwest Airlines"
+      ]
+    },
+    "riyadh|saudi arabia": {
+      "qid": "Q3692",
+      "cityZh": "利雅得",
+      "cityPopulation": 7009100,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Saudi Telecom Company"
+      ]
+    },
+    "hamilton|canada": {
+      "qid": "Q133116",
+      "cityZh": "哈密尔顿",
+      "cityPopulation": 569353,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Dofasco",
+        "Stelco",
+        "Bank of Hamilton"
+      ]
+    },
+    "hawthorn|australia": {
+      "qid": "Q36687",
+      "cityZh": "维多利亚州",
+      "cityPopulation": 7074468,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Fonterra (Australia)",
+        "Medical Developments International (Australia)",
+        "Siren Visual"
+      ]
+    },
+    "providence|united states": {
+      "qid": "Q18383",
+      "cityZh": "普罗维登斯",
+      "cityPopulation": 190934,
+      "cityIndustries": [
+        "finance",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Textron",
+        "Citizens Financial Group"
+      ]
+    },
+    "milan|italy": {
+      "qid": "Q490",
+      "cityZh": "米兰",
+      "cityPopulation": 1354196,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Techint",
+        "Prysmian Group",
+        "TIM Group"
+      ]
+    },
+    "bentley|australia": {
+      "qid": "Q604307",
+      "cityZh": "維多利亞公園鎮",
+      "cityPopulation": 36889,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "nottingham|united kingdom": {
+      "qid": "Q41262",
+      "cityZh": "诺丁汉",
+      "cityPopulation": 289301,
+      "cityIndustries": [
+        "electronics",
+        "media"
+      ],
+      "localCompanies": [
+        "Raleigh Cycle Holdings",
+        "Stanton Ironworks Company",
+        "Red Tape Designs"
+      ]
+    },
+    "piscataway township|united states": {
+      "qid": "Q1428659",
+      "cityZh": "皮斯卡特维",
+      "cityPopulation": 60804,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "biotech"
+      ],
+      "localCompanies": [
+        "American Standard Companies",
+        "American Standard Brands",
+        "WABCO Holdings, Inc."
+      ]
+    },
+    "edmonton|canada": {
+      "qid": "Q2096",
+      "cityZh": "埃德蒙顿",
+      "cityPopulation": 1010899,
+      "cityIndustries": [
+        "energy",
+        "biotech"
+      ],
+      "localCompanies": [
+        "UFC 240",
+        "University of Alberta Bookstores",
+        "MacEwan Bookstores"
+      ]
+    },
+    "rome|italy": {
+      "qid": "Q220",
+      "cityZh": "罗马",
+      "cityPopulation": 2748109,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Enel",
+        "Eni"
+      ]
+    },
+    "amherst|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "bloomington|united states": {
+      "qid": "Q490385",
+      "cityZh": "布卢明顿",
+      "cityPopulation": 79168,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Cook Group",
+        "Cyberinfrastructure for Network Science Center",
+        "Dead Oceans"
+      ]
+    },
+    "bonn|germany": {
+      "qid": "Q586",
+      "cityZh": "波恩",
+      "cityPopulation": 335789,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Deutsche Telekom"
+      ]
+    },
+    "gothenburg|sweden": {
+      "qid": "Q52502",
+      "cityZh": "哥德堡市镇",
+      "cityPopulation": 613278,
+      "cityIndustries": [
+        "biotech",
+        "finance"
+      ],
+      "localCompanies": [
+        "Q10541390",
+        "Lyckholms bryggerier",
+        "Meeths"
+      ]
+    },
+    "nankai|china": {
+      "qid": "Q11736",
+      "cityZh": "天津市",
+      "cityPopulation": 13866009,
+      "cityIndustries": [
+        "automotive",
+        "biotech",
+        "media"
+      ],
+      "localCompanies": [
+        "TEDA Holding",
+        "Tiens Biotech Group",
+        "China National Aviation Corporation"
+      ]
+    },
+    "leicester|united kingdom": {
+      "qid": "Q83065",
+      "cityZh": "莱斯特",
+      "cityPopulation": 368600,
+      "cityIndustries": [
+        "retail",
+        "advanced manufacturing",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Next plc",
+        "Walkers",
+        "Noble Automotive"
+      ]
+    },
+    "sheffield|united kingdom": {
+      "qid": "Q12956644",
+      "cityZh": "谢菲尔德",
+      "cityPopulation": 566242,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "newcastle upon tyne|united kingdom": {
+      "qid": "Q23079",
+      "cityZh": "诺森伯兰郡",
+      "cityPopulation": 324362,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q16832818"
+      ]
+    },
+    "birmingham|united states": {
+      "qid": "Q112271",
+      "cityZh": "杰斐逊县",
+      "cityPopulation": 674721,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "aurora|united states": {
+      "qid": "Q49246",
+      "cityZh": "奥罗拉",
+      "cityPopulation": 386261,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Dry Dock Brewing Company",
+        "Univair Aircraft Corporation",
+        "Mycologics"
+      ]
+    },
+    "burwood|australia": {
+      "qid": "Q36687",
+      "cityZh": "维多利亚州",
+      "cityPopulation": 7074468,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Fonterra (Australia)",
+        "Medical Developments International (Australia)",
+        "Siren Visual"
+      ]
+    },
+    "west lafayette|united states": {
+      "qid": "Q166481",
+      "cityZh": "西拉法叶",
+      "cityPopulation": 44595,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Arxan Technologies",
+        "Endocyte",
+        "Advanced Process Combinatorics (United States)"
+      ]
+    },
+    "cleveland|united states": {
+      "qid": "Q37320",
+      "cityZh": "克利夫兰",
+      "cityPopulation": 372624,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Eaton Corporation"
+      ]
+    },
+    "maastricht|netherlands": {
+      "qid": "Q1309",
+      "cityZh": "马斯特里赫特",
+      "cityPopulation": 120227,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q125766309",
+        "Zuid Nederlandse Opera",
+        "Noto"
+      ]
+    },
+    "north ryde|australia": {
+      "qid": "Q3130",
+      "cityZh": "悉尼",
+      "cityPopulation": 5450496,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Commonwealth Bank"
+      ]
+    },
+    "kongens lyngby|denmark": {
+      "qid": "Q2239",
+      "cityZh": "孔恩斯-灵比",
+      "cityPopulation": 11232,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Q131350260",
+        "Hempel A/S",
+        "E. Pihl & Søn"
+      ]
+    },
+    "basel|switzerland": {
+      "qid": "Q78",
+      "cityZh": "巴塞尔",
+      "cityPopulation": 176329,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Roche Holding",
+        "Novartis"
+      ]
+    },
+    "tianjin|china": {
+      "qid": "Q11736",
+      "cityZh": "天津市",
+      "cityPopulation": 13866009,
+      "cityIndustries": [
+        "automotive",
+        "biotech",
+        "media"
+      ],
+      "localCompanies": [
+        "TEDA Holding",
+        "Tiens Biotech Group",
+        "China National Aviation Corporation"
+      ]
+    },
+    "gottingen|germany": {
+      "qid": "Q3033",
+      "cityZh": "哥廷根",
+      "cityPopulation": 120261,
+      "cityIndustries": [
+        "biotech",
+        "automotive",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Sartorius AG",
+        "AQUA-Institut",
+        "AHS vehicles"
+      ]
+    },
+    "coventry|united kingdom": {
+      "qid": "Q6225",
+      "cityZh": "考文垂",
+      "cityPopulation": 366785,
+      "cityIndustries": [
+        "automotive",
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Jaguar Land Rover",
+        "Lea-Francis",
+        "Air Atlantique"
+      ]
+    },
+    "kyoto|japan": {
+      "qid": "Q1321832",
+      "cityZh": "左京区",
+      "cityPopulation": 164963,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ishida",
+        "Kawashima Selkon Textiles",
+        "Honke Nishio Yatsuhashi"
+      ]
+    },
+    "college station|united states": {
+      "qid": "Q26601",
+      "cityZh": "布拉索斯縣",
+      "cityPopulation": 233849,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "vienna|austria": {
+      "qid": "Q1741",
+      "cityZh": "维也纳",
+      "cityPopulation": 2028289,
+      "cityIndustries": [],
+      "localCompanies": [
+        "OMV"
+      ]
+    },
+    "xiamen|china": {
+      "qid": "Q68744",
+      "cityZh": "厦门市",
+      "cityPopulation": 5163970,
+      "cityIndustries": [
+        "software",
+        "automotive",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Xiamen Airlines",
+        "Amoi",
+        "King Long"
+      ]
+    },
+    "delft|netherlands": {
+      "qid": "Q690",
+      "cityZh": "代尔夫特",
+      "cityPopulation": 109435,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Inter IKEA Holding",
+        "Triumph Studios",
+        "Exact"
+      ]
+    },
+    "tempe|united states": {
+      "qid": "Q51685",
+      "cityZh": "坦佩",
+      "cityPopulation": 180587,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Gen Digital"
+      ]
+    },
+    "cardiff|united kingdom": {
+      "qid": "Q10690",
+      "cityZh": "加地夫",
+      "cityPopulation": 383536,
+      "cityIndustries": [
+        "finance",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Admiral Group",
+        "Arriva Trains Wales",
+        "Evan Thomas, Radcliffe and Company"
+      ]
+    },
+    "naples|italy": {
+      "qid": "Q2634",
+      "cityZh": "那不勒斯",
+      "cityPopulation": 913462,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Alenia Aeronautica",
+        "Blu"
+      ]
+    },
+    "portland|united states": {
+      "qid": "Q6106",
+      "cityZh": "波特兰",
+      "cityPopulation": 652503,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Precision Castparts Corp.",
+        "Stimson Lumber Company Inc."
+      ]
+    },
+    "waterloo|canada": {
+      "qid": "Q639408",
+      "cityZh": "滑铁卢",
+      "cityPopulation": 121436,
+      "cityIndustries": [
+        "software",
+        "electronics"
+      ],
+      "localCompanies": [
+        "BlackBerry",
+        "Waterloo Maple",
+        "Sun Life Financial"
+      ]
+    },
+    "melbourne|australia": {
+      "qid": "Q3141",
+      "cityZh": "墨尔本",
+      "cityPopulation": 5350705,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "CSL Limited"
+      ]
+    },
+    "tel aviv|israel": {
+      "qid": "Q33935",
+      "cityZh": "特拉维夫",
+      "cityPopulation": 467875,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Bank Leumi Le- Israel B.m."
+      ]
+    },
+    "tubingen|germany": {
+      "qid": "Q3806",
+      "cityZh": "蒂宾根",
+      "cityPopulation": 93615,
+      "cityIndustries": [
+        "biotech",
+        "automotive",
+        "energy"
+      ],
+      "localCompanies": [
+        "Zanker",
+        "Aktionsgemeinschaft Soziale Marktwirtschaft",
+        "Brennenstuhl"
+      ]
+    },
+    "rochester|united states": {
+      "qid": "Q49218",
+      "cityZh": "罗切斯特",
+      "cityPopulation": 211328,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Kodak",
+        "Bausch & Lomb"
+      ]
+    },
+    "zhengzhou|china": {
+      "qid": "Q30340",
+      "cityZh": "郑州市",
+      "cityPopulation": 12600574,
+      "cityIndustries": [
+        "automotive",
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Zhengzhou Nissan Automobile Company",
+        "Henan Airlines",
+        "Yutong"
+      ]
+    },
+    "antwerp|belgium": {
+      "qid": "Q12892",
+      "cityZh": "安特卫普",
+      "cityPopulation": 536079,
+      "cityIndustries": [
+        "finance",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Ackermans & van Haaren",
+        "Stampe et Vertongen",
+        "VLM Airlines"
+      ]
+    },
+    "calgary|canada": {
+      "qid": "Q1951",
+      "cityZh": "阿尔伯塔省",
+      "cityPopulation": 4262635,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Alberta Wheat Pool",
+        "Neptoon Studios",
+        "Alberta Pacific Grain Company"
+      ]
+    },
+    "louvain la neuve|belgium": {
+      "qid": "Q329642",
+      "cityZh": "奥蒂尼-新鲁汶",
+      "cityPopulation": 31385,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Secoya",
+        "Q135655109"
+      ]
+    },
+    "dublin|ireland": {
+      "qid": "Q1761",
+      "cityZh": "都柏林",
+      "cityPopulation": 592713,
+      "cityIndustries": [
+        "software",
+        "consulting"
+      ],
+      "localCompanies": [
+        "Accenture"
+      ]
+    },
+    "cincinnati|united states": {
+      "qid": "Q43196",
+      "cityZh": "辛辛那提",
+      "cityPopulation": 309317,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Kroger"
+      ]
+    },
+    "chongqing|china": {
+      "qid": "Q11725",
+      "cityZh": "重庆市",
+      "cityPopulation": 32054159,
+      "cityIndustries": [
+        "automotive",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Seres Group",
+        "Q219927",
+        "China Express Airlines"
+      ]
+    },
+    "freiburg|germany": {
+      "qid": "Q2833",
+      "cityZh": "布赖斯高地区弗赖堡",
+      "cityPopulation": 237244,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Schwarzwaldmilch",
+        "Q108490819",
+        "naturenergie sharing"
+      ]
+    },
+    "wollongong|australia": {
+      "qid": "Q3224",
+      "cityZh": "新南威尔士州",
+      "cityPopulation": 8545100,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Australian Pharmaceutical Industries",
+        "Atn LLC",
+        "Dick Smith"
+      ]
+    },
+    "athens|greece": {
+      "qid": "Q1224979",
+      "cityZh": null,
+      "cityPopulation": 643452,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Sierra Recordings S.A."
+      ]
+    },
+    "dresden|germany": {
+      "qid": "Q24221",
+      "cityZh": null,
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "frankfurt am main|germany": {
+      "qid": "Q1794",
+      "cityZh": "美因河畔法兰克福",
+      "cityPopulation": 775790,
+      "cityIndustries": [
+        "finance",
+        "media"
+      ],
+      "localCompanies": [
+        "Deutsche Bank"
+      ]
+    },
+    "turin|italy": {
+      "qid": "Q495",
+      "cityZh": "都灵",
+      "cityPopulation": 841600,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Lavazza",
+        "FPT"
+      ]
+    },
+    "wurzburg|germany": {
+      "qid": "Q2999",
+      "cityZh": "维尔茨堡",
+      "cityPopulation": 132215,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "energy",
+        "finance"
+      ],
+      "localCompanies": [
+        "Iqony Solar Energy Solutions",
+        "Überlandwerk Unterfranken",
+        "Koenig & Bauer"
+      ]
+    },
+    "mainz|germany": {
+      "qid": "Q1720",
+      "cityZh": "美因茨",
+      "cityPopulation": 223318,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Henkell & Co. Sektkellerei",
+        "German Red Cross South-West"
+      ]
+    },
+    "aachen|germany": {
+      "qid": "Q1017",
+      "cityZh": "亚琛",
+      "cityPopulation": 252769,
+      "cityIndustries": [
+        "logistics",
+        "biotech",
+        "retail"
+      ],
+      "localCompanies": [
+        "Grünenthal GmbH",
+        "Aachener Strassenbahn- und Energieversorgungs",
+        "Taeter Aachen"
+      ]
+    },
+    "marseille|france": {
+      "qid": "Q3240",
+      "cityZh": "罗讷河口省",
+      "cityPopulation": 2087658,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "stony brook|united states": {
+      "qid": "Q54065",
+      "cityZh": "薩福克縣",
+      "cityPopulation": 1525920,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Palermo Lawyers"
+      ]
+    },
+    "koln|germany": {
+      "qid": "Q365",
+      "cityZh": "科隆",
+      "cityPopulation": 1087353,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Lufthansa"
+      ]
+    },
+    "munster|germany": {
+      "qid": "Q2742",
+      "cityZh": "明斯特",
+      "cityPopulation": 322904,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Alexianer GmbH",
+        "St. Franziskus-Stiftung Münster",
+        "Q26772614"
+      ]
+    },
+    "belfast|united kingdom": {
+      "qid": "Q26",
+      "cityZh": "北爱尔兰",
+      "cityPopulation": 1903200,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Flickerpix",
+        "Northern Ireland Electricity",
+        "Video City"
+      ]
+    },
+    "taipa|macau": {
+      "qid": "Q14773",
+      "cityZh": "澳门",
+      "cityPopulation": 682100,
+      "cityIndustries": [
+        "electronics",
+        "finance",
+        "logistics",
+        "retail"
+      ],
+      "localCompanies": [
+        "Air Macau",
+        "Banco Delta Asia",
+        "Banco Nacional Ultramarino"
+      ]
+    },
+    "montpellier|france": {
+      "qid": "Q12545",
+      "cityZh": "埃罗省",
+      "cityPopulation": 1230289,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "coral gables|united states": {
+      "qid": "Q427559",
+      "cityZh": "科勒尔盖布尔斯",
+      "cityPopulation": 49248,
+      "cityIndustries": [
+        "logistics",
+        "media"
+      ],
+      "localCompanies": [
+        "Ryder",
+        "Fresh Del Monte Produce",
+        "Grupo Cisneros"
+      ]
+    },
+    "lisbon|portugal": {
+      "qid": "Q597",
+      "cityZh": "里斯本",
+      "cityPopulation": 545796,
+      "cityIndustries": [
+        "media",
+        "electronics"
+      ],
+      "localCompanies": [
+        "NOS"
+      ]
+    },
+    "tartu|estonia": {
+      "qid": "Q13972",
+      "cityZh": "塔尔图",
+      "cityPopulation": 97759,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Fortum Tartu",
+        "A. Le Coq",
+        "Bigbank"
+      ]
+    },
+    "nathan|australia": {
+      "qid": "Q1894392",
+      "cityZh": "昆士兰州东南部",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "jinan|china": {
+      "qid": "Q170247",
+      "cityZh": "济南市",
+      "cityPopulation": 9202432,
+      "cityIndustries": [
+        "automotive",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Inspur",
+        "Shandong Airlines",
+        "Jinan Qingqi"
+      ]
+    },
+    "iowa city|united states": {
+      "qid": "Q487977",
+      "cityZh": "艾奥瓦城",
+      "cityPopulation": 74828,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Budcat Creations",
+        "Cambus",
+        "Midwestone Financial Group"
+      ]
+    },
+    "prague|czech republic": {
+      "qid": "Q2162698",
+      "cityZh": "波希米亚公国",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "riverside|united states": {
+      "qid": "Q49243",
+      "cityZh": "里弗赛德",
+      "cityPopulation": 314998,
+      "cityIndustries": [
+        "electronics",
+        "software"
+      ],
+      "localCompanies": [
+        "Bourns, Inc.",
+        "Cincom Systems",
+        "Farmer Boys"
+      ]
+    },
+    "callaghan|australia": {
+      "qid": "Q3224",
+      "cityZh": "新南威尔士州",
+      "cityPopulation": 8545100,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "Australian Pharmaceutical Industries",
+        "Atn LLC",
+        "Dick Smith"
+      ]
+    },
+    "washington d c|united states": {
+      "qid": "Q495310",
+      "cityZh": "劳登县",
+      "cityPopulation": 420959,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Independence Air",
+        "FLYi"
+      ]
+    },
+    "sharjah university city|united arab emirates": {
+      "qid": "Q188810",
+      "cityZh": "沙迦酋长国",
+      "cityPopulation": 1405843,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q1159212",
+        "Americana Group",
+        "RUS Aviation"
+      ]
+    },
+    "taipei|taiwan": {
+      "qid": "Q1867",
+      "cityZh": "台北市",
+      "cityPopulation": 2442991,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Taiwan High Speed Rail Corporation"
+      ]
+    },
+    "trondheim|norway": {
+      "qid": "Q1324436",
+      "cityZh": null,
+      "cityPopulation": 218460,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Allskog",
+        "Strinden Teglverk",
+        "BOA Offshore"
+      ]
+    },
+    "brussels|belgium": {
+      "qid": "Q208713",
+      "cityZh": "伊克塞勒",
+      "cityPopulation": 87632,
+      "cityIndustries": [
+        "media",
+        "automotive",
+        "energy"
+      ],
+      "localCompanies": [
+        "BRUZZ",
+        "Q1182560",
+        "Q2420554"
+      ]
+    },
+    "pisa|italy": {
+      "qid": "Q13375",
+      "cityZh": "比萨",
+      "cityPopulation": 88737,
+      "cityIndustries": [
+        "logistics",
+        "software"
+      ],
+      "localCompanies": [
+        "Consorzio Pisano Trasporti",
+        "Gay.it",
+        "Q3825179"
+      ]
+    },
+    "odense|denmark": {
+      "qid": "Q25331",
+      "cityZh": "欧登塞",
+      "cityPopulation": 185480,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "biotech",
+        "retail"
+      ],
+      "localCompanies": [
+        "Thornico",
+        "Harald Nyborg",
+        "3C Groups"
+      ]
+    },
+    "saint martin d heres|france": {
+      "qid": "Q1727266",
+      "cityZh": null,
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "florence|italy": {
+      "qid": "Q2044",
+      "cityZh": "佛罗伦萨",
+      "cityPopulation": 360930,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Gucci",
+        "Ancillotti motorcycles",
+        "Fondiaria-Sai"
+      ]
+    },
+    "ottawa|canada": {
+      "qid": "Q1930",
+      "cityZh": "渥太华",
+      "cityPopulation": 1017449,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Shopify"
+      ]
+    },
+    "brighton|united kingdom": {
+      "qid": "Q116959091",
+      "cityZh": null,
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "dalian|china": {
+      "qid": "Q74881",
+      "cityZh": "大连市",
+      "cityPopulation": 7450785,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "finance"
+      ],
+      "localCompanies": [
+        "Wanda Commercial",
+        "NHN Service Technology",
+        "South Manchuria Railway"
+      ]
+    },
+    "bergen|norway": {
+      "qid": "Q10428388",
+      "cityZh": null,
+      "cityPopulation": 294860,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Carte Blanche",
+        "Q11961145",
+        "Q11978227"
+      ]
+    },
+    "penrith|australia": {
+      "qid": "Q1184885",
+      "cityZh": "里奇蒙",
+      "cityPopulation": 5418,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "ankara|turkey": {
+      "qid": "Q3640",
+      "cityZh": "安卡拉",
+      "cityPopulation": 5803482,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "ASELSAN",
+        "Turkish Aerospace Industries"
+      ]
+    },
+    "lancaster|united kingdom": {
+      "qid": "Q10389",
+      "cityZh": "万隆",
+      "cityPopulation": 2875673,
+      "cityIndustries": [
+        "finance",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Bio Farma",
+        "Telkom Indonesia",
+        "Kereta Api Indonesia"
+      ]
+    },
+    "raleigh|united states": {
+      "qid": "Q1454",
+      "cityZh": "北卡罗来纳州",
+      "cityPopulation": 10439388,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Ludwig-Musser",
+        "Academi",
+        "Basement Comics"
+      ]
+    },
+    "jerusalem|israel": {
+      "qid": "Q1218",
+      "cityZh": "耶路撒冷",
+      "cityPopulation": 936425,
+      "cityIndustries": [
+        "electronics",
+        "retail",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Rami Levi Chain Stores Hashikma Marketing 2006 Ltd",
+        "Oramed Pharmaceuticals Inc."
+      ]
+    },
+    "zhenjiang|china": {
+      "qid": "Q57958",
+      "cityZh": "镇江市",
+      "cityPopulation": 3210418,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Hundsun (China)"
+      ]
+    },
+    "toowoomba|australia": {
+      "qid": "Q36074",
+      "cityZh": "昆士兰州",
+      "cityPopulation": 5618800,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Inkerman Sugar Mill",
+        "Bundaberg Rum",
+        "Manaccom"
+      ]
+    },
+    "daejeon|south korea": {
+      "qid": "Q884",
+      "cityZh": "大韩民国",
+      "cityPopulation": 51628117,
+      "cityIndustries": [
+        "electronics",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Zalman",
+        "Softmax",
+        "KB Kookmin Bank"
+      ]
+    },
+    "hobart|australia": {
+      "qid": "Q34366",
+      "cityZh": "塔斯马尼亚州",
+      "cityPopulation": 539590,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Tote Tasmania",
+        "Webster Limited",
+        "Savage Interactive"
+      ]
+    },
+    "tehran|iran": {
+      "qid": "Q5722492",
+      "cityZh": null,
+      "cityPopulation": null,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Book City"
+      ]
+    },
+    "knoxville|united states": {
+      "qid": "Q495003",
+      "cityZh": "诺克斯县",
+      "cityPopulation": 478971,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "blacksburg|united states": {
+      "qid": "Q1370",
+      "cityZh": "弗吉尼亚州",
+      "cityPopulation": 8631393,
+      "cityIndustries": [
+        "media",
+        "software"
+      ],
+      "localCompanies": [
+        "Iron Crown Enterprises",
+        "Ingersoll Watch Company",
+        "TrapWire"
+      ]
+    },
+    "danang|vietnam": {
+      "qid": "Q25282",
+      "cityZh": "岘港市",
+      "cityPopulation": 2819900,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Danang Rubber Company",
+        "DotGEARS",
+        "Song Thu Corporation"
+      ]
+    },
+    "shaanxi|china": {
+      "qid": "Q47974",
+      "cityZh": "陕西省",
+      "cityPopulation": 39528999,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Xi'an Aero-Engine Corporation",
+        "Shaanxi Diesel Engine Factory",
+        "Shaanxi Non-ferrous Metals Holding Group"
+      ]
+    },
+    "durham|united kingdom": {
+      "qid": "Q179815",
+      "cityZh": "达勒姆",
+      "cityPopulation": 48069,
+      "cityIndustries": [
+        "finance",
+        "energy"
+      ],
+      "localCompanies": [
+        "Banks Group",
+        "Essex and Suffolk Water",
+        "Peters"
+      ]
+    },
+    "suzhou|china": {
+      "qid": "Q42622",
+      "cityZh": "苏州市",
+      "cityPopulation": 12748262,
+      "cityIndustries": [
+        "automotive",
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Snail",
+        "iQue",
+        "Sky-Watcher"
+      ]
+    },
+    "storrs|united states": {
+      "qid": "Q779",
+      "cityZh": "康涅狄格州",
+      "cityPopulation": 3605944,
+      "cityIndustries": [
+        "logistics",
+        "retail"
+      ],
+      "localCompanies": [
+        "Kaman Corporation",
+        "Sikorsky Aircraft Corporation",
+        "Frank Pepe Pizzeria Napoletana"
+      ]
+    },
+    "changchun|china": {
+      "qid": "Q92161",
+      "cityZh": "长春市",
+      "cityPopulation": 9066906,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "FAW Group",
+        "Central Bank of Manchou",
+        "Bestune"
+      ]
+    },
+    "medford|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "york|united kingdom": {
+      "qid": "Q42462",
+      "cityZh": "约克",
+      "cityPopulation": 208400,
+      "cityIndustries": [
+        "retail",
+        "biotech",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Digital Preservation Coalition",
+        "Rowntree's",
+        "North Eastern Railway"
+      ]
+    },
+    "sendai|japan": {
+      "qid": "Q46747",
+      "cityZh": "仙台市",
+      "cityPopulation": 1061177,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Higashinippon Broadcasting",
+        "Tohoku Broadcasting Company",
+        "Stardust Promotion"
+      ]
+    },
+    "tallahassee|united states": {
+      "qid": "Q37043",
+      "cityZh": "塔拉赫西",
+      "cityPopulation": 196169,
+      "cityIndustries": [
+        "biotech",
+        "finance",
+        "media"
+      ],
+      "localCompanies": [
+        "Naiad Press",
+        "State University System of Florida",
+        "Citizens Property Insurance Corporation"
+      ]
+    },
+    "doha|qatar": {
+      "qid": "Q3861",
+      "cityZh": "多哈",
+      "cityPopulation": 1186023,
+      "cityIndustries": [
+        "electronics",
+        "media",
+        "energy"
+      ],
+      "localCompanies": [
+        "Mayhoola for Investments",
+        "Dar Al Sharq Group",
+        "Qatar Airways"
+      ]
+    },
+    "taichung|taiwan": {
+      "qid": "Q245023",
+      "cityZh": "台中市",
+      "cityPopulation": 2867537,
+      "cityIndustries": [
+        "finance",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Aerospace Industrial Development Corporation",
+        "Winbond",
+        "Wintek"
+      ]
+    },
+    "dhahran|saudi arabia": {
+      "qid": "Q268915",
+      "cityZh": "宰赫兰",
+      "cityPopulation": 138135,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Saudi Aramco"
+      ]
+    },
+    "suita|japan": {
+      "qid": "Q122723",
+      "cityZh": "大阪府",
+      "cityPopulation": 8826684,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Akindo Sushiro"
+      ]
+    },
+    "london|canada": {
+      "qid": "Q92561",
+      "cityZh": "伦敦",
+      "cityPopulation": 422324,
+      "cityIndustries": [
+        "finance",
+        "logistics",
+        "media",
+        "software"
+      ],
+      "localCompanies": [
+        "Digital Extremes",
+        "Labatt Brewing Company",
+        "Pacific & Western Bank of Canada"
+      ]
+    },
+    "hanover|united states": {
+      "qid": "Q131908",
+      "cityZh": "汉诺威",
+      "cityPopulation": 11870,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Creare, Inc.",
+        "Daat Research (United States)",
+        "Subsurface Insights (United States)"
+      ]
+    },
+    "surrey|united kingdom": {
+      "qid": "Q213465",
+      "cityZh": "吉尔福德",
+      "cityPopulation": 77057,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Surrey Satellite Technology",
+        "Mucky Foot Productions",
+        "Bullfrog Productions"
+      ]
+    },
+    "pudong|china": {
+      "qid": "Q8686",
+      "cityZh": "上海市",
+      "cityPopulation": 24870895,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "SAIC Motor",
+        "Greenland Holdings Corp., Ltd."
+      ]
+    },
+    "kuala lumpur|malaysia": {
+      "qid": "Q1865",
+      "cityZh": "吉隆坡",
+      "cityPopulation": 9000280,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Radio Televisyen Malaysia",
+        "Q221692",
+        "Guthrie"
+      ]
+    },
+    "islamabad|pakistan": {
+      "qid": "Q1362",
+      "cityZh": "伊斯兰堡",
+      "cityPopulation": 1014825,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Rayyan Air",
+        "Mobilink",
+        "Telenor Pakistan"
+      ]
+    },
+    "al ain|united arab emirates": {
+      "qid": "Q234600",
+      "cityZh": "艾因",
+      "cityPopulation": 766936,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "fort collins|united states": {
+      "qid": "Q490732",
+      "cityZh": "科林斯堡",
+      "cityPopulation": 169810,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Advanced Energy",
+        "DataSplice",
+        "Odell Brewing Company"
+      ]
+    },
+    "lawrence|united states": {
+      "qid": "Q493840",
+      "cityZh": "劳伦斯县",
+      "cityPopulation": 94934,
+      "cityIndustries": [
+        "electronics",
+        "media"
+      ],
+      "localCompanies": [
+        "Allen Press",
+        "MartinLogan",
+        "Pinnacle Technology"
+      ]
+    },
+    "athens|united states": {
+      "qid": "Q203263",
+      "cityZh": "雅典",
+      "cityPopulation": 127315,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Athens–Clarke County Transit",
+        "EvoShield",
+        "Terrapin Beer Company"
+      ]
+    },
+    "fukuoka|japan": {
+      "qid": "Q123258",
+      "cityZh": "福冈县",
+      "cityPopulation": 5108038,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Kyushu Asahi Broadcasting",
+        "Ganbarion",
+        "Fukuoka Financial Group"
+      ]
+    },
+    "abha|saudi arabia": {
+      "qid": "Q190948",
+      "cityZh": "艾卜哈",
+      "cityPopulation": 334290,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "nagoya|japan": {
+      "qid": "Q11751",
+      "cityZh": "名古屋市",
+      "cityPopulation": 2326844,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Nippon Sharyo",
+        "Aichi",
+        "Ibanez"
+      ]
+    },
+    "tampa|united states": {
+      "qid": "Q49255",
+      "cityZh": "坦帕",
+      "cityPopulation": 384959,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Suncoast Credit Union",
+        "The Boardr",
+        "Metro Diner"
+      ]
+    },
+    "jinhua|china": {
+      "qid": "Q58210",
+      "cityZh": "金华市",
+      "cityPopulation": 7050683,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "san antonio|united states": {
+      "qid": "Q975",
+      "cityZh": "圣安东尼奥",
+      "cityPopulation": 1434625,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Valero Energy"
+      ]
+    },
+    "buffalo|united states": {
+      "qid": "Q114843",
+      "cityZh": "伊利县",
+      "cityPopulation": 954236,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "meguro tokyo|japan": {
+      "qid": "Q11434728",
+      "cityZh": "大岡山",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "qingdao|china": {
+      "qid": "Q170322",
+      "cityZh": "青岛市",
+      "cityPopulation": 10071722,
+      "cityIndustries": [
+        "electronics",
+        "advanced manufacturing",
+        "automotive",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Hisense",
+        "Etsong Vehicle Manufacturing",
+        "Tsingtao Brewery"
+      ]
+    },
+    "aberdeen|united kingdom": {
+      "qid": "Q62274582",
+      "cityZh": null,
+      "cityPopulation": 228670,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Tern (United Kingdom)",
+        "Chevron (United Kingdom)",
+        "RAB Microfluidics (United Kingdom)"
+      ]
+    },
+    "wuxi|china": {
+      "qid": "Q42651",
+      "cityZh": "无锡市",
+      "cityPopulation": 7462135,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Suntech Power",
+        "FAW Bus and Coach",
+        "Weifu High-Technology Group Co., Ltd."
+      ]
+    },
+    "haifa|israel": {
+      "qid": "Q41621",
+      "cityZh": "海法",
+      "cityPopulation": 284560,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Elbit Systems Ltd.",
+        "Oil Refineries Ltd.",
+        "Summit Real Estate Holdings"
+      ]
+    },
+    "johor|malaysia": {
+      "qid": "Q183032",
+      "cityZh": "柔佛州",
+      "cityPopulation": 3348283,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Gemilang Coachwork"
+      ]
+    },
+    "ames|united states": {
+      "qid": "Q470273",
+      "cityZh": "艾姆斯",
+      "cityPopulation": 66427,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Workiva",
+        "Metabolic Technologies, Inc.",
+        "BioForce Nanosciences (United States)"
+      ]
+    },
+    "pohang|south korea": {
+      "qid": "Q42157",
+      "cityZh": "浦项市",
+      "cityPopulation": 503780,
+      "cityIndustries": [],
+      "localCompanies": [
+        "POSCO",
+        "NovaCell Technology (Korea)",
+        "Q110117886"
+      ]
+    },
+    "fuzhou|china": {
+      "qid": "Q68481",
+      "cityZh": "福州市",
+      "cityPopulation": 8291268,
+      "cityIndustries": [
+        "automotive",
+        "electronics",
+        "finance"
+      ],
+      "localCompanies": [
+        "Rockchip",
+        "Fujian Benz Automotive",
+        "Industrial Bank Co."
+      ]
+    },
+    "ho chi minh city|vietnam": {
+      "qid": "Q1854",
+      "cityZh": "胡志明市",
+      "cityPopulation": 14002598,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "software"
+      ],
+      "localCompanies": [
+        "Sabeco",
+        "World Auto",
+        "Casumina"
+      ]
+    },
+    "halifax|canada": {
+      "qid": "Q2141",
+      "cityZh": "哈利法克斯",
+      "cityPopulation": 440072,
+      "cityIndustries": [
+        "media",
+        "electronics",
+        "software"
+      ],
+      "localCompanies": [
+        "WildBrain",
+        "Alexander Keith's Brewery",
+        "Halifax Shipyard"
+      ]
+    },
+    "baton rouge|united states": {
+      "qid": "Q28218",
+      "cityZh": "巴吞鲁日",
+      "cityPopulation": 227470,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Albemarle Corporation"
+      ]
+    },
+    "reading|united kingdom": {
+      "qid": "Q161491",
+      "cityZh": "雷丁",
+      "cityPopulation": 162666,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "automotive"
+      ],
+      "localCompanies": [
+        "Lattitude global volunteering",
+        "Incentive Software",
+        "BG Group"
+      ]
+    },
+    "columbia|united states": {
+      "qid": "Q38453",
+      "cityZh": "哥伦比亚",
+      "cityPopulation": 136632,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "finance"
+      ],
+      "localCompanies": [
+        "University of South Carolina System",
+        "AgFirst",
+        "Air South"
+      ]
+    },
+    "new orleans|united states": {
+      "qid": "Q34404",
+      "cityZh": "新奥尔良",
+      "cityPopulation": 383997,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Entergy"
+      ]
+    },
+    "victoria|canada": {
+      "qid": "Q179553",
+      "cityZh": "萨尼奇",
+      "cityPopulation": 117735,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "abu dhabi|united arab emirates": {
+      "qid": "Q187712",
+      "cityZh": "阿布扎比酋长国",
+      "cityPopulation": 2908173,
+      "cityIndustries": [
+        "biotech",
+        "energy"
+      ],
+      "localCompanies": [
+        "Q22948546",
+        "Noor Capital",
+        "Formost Solar Energy Equipment SP LLC"
+      ]
+    },
+    "corvallis|united states": {
+      "qid": "Q748474",
+      "cityZh": "科瓦利斯",
+      "cityPopulation": 59922,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "CenterSpace Software",
+        "NuScale",
+        "Oregon Pacific Railroad"
+      ]
+    },
+    "ulsan|south korea": {
+      "qid": "Q41278",
+      "cityZh": "蔚山广域市",
+      "cityPopulation": 1127553,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Hyundai Hysco",
+        "HD Hyundai Heavy Industries",
+        "HD Hyundai Mipo"
+      ]
+    },
+    "lexington|united states": {
+      "qid": "Q49241",
+      "cityZh": "列克星敦",
+      "cityPopulation": 322570,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "energy",
+        "retail",
+        "biotech"
+      ],
+      "localCompanies": [
+        "A&W Restaurants",
+        "Clark Material Handling Company",
+        "Fazoli's"
+      ]
+    },
+    "notre dame|united states": {
+      "qid": "Q486877",
+      "cityZh": "南本德",
+      "cityPopulation": 103453,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "AM General",
+        "South Bend Civic Theatre",
+        "Studebaker"
+      ]
+    },
+    "eugene|united states": {
+      "qid": "Q171224",
+      "cityZh": "尤金",
+      "cityPopulation": 176654,
+      "cityIndustries": [
+        "automotive",
+        "retail",
+        "finance"
+      ],
+      "localCompanies": [
+        "Q1269052",
+        "Buzz Monkey Software",
+        "Two Guys from Andromeda"
+      ]
+    },
+    "richmond|united states": {
+      "qid": "Q1370",
+      "cityZh": "弗吉尼亚州",
+      "cityPopulation": 8631393,
+      "cityIndustries": [
+        "media",
+        "software"
+      ],
+      "localCompanies": [
+        "Iron Crown Enterprises",
+        "Ingersoll Watch Company",
+        "TrapWire"
+      ]
+    },
+    "townsville city|australia": {
+      "qid": "Q36074",
+      "cityZh": "昆士兰州",
+      "cityPopulation": 5618800,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "Inkerman Sugar Mill",
+        "Bundaberg Rum",
+        "Manaccom"
+      ]
+    },
+    "kingston|canada": {
+      "qid": "Q1354",
+      "cityZh": "达卡",
+      "cityPopulation": 16800000,
+      "cityIndustries": [
+        "finance",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Grameen Bank",
+        "GMG Airlines",
+        "Bangladesh Railway"
+      ]
+    },
+    "penang|malaysia": {
+      "qid": "Q188096",
+      "cityZh": "槟城",
+      "cityPopulation": 1740400,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Rapid Penang",
+        "RECSAM"
+      ]
+    },
+    "pullman|united states": {
+      "qid": "Q983540",
+      "cityZh": "普尔曼",
+      "cityPopulation": 32901,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "Decagon Devices",
+        "Schweitzer Engineering Laboratories",
+        "Orielle (United States)"
+      ]
+    },
+    "burnaby|canada": {
+      "qid": "Q390583",
+      "cityZh": "萨里",
+      "cityPopulation": 568322,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "African Metals Corporation",
+        "Coast Capital Savings",
+        "Frozen Mountain"
+      ]
+    },
+    "university|united states": {
+      "qid": "Q485383",
+      "cityZh": "拉法叶县",
+      "cityPopulation": 55813,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "bedford park|australia": {
+      "qid": "Q1279553",
+      "cityZh": "米彻姆城",
+      "cityPopulation": 67617,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "sapporo|japan": {
+      "qid": "Q1134013",
+      "cityZh": "北区",
+      "cityPopulation": 286071,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Nitori Holdings",
+        "Trinity Do Co. Ltd"
+      ]
+    },
+    "orlando|united states": {
+      "qid": "Q488543",
+      "cityZh": "奥兰治县",
+      "cityPopulation": 1429908,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Darden Restaurants"
+      ]
+    },
+    "waco|united states": {
+      "qid": "Q128244",
+      "cityZh": "韦科",
+      "cityPopulation": 138486,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Alamo Plaza Hotel Courts",
+        "American Income Life Insurance Company",
+        "Brazos Electric Power Cooperative"
+      ]
+    },
+    "taif|saudi arabia": {
+      "qid": "Q182640",
+      "cityZh": "塔伊夫",
+      "cityPopulation": 579970,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "denver|united states": {
+      "qid": "Q16554",
+      "cityZh": "丹佛",
+      "cityPopulation": 715522,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ovintiv",
+        "Newmont Mining Corporation"
+      ]
+    },
+    "winnipeg|canada": {
+      "qid": "Q2135",
+      "cityZh": "温尼伯",
+      "cityPopulation": 749607,
+      "cityIndustries": [
+        "automotive",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Bristol Aerospace",
+        "Calm Air",
+        "NFI Group"
+      ]
+    },
+    "shenyang|china": {
+      "qid": "Q43934",
+      "cityZh": "辽宁省",
+      "cityPopulation": 42591407,
+      "cityIndustries": [],
+      "localCompanies": [
+        "State-owned Assets Supervision and Administration Commission of the People's Government of Liaoning Province"
+      ]
+    },
+    "worcester|united states": {
+      "qid": "Q54093",
+      "cityZh": "烏斯特縣",
+      "cityPopulation": 862111,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "albuquerque|united states": {
+      "qid": "Q34804",
+      "cityZh": "阿尔伯克基",
+      "cityPopulation": 564559,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Eclipse Aviation",
+        "ABQ RIDE",
+        "Eclipse Aerospace"
+      ]
+    },
+    "quebec city|canada": {
+      "qid": "Q2974606",
+      "cityZh": null,
+      "cityPopulation": 16625,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "newark|united states": {
+      "qid": "Q506586",
+      "cityZh": "纽瓦克",
+      "cityPopulation": 30601,
+      "cityIndustries": [],
+      "localCompanies": [
+        "FingerWorks",
+        "Delaware Intercorp",
+        "Newark Opera House"
+      ]
+    },
+    "lanzhou|china": {
+      "qid": "Q183584",
+      "cityZh": "兰州市",
+      "cityPopulation": 4359446,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Bank of Gansu",
+        "Gansu Lanke Petrochemical Hi-Tech Equipment Company Limited",
+        "Fangda Carbon New Material Co."
+      ]
+    },
+    "detroit|united states": {
+      "qid": "Q12439",
+      "cityZh": "底特律",
+      "cityPopulation": 639111,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "General Motors"
+      ]
+    },
+    "charleston|united states": {
+      "qid": "Q47716",
+      "cityZh": "查尔斯顿",
+      "cityPopulation": 150227,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Double O Radio",
+        "JK Harris & Company",
+        "Hearst Media Production Group"
+      ]
+    },
+    "istanbul|turkey": {
+      "qid": "Q406",
+      "cityZh": "伊斯坦布尔",
+      "cityPopulation": 15655924,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Pegasus Airlines"
+      ]
+    },
+    "syracuse|united states": {
+      "qid": "Q128069",
+      "cityZh": "锡拉丘兹",
+      "cityPopulation": 148620,
+      "cityIndustries": [
+        "automotive",
+        "retail"
+      ],
+      "localCompanies": [
+        "Zimmer",
+        "Ner-A-Car",
+        "Franklin Engine Company"
+      ]
+    },
+    "honolulu|united states": {
+      "qid": "Q156418",
+      "cityZh": "夏威夷王国",
+      "cityPopulation": 1217000,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "al kharj|saudi arabia": {
+      "qid": "Q16123684",
+      "cityZh": null,
+      "cityPopulation": 295462,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "lincoln|united states": {
+      "qid": "Q28260",
+      "cityZh": "林肯",
+      "cityPopulation": 291082,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "biotech",
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "University of Nebraska system",
+        "Bryan Health",
+        "Cooper Foundation"
+      ]
+    },
+    "manila|philippines": {
+      "qid": "Q1461",
+      "cityZh": "马尼拉",
+      "cityPopulation": 1902590,
+      "cityIndustries": [
+        "electronics",
+        "logistics"
+      ],
+      "localCompanies": [
+        "San Miguel Corporation",
+        "Philippine National Railways",
+        "Bangko Sentral ng Pilipinas"
+      ]
+    },
+    "winston salem|united states": {
+      "qid": "Q49227",
+      "cityZh": "温斯顿-塞勒姆",
+      "cityPopulation": 249545,
+      "cityIndustries": [
+        "energy",
+        "finance"
+      ],
+      "localCompanies": [
+        "Piedmont Airlines",
+        "Reynolds American",
+        "Krispy Kreme"
+      ]
+    },
+    "bengbu anhui|china": {
+      "qid": null,
+      "cityZh": null,
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "miami|united states": {
+      "qid": "Q812",
+      "cityZh": "佛罗里达州",
+      "cityPopulation": 21538187,
+      "cityIndustries": [
+        "advanced manufacturing"
+      ],
+      "localCompanies": [
+        "National Association of Underwater Instructors",
+        "Piper Aircraft",
+        "Carnival Corporation & plc"
+      ]
+    },
+    "hsinchu|taiwan": {
+      "qid": "Q249994",
+      "cityZh": "新竹市",
+      "cityPopulation": 455275,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "MediaTek",
+        "United Microelectronics Corporation",
+        "Zyxel"
+      ]
+    },
+    "fairfax|united states": {
+      "qid": "Q501785",
+      "cityZh": "费尔法克斯",
+      "cityPopulation": 24146,
+      "cityIndustries": [
+        "retail",
+        "software"
+      ],
+      "localCompanies": [
+        "webMethods",
+        "ThinkGeek",
+        "Trailways Transportation System"
+      ]
+    },
+    "chestnut hill|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "norman|united states": {
+      "qid": "Q40347",
+      "cityZh": "诺曼",
+      "cityPopulation": 128026,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ideal Homes",
+        "Immuno-Mycologics",
+        "Advanced Processing Technology (United States)"
+      ]
+    },
+    "richardson|united states": {
+      "qid": "Q128375",
+      "cityZh": "理查森",
+      "cityPopulation": 119469,
+      "cityIndustries": [
+        "electronics",
+        "software"
+      ],
+      "localCompanies": [
+        "id Software",
+        "Micrografx",
+        "Lennox International"
+      ]
+    },
+    "milwaukee|united states": {
+      "qid": "Q1537",
+      "cityZh": "威斯康星州",
+      "cityPopulation": 5893718,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Wisconsin Public Radio",
+        "AMSOIL",
+        "Amtelco"
+      ]
+    },
+    "guelph|canada": {
+      "qid": "Q504114",
+      "cityZh": "圭尔夫",
+      "cityPopulation": 143740,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Canadian Solar",
+        "Linamar",
+        "Canada Company"
+      ]
+    },
+    "lubbock|united states": {
+      "qid": "Q49273",
+      "cityZh": "拉伯克",
+      "cityPopulation": 257141,
+      "cityIndustries": [
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "American State Bank",
+        "Bahama Buck's",
+        "Grinbath"
+      ]
+    },
+    "saskatoon|canada": {
+      "qid": "Q10566",
+      "cityZh": "萨斯卡通",
+      "cityPopulation": 266141,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Cameco",
+        "Persephone Theatre"
+      ]
+    },
+    "memphis|united states": {
+      "qid": "Q16563",
+      "cityZh": "孟菲斯",
+      "cityPopulation": 633104,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "FedEx"
+      ]
+    },
+    "burlington|united states": {
+      "qid": "Q31058",
+      "cityZh": "伯灵顿",
+      "cityPopulation": 44743,
+      "cityIndustries": [
+        "energy"
+      ],
+      "localCompanies": [
+        "Burton Snowboards",
+        "Washington County Railroad",
+        "Green Mountain Railroad"
+      ]
+    },
+    "flagstaff|united states": {
+      "qid": "Q79842",
+      "cityZh": "弗拉格斯塔夫",
+      "cityPopulation": 76831,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Mountain Line",
+        "Lion and the Lamb Christian Bookstore Inc",
+        "Northern Arizona University Bookstore"
+      ]
+    },
+    "tainan city|taiwan": {
+      "qid": "Q15895448",
+      "cityZh": "台南市",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "auburn|united states": {
+      "qid": "Q79728",
+      "cityZh": "欧本",
+      "cityPopulation": 76143,
+      "cityIndustries": [
+        "finance",
+        "retail"
+      ],
+      "localCompanies": [
+        "CytoViva, Inc",
+        "Guthrie's",
+        "Kinnucan's"
+      ]
+    },
+    "tai po|hong kong": {
+      "qid": "Q312485",
+      "cityZh": "中西区",
+      "cityPopulation": 236000,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "albany|united states": {
+      "qid": "Q108408",
+      "cityZh": "奥尔巴尼县",
+      "cityPopulation": 314848,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "tuscaloosa|united states": {
+      "qid": "Q79580",
+      "cityZh": "塔斯卡卢萨",
+      "cityPopulation": 99600,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "University of Alabama System",
+        "Alabama Southern Railroad",
+        "CrimsonRide"
+      ]
+    },
+    "waltham|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "louisville|united states": {
+      "qid": "Q43668",
+      "cityZh": "路易斯维尔",
+      "cityPopulation": 246161,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Humana"
+      ]
+    },
+    "morgantown|united states": {
+      "qid": "Q653636",
+      "cityZh": "摩根敦",
+      "cityPopulation": 30347,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "Gabe's",
+        "West Virginia Radio Corporation",
+        "Z Electric Vehicle"
+      ]
+    },
+    "clemson|united states": {
+      "qid": "Q1984097",
+      "cityZh": "克莱姆森",
+      "cityPopulation": 17681,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Clemson Area Transit",
+        "Clemson Tigers Sports Network",
+        "Wilson Composites (United States)"
+      ]
+    },
+    "galveston|united states": {
+      "qid": "Q26587",
+      "cityZh": "加尔维斯顿县",
+      "cityPopulation": 350682,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "kansas city|united states": {
+      "qid": "Q41819",
+      "cityZh": "堪萨斯城",
+      "cityPopulation": 508090,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Applebee's",
+        "Kauffman Center for the Performing Arts"
+      ]
+    },
+    "manhattan|united states": {
+      "qid": "Q856841",
+      "cityZh": "曼哈顿",
+      "cityPopulation": 54100,
+      "cityIndustries": [],
+      "localCompanies": [
+        "NanoScale Corporation",
+        "Edenspace Systems (United States)",
+        "III-N Technology (United States)"
+      ]
+    },
+    "st john s|canada": {
+      "qid": "Q2082",
+      "cityZh": "圣约翰斯",
+      "cityPopulation": 110525,
+      "cityIndustries": [
+        "logistics",
+        "retail"
+      ],
+      "localCompanies": [
+        "Fortis Inc.",
+        "Newfoundland and Labrador Hydro",
+        "Cougar Helicopters"
+      ]
+    },
+    "oklahoma city|united states": {
+      "qid": "Q1649",
+      "cityZh": "俄克拉荷马州",
+      "cityPopulation": 3959353,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Enid and Tonkawa Railway",
+        "Kerr-McGee",
+        "Sequoyah Fuels Corporation"
+      ]
+    },
+    "taichung city|taiwan": {
+      "qid": "Q245023",
+      "cityZh": "台中市",
+      "cityPopulation": 2867537,
+      "cityIndustries": [
+        "finance",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Aerospace Industrial Development Corporation",
+        "Winbond",
+        "Wintek"
+      ]
+    },
+    "charlotte|united states": {
+      "qid": "Q507770",
+      "cityZh": "梅克伦堡县",
+      "cityPopulation": 1115482,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Alexander Funeral Home"
+      ]
+    },
+    "denton|united states": {
+      "qid": "Q109265",
+      "cityZh": "登顿县",
+      "cityPopulation": 906422,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "stillwater|united states": {
+      "qid": "Q495873",
+      "cityZh": "佩恩县",
+      "cityPopulation": 81646,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "las vegas|united states": {
+      "qid": "Q108403",
+      "cityZh": "克拉克县",
+      "cityPopulation": 2265461,
+      "cityIndustries": [],
+      "localCompanies": [
+        "PAC International"
+      ]
+    },
+    "golden|united states": {
+      "qid": "Q983543",
+      "cityZh": "戈尔登",
+      "cityPopulation": 20399,
+      "cityIndustries": [
+        "advanced manufacturing",
+        "energy",
+        "software"
+      ],
+      "localCompanies": [
+        "Boston Market",
+        "Spyderco",
+        "Coors Brewing Company"
+      ]
+    },
+    "merced|united states": {
+      "qid": "Q109690",
+      "cityZh": "默塞德县",
+      "cityPopulation": 281202,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "kingston|united states": {
+      "qid": "Q1387",
+      "cityZh": "罗得岛州",
+      "cityPopulation": 1097379,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "CVS Health"
+      ]
+    },
+    "arlington|united states": {
+      "qid": "Q107126",
+      "cityZh": "阿灵顿县",
+      "cityPopulation": 238643,
+      "cityIndustries": [],
+      "localCompanies": [
+        "RTX"
+      ]
+    },
+    "fayetteville|united states": {
+      "qid": "Q219526",
+      "cityZh": "费耶特维尔",
+      "cityPopulation": 93949,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Ozarks Electric Cooperative",
+        "DataRank",
+        "EquityNet"
+      ]
+    },
+    "reno|united states": {
+      "qid": "Q49225",
+      "cityZh": "雷諾",
+      "cityPopulation": 264165,
+      "cityIndustries": [
+        "electronics",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Ormat Technologies",
+        "Aerion",
+        "Altairnano"
+      ]
+    },
+    "mississippi state|united states": {
+      "qid": "Q497615",
+      "cityZh": "奥克蒂比哈县",
+      "cityPopulation": 51788,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "provo|united states": {
+      "qid": "Q23443",
+      "cityZh": "普罗沃",
+      "cityPopulation": 115162,
+      "cityIndustries": [
+        "software",
+        "advanced manufacturing",
+        "logistics"
+      ],
+      "localCompanies": [
+        "Qualtrics",
+        "Novell",
+        "Brigham Young University"
+      ]
+    },
+    "villanova|united states": {
+      "qid": "Q1181846",
+      "cityZh": null,
+      "cityPopulation": 33228,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Peachtree Financial Solutions"
+      ]
+    },
+    "san diego|united states": {
+      "qid": "Q16552",
+      "cityZh": "圣迭戈",
+      "cityPopulation": 1386932,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Qualcomm"
+      ]
+    },
+    "logan|united states": {
+      "qid": "Q829",
+      "cityZh": "犹他州",
+      "cityPopulation": 3271616,
+      "cityIndustries": [
+        "electronics",
+        "retail"
+      ],
+      "localCompanies": [
+        "CleanFlicks",
+        "Kennecott Utah Copper",
+        "Select Portfolio Servicing, Inc."
+      ]
+    },
+    "rolla|united states": {
+      "qid": "Q955386",
+      "cityZh": "罗拉",
+      "cityPopulation": 19943,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Culver Props",
+        "InnoCit (United States)",
+        "Frontier Environmental Technology (United States)"
+      ]
+    },
+    "bozeman|united states": {
+      "qid": "Q569678",
+      "cityZh": "博兹曼市",
+      "cityPopulation": 53293,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Bozeman Watch Company",
+        "First Security Bank",
+        "Simms Fishing Products"
+      ]
+    },
+    "indianapolis|united states": {
+      "qid": "Q6346",
+      "cityZh": "印第安纳波利斯",
+      "cityPopulation": 887642,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Eli Lilly and Company"
+      ]
+    },
+    "laramie|united states": {
+      "qid": "Q327515",
+      "cityZh": "拉勒米",
+      "cityPopulation": 31407,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Centennial Airlines",
+        "Firehole Composites",
+        "Alpenglow Instruments (United States )"
+      ]
+    },
+    "taipei city|taiwan": {
+      "qid": "Q1867",
+      "cityZh": "台北市",
+      "cityPopulation": 2442991,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "Taiwan High Speed Rail Corporation"
+      ]
+    },
+    "houghton|united states": {
+      "qid": "Q1166",
+      "cityZh": "密歇根州",
+      "cityPopulation": 10077331,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Amway",
+        "Gibbs",
+        "Sunlight Productions"
+      ]
+    },
+    "missoula|united states": {
+      "qid": "Q189602",
+      "cityZh": "米苏拉",
+      "cityPopulation": 73489,
+      "cityIndustries": [
+        "energy",
+        "automotive",
+        "consulting",
+        "finance"
+      ],
+      "localCompanies": [
+        "Montana Rail Link",
+        "Q4743710",
+        "Bayern Brewing, Inc."
+      ]
+    },
+    "fredericton|canada": {
+      "qid": "Q2138",
+      "cityZh": "弗雷德里克頓",
+      "cityPopulation": 63116,
+      "cityIndustries": [
+        "retail"
+      ],
+      "localCompanies": [
+        "New Brunswick Liquor Corporation",
+        "NB Power",
+        "Service New Brunswick"
+      ]
+    },
+    "kent|united states": {
+      "qid": "Q989949",
+      "cityZh": "肯特",
+      "cityPopulation": 28215,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Davey Tree Expert Company",
+        "Smithers-Oasis",
+        "Association of Logos Bookstores"
+      ]
+    },
+    "troy|united states": {
+      "qid": "Q600301",
+      "cityZh": "特洛伊",
+      "cityPopulation": 51401,
+      "cityIndustries": [
+        "logistics",
+        "software"
+      ],
+      "localCompanies": [
+        "1st Playable Productions",
+        "Agora Games",
+        "Gilbert Car Company"
+      ]
+    },
+    "las cruces|united states": {
+      "qid": "Q33264",
+      "cityZh": "拉斯克鲁塞斯",
+      "cityPopulation": 111385,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Virgin Galactic",
+        "RoadRUNNER Transit",
+        "Vista Photonics (United States)"
+      ]
+    },
+    "edinburg|united states": {
+      "qid": "Q978246",
+      "cityZh": "爱丁堡",
+      "cityPopulation": 100243,
+      "cityIndustries": [],
+      "localCompanies": [
+        "University of Texas-Pan American University Bookstore"
+      ]
+    },
+    "regina|canada": {
+      "qid": "Q2123",
+      "cityZh": "里贾纳",
+      "cityPopulation": 226404,
+      "cityIndustries": [
+        "electronics",
+        "finance",
+        "software"
+      ],
+      "localCompanies": [
+        "SaskTel",
+        "Hudson Bay Railway",
+        "Minds Eye Entertainment"
+      ]
+    },
+    "bethlehem|united states": {
+      "qid": "Q164380",
+      "cityZh": "伯利恒",
+      "cityPopulation": 75781,
+      "cityIndustries": [
+        "biotech",
+        "electronics"
+      ],
+      "localCompanies": [
+        "Lehigh Valley Railroad",
+        "Cambria and Indiana Railroad",
+        "Intelliquip"
+      ]
+    },
+    "fairbanks|united states": {
+      "qid": "Q79638",
+      "cityZh": "费尔班克斯",
+      "cityPopulation": 32515,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Everts Air",
+        "University of Alaska System",
+        "Q2926167"
+      ]
+    },
+    "phoenix|united states": {
+      "qid": "Q58691",
+      "cityZh": "馬里科帕縣",
+      "cityPopulation": 4420568,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "yunlin|taiwan": {
+      "qid": "Q16921824",
+      "cityZh": "云麟",
+      "cityPopulation": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "hong kong|hong kong sar china": {
+      "qid": "Q312485",
+      "cityZh": "中西区",
+      "cityPopulation": 236000,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "hoboken|united states": {
+      "qid": "Q138578",
+      "cityZh": "霍博肯",
+      "cityPopulation": 60419,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Wiley",
+        "Academy Bus",
+        "ENC Press"
+      ]
+    },
+    "fullerton|united states": {
+      "qid": "Q494723",
+      "cityZh": "富勒顿",
+      "cityPopulation": 143617,
+      "cityIndustries": [],
+      "localCompanies": [
+        "G&L Musical Instruments",
+        "Bootlegger's Brewery",
+        "ThalesRaytheonSystems"
+      ]
+    },
+    "augusta|united states": {
+      "qid": "Q181962",
+      "cityZh": "奥古斯塔",
+      "cityPopulation": 202081,
+      "cityIndustries": [
+        "automotive",
+        "finance",
+        "media",
+        "software"
+      ],
+      "localCompanies": [
+        "Georgia and Florida Railroad",
+        "Boshears Skyfest",
+        "CareSouth"
+      ]
+    },
+    "boca raton|united states": {
+      "qid": "Q29422",
+      "cityZh": "博卡拉顿",
+      "cityPopulation": 97422,
+      "cityIndustries": [
+        "retail",
+        "finance",
+        "electronics",
+        "media"
+      ],
+      "localCompanies": [
+        "ADT Inc.",
+        "American Media",
+        "Sun Capital Partners"
+      ]
+    },
+    "norfolk|united states": {
+      "qid": "Q49231",
+      "cityZh": "诺福克",
+      "cityPopulation": 238005,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Norfolk Southern Corporation"
+      ]
+    },
+    "jhongli city|taiwan": {
+      "qid": "Q715975",
+      "cityZh": "桃园区",
+      "cityPopulation": 477988,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Quanta Computer",
+        "Chunghwa Picture Tubes",
+        "Nanya Technology"
+      ]
+    },
+    "kaohsiung|taiwan": {
+      "qid": "Q713055",
+      "cityZh": "鼓山区",
+      "cityPopulation": 140817,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "toledo|united states": {
+      "qid": "Q49239",
+      "cityZh": "托莱多",
+      "cityPopulation": 270871,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Valentine Theatre",
+        "Owens-Illinois",
+        "Ann Arbor Railroad"
+      ]
+    },
+    "san luis obispo|united states": {
+      "qid": "Q49014",
+      "cityZh": "圣路易斯-奥比斯波县",
+      "cityPopulation": 282424,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "orono|united states": {
+      "qid": "Q2736049",
+      "cityZh": "奧羅諾",
+      "cityPopulation": 11183,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Sensor Research and Development Corporation (United States)",
+        "Environetix Technologies (United States)",
+        "Revolution Research"
+      ]
+    },
+    "windsor|canada": {
+      "qid": "Q182625",
+      "cityZh": "温莎",
+      "cityPopulation": 229660,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Stellantis Canada",
+        "Border City Wrestling",
+        "Tersano"
+      ]
+    },
+    "loma linda|united states": {
+      "qid": "Q837113",
+      "cityZh": "洛马林达",
+      "cityPopulation": 24791,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Loma Linda University Bookstore"
+      ]
+    },
+    "el paso|united states": {
+      "qid": "Q108494",
+      "cityZh": "埃尔帕索县",
+      "cityPopulation": 865657,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "taoyuan city|taiwan": {
+      "qid": "Q715975",
+      "cityZh": "桃园区",
+      "cityPopulation": 477988,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Quanta Computer",
+        "Chunghwa Picture Tubes",
+        "Nanya Technology"
+      ]
+    },
+    "lowell|united states": {
+      "qid": "Q771",
+      "cityZh": "马萨诸塞州",
+      "cityPopulation": 7029917,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Q16530451",
+        "Chaotic Wrestling"
+      ]
+    },
+    "greensboro|united states": {
+      "qid": "Q502257",
+      "cityZh": "吉尔福德县",
+      "cityPopulation": 541299,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "binghamton|united states": {
+      "qid": "Q47894",
+      "cityZh": "布魯姆縣",
+      "cityPopulation": 198683,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "dekalb|united states": {
+      "qid": "Q580478",
+      "cityZh": "迪卡尔布",
+      "cityPopulation": 40290,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Northern Illinois University Bookstore",
+        "Village Commons Bookstore",
+        "The Armoloy Corporation"
+      ]
+    }
+  }
+}

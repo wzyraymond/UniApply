@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" fill="none">
+  <rect width="320" height="240" rx="36" fill="#1F2B18"/>
+  <rect x="20" y="20" width="280" height="200" rx="28" fill="#2D4025"/>
+  <rect x="52" y="68" width="216" height="112" rx="22" fill="#F7F2E8"/>
+  <rect x="52" y="68" width="216" height="28" rx="22" fill="#D7C3A0"/>
+  <circle cx="92" cy="82" r="5" fill="#765E34"/>
+  <circle cx="228" cy="82" r="5" fill="#765E34"/>
+  <path d="M84 116H132" stroke="#5A7F48" stroke-width="10" stroke-linecap="round"/>
+  <path d="M84 144H168" stroke="#5A7F48" stroke-width="10" stroke-linecap="round"/>
+  <path d="M84 172H148" stroke="#5A7F48" stroke-width="10" stroke-linecap="round"/>
+  <path d="M198 138L214 154L242 122" stroke="#1EA672" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="34" y="52" fill="#F7F2E8" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Planner</text>
+  <text x="34" y="196" fill="#C3D2B8" font-size="18" font-family="Segoe UI, Arial, sans-serif">Deadlines and essays</text>
+</svg>

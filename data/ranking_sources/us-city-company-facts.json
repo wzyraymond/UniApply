@@ -1,0 +1,1446 @@
+{
+  "generatedAt": "2026-04-07T14:59:35.875Z",
+  "cities": {
+    "cambridge|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Akamai Technologies",
+        "Biogen",
+        "Moderna"
+      ]
+    },
+    "stanford|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Building a Better Legal Profession",
+        "Q31838221",
+        "Stanford Transportation"
+      ]
+    },
+    "berkeley|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media",
+        "software"
+      ],
+      "localCompanies": [
+        "Berkeley Repertory Theatre",
+        "Pacifica Radio",
+        "Rigetti Computing"
+      ]
+    },
+    "seattle|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Amazon",
+        "Starbucks",
+        "Weyerhaeuser"
+      ]
+    },
+    "new haven|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Yale University",
+        "New York, New Haven and Hartford Railroad",
+        "Achievement First"
+      ]
+    },
+    "new york city|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "JPMorgan Chase",
+        "Pfizer",
+        "Verizon"
+      ]
+    },
+    "los angeles|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "CBRE Group",
+        "Herbalife",
+        "AECOM"
+      ]
+    },
+    "baltimore|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "T. Rowe Price",
+        "Legg Mason",
+        "Constellation Energy"
+      ]
+    },
+    "philadelphia|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Verizon",
+        "The Cigna Group",
+        "Comcast"
+      ]
+    },
+    "ithaca|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "princeton|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "san francisco|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Wells Fargo",
+        "Uber",
+        "Airbnb"
+      ]
+    },
+    "la jolla|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Altium Limited",
+        "WildStorm",
+        "Synthetic Genomics"
+      ]
+    },
+    "ann arbor|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Humane Society of Huron Valley",
+        "Borders Group",
+        "Con-way"
+      ]
+    },
+    "pasadena|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "OneWest Bank",
+        "Phoenix Technologies",
+        "EarthLink"
+      ]
+    },
+    "evanston|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Magnetar Capital",
+        "Nabih's Inc.",
+        "Rapleaf"
+      ]
+    },
+    "chicago|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Boeing",
+        "McDonald's",
+        "Boeing Commercial Airplanes"
+      ]
+    },
+    "durham|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Banks Group",
+        "Essex and Suffolk Water",
+        "Peters"
+      ]
+    },
+    "st louis|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Centene Corporation",
+        "Emerson Electric",
+        "Monsanto"
+      ]
+    },
+    "chapel hill|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "University of North Carolina",
+        "Monkey Bar Games",
+        "Merscom"
+      ]
+    },
+    "pittsburgh|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Kraft Heinz",
+        "Westinghouse Air Brake Company",
+        "PPG Industries"
+      ]
+    },
+    "austin|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Hormel",
+        "ClearedDirect"
+      ]
+    },
+    "columbus|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "nashville|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "HCA Corporation",
+        "Total Nonstop Action Wrestling",
+        "Gibson Brands"
+      ]
+    },
+    "atlanta|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "The Coca-Cola Company",
+        "Delta Air Lines",
+        "PulteGroup"
+      ]
+    },
+    "college park|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Goozex",
+        "Maryland Food Collective",
+        "AccuStrata (United States)"
+      ]
+    },
+    "minneapolis|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "U.S. Bancorp",
+        "Target Corporation",
+        "Xcel Energy"
+      ]
+    },
+    "madison|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Credit Union National Association Mutual Group (United States)",
+        "ioGenetics (United States)",
+        "Learning Multi Systems (United States)"
+      ]
+    },
+    "boston|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "General Electric",
+        "Liberty",
+        "International Paper"
+      ]
+    },
+    "university park|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "santa barbara|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Clénet Coachworks",
+        "Kirby Morgan Dive Systems",
+        "Seven Seas Entertainment"
+      ]
+    },
+    "davis|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Freedom from Hunger",
+        "Rabbit Semiconductor",
+        "Blue Oak Energy"
+      ]
+    },
+    "irvine|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "electronics"
+      ],
+      "localCompanies": [
+        "Broadcom",
+        "TRI Pointe Group",
+        "Reality Labs"
+      ]
+    },
+    "dallas|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "AT&T",
+        "Texas Instruments",
+        "Energy Transfer Equity"
+      ]
+    },
+    "boulder|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ball Aerospace & Technologies",
+        "Spyder",
+        "Backflip Studios"
+      ]
+    },
+    "gainesville|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "champaign|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Wolfram Research",
+        "Q1458317",
+        "Spyglass"
+      ]
+    },
+    "tucson|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Sky Island Alliance (United States)",
+        "Borderlands Theater",
+        "Desert Diamond Casinos"
+      ]
+    },
+    "houston|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "SLB",
+        "Enron",
+        "ConocoPhillips"
+      ]
+    },
+    "east lansing|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Michigan State University Federal Credit Union",
+        "Red Cedar Technology",
+        "Institute for Food Laws and Regulations"
+      ]
+    },
+    "santa cruz|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "charlottesville|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "GE's Automation & Controls",
+        "Perrone Robotics",
+        "Biovista"
+      ]
+    },
+    "salt lake city|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Boart Longyear",
+        "Zions Bancorporation",
+        "Incognito Entertainment"
+      ]
+    },
+    "providence|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Textron",
+        "Citizens Financial Group",
+        "Trinity Repertory Company"
+      ]
+    },
+    "piscataway township|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "American Standard Companies",
+        "American Standard Brands",
+        "WABCO Holdings, Inc."
+      ]
+    },
+    "amherst|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "bloomington|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "State Farm Insurance",
+        "Henney Motor Company",
+        "Beer Nuts"
+      ]
+    },
+    "birmingham|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Regions Financial Corporation",
+        "EBSCO Industries",
+        "Brasfield & Gorrie"
+      ]
+    },
+    "aurora|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "OSI Group",
+        "All-Steel Equipment Company",
+        "Monarch"
+      ]
+    },
+    "west lafayette|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Arxan Technologies",
+        "Endocyte",
+        "Advanced Process Combinatorics (United States)"
+      ]
+    },
+    "cleveland|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Eaton Corporation",
+        "Cleveland-Cliffs",
+        "Sherwin-Williams"
+      ]
+    },
+    "college station|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "StataCorp",
+        "Centsports",
+        "Texas AgriLife Extension Service"
+      ]
+    },
+    "tempe|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Gen Digital",
+        "US Airways",
+        "America West Airlines"
+      ]
+    },
+    "portland|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Precision Castparts Corp.",
+        "Stimson Lumber Company Inc.",
+        "Portland Opera"
+      ]
+    },
+    "rochester|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "Computer Peripherals",
+        "VLF Automotive",
+        "Q40579421"
+      ]
+    },
+    "cincinnati|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Kroger",
+        "Procter & Gamble",
+        "Macy's, Inc."
+      ]
+    },
+    "stony brook|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "coral gables|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ryder",
+        "Fresh Del Monte Produce",
+        "Grupo Cisneros"
+      ]
+    },
+    "iowa city|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Budcat Creations",
+        "Cambus",
+        "Midwestone Financial Group"
+      ]
+    },
+    "riverside|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Bourns, Inc.",
+        "Cincom Systems",
+        "Farmer Boys"
+      ]
+    },
+    "washington d c|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Danaher Corporation",
+        "Corteva",
+        "Xylem Inc."
+      ]
+    },
+    "raleigh|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Red Hat",
+        "Progress Energy",
+        "Golden Corral"
+      ]
+    },
+    "knoxville|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Bush Brothers and Company",
+        "Smoky Mountain Wrestling",
+        "Magnavox"
+      ]
+    },
+    "blacksburg|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Blacksburg Transit",
+        "Blacksburg Tactical Research Center",
+        "Gate Fuels (United States)"
+      ]
+    },
+    "storrs|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "medford|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Century Bank",
+        "Adicep Technologies (United States)",
+        "Consensus Pharmaceuticals (United States)"
+      ]
+    },
+    "tallahassee|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media",
+        "finance"
+      ],
+      "localCompanies": [
+        "Naiad Press",
+        "State University System of Florida",
+        "Citizens Property Insurance Corporation"
+      ]
+    },
+    "hanover|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Talanx",
+        "Continental AG",
+        "HDI Global"
+      ]
+    },
+    "fort collins|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Advanced Energy",
+        "DataSplice",
+        "Odell Brewing Company"
+      ]
+    },
+    "lawrence|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Allen Press",
+        "MartinLogan",
+        "Pinnacle Technology"
+      ]
+    },
+    "athens|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Athens–Clarke County Transit",
+        "EvoShield",
+        "Terrapin Beer Company"
+      ]
+    },
+    "tampa|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Suncoast Credit Union",
+        "Dean Guitars",
+        "Outback Steakhouse"
+      ]
+    },
+    "san antonio|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Valero Energy",
+        "USAA",
+        "Tesoro Corporation"
+      ]
+    },
+    "buffalo|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "M&T Bank",
+        "National Wrestling Federation",
+        "Bell Aircraft Corporation"
+      ]
+    },
+    "ames|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Workiva",
+        "Metabolic Technologies, Inc.",
+        "BioForce Nanosciences (United States)"
+      ]
+    },
+    "baton rouge|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Albemarle Corporation",
+        "Lamar Advertising Company",
+        "Arkel International"
+      ]
+    },
+    "columbia|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "University of South Carolina System",
+        "AgFirst",
+        "Air South"
+      ]
+    },
+    "new orleans|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Entergy",
+        "Tipitina's Foundation",
+        "Folgers"
+      ]
+    },
+    "corvallis|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "CenterSpace Software",
+        "NuScale",
+        "Oregon Pacific Railroad"
+      ]
+    },
+    "lexington|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "A&W Restaurants",
+        "Clark Material Handling Company",
+        "Fazoli's"
+      ]
+    },
+    "notre dame|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Saint Mary's College Shaheen Bookstore",
+        "Hammes Holy Cross College Bookstore",
+        "Hammes Notre Dame Bookstore"
+      ]
+    },
+    "eugene|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "Q1269052",
+        "Buzz Monkey Software",
+        "Two Guys from Andromeda"
+      ]
+    },
+    "richmond|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Altria",
+        "Dominion Energy",
+        "Markel Corporation"
+      ]
+    },
+    "pullman|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Decagon Devices",
+        "Schweitzer Engineering Laboratories",
+        "Orielle (United States)"
+      ]
+    },
+    "university|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "orlando|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Tupperware",
+        "Aquatica",
+        "Advanced Aviation"
+      ]
+    },
+    "waco|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Alamo Plaza Hotel Courts",
+        "American Income Life Insurance Company",
+        "Brazos Electric Power Cooperative"
+      ]
+    },
+    "denver|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ovintiv",
+        "Newmont Mining Corporation",
+        "Western Union"
+      ]
+    },
+    "worcester|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Providence and Worcester Railroad",
+        "Broken Wall Films",
+        "Commerce Bank & Trust Company"
+      ]
+    },
+    "albuquerque|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Eclipse Aviation",
+        "ABQ RIDE",
+        "Eclipse Aerospace"
+      ]
+    },
+    "newark|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Public Service Enterprise Group",
+        "Audible",
+        "People Express Airlines"
+      ]
+    },
+    "detroit|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "automotive"
+      ],
+      "localCompanies": [
+        "General Motors",
+        "DTE Energy",
+        "Rivian Automotive"
+      ]
+    },
+    "charleston|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Frontier West Virginia",
+        "L.A. Joe Department Store",
+        "West Virginia Media Holdings"
+      ]
+    },
+    "syracuse|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Zimmer",
+        "Ner-A-Car",
+        "Franklin Engine Company"
+      ]
+    },
+    "honolulu|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Liberty House",
+        "Alexander & Baldwin",
+        "Aloha Airlines"
+      ]
+    },
+    "lincoln|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "University of Nebraska system",
+        "Bryan Health",
+        "Cooper Foundation"
+      ]
+    },
+    "winston salem|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Piedmont Airlines",
+        "Reynolds American",
+        "Krispy Kreme"
+      ]
+    },
+    "miami|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Opko Health Inc.",
+        "Seabourn Cruise Line",
+        "Oceania Cruises"
+      ]
+    },
+    "fairfax|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "logistics"
+      ],
+      "localCompanies": [
+        "webMethods",
+        "ThinkGeek",
+        "Trailways Transportation System"
+      ]
+    },
+    "chestnut hill|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "norman|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ideal Homes",
+        "Immuno-Mycologics",
+        "Advanced Processing Technology (United States)"
+      ]
+    },
+    "richardson|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "id Software",
+        "Micrografx",
+        "Lennox International"
+      ]
+    },
+    "milwaukee|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Northwestern Mutual",
+        "Rockwell Automation",
+        "Brady Corporation"
+      ]
+    },
+    "lubbock|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "American State Bank",
+        "Bahama Buck's",
+        "Grinbath"
+      ]
+    },
+    "memphis|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "FedEx",
+        "International Paper",
+        "AutoZone"
+      ]
+    },
+    "burlington|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Burton Snowboards",
+        "Washington County Railroad",
+        "Green Mountain Railroad"
+      ]
+    },
+    "flagstaff|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Mountain Line",
+        "Lion and the Lamb Christian Bookstore Inc",
+        "Northern Arizona University Bookstore"
+      ]
+    },
+    "auburn|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "albany|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "WAMC",
+        "Delaware and Hudson Railway",
+        "State University of New York"
+      ]
+    },
+    "tuscaloosa|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "University of Alabama System",
+        "Alabama Southern Railroad",
+        "CrimsonRide"
+      ]
+    },
+    "waltham|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Raytheon",
+        "Thermo Fisher Scientific Inc.",
+        "Novell"
+      ]
+    },
+    "louisville|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Pearl Izumi",
+        "Storage Technology Corporation",
+        "Deck Nine"
+      ]
+    },
+    "morgantown|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Gabe's",
+        "West Virginia Radio Corporation",
+        "Z Electric Vehicle"
+      ]
+    },
+    "clemson|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Clemson Area Transit",
+        "Clemson Tigers Sports Network",
+        "Wilson Composites (United States)"
+      ]
+    },
+    "galveston|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Grand 1894 Opera House",
+        "Gulf, Colorado and Santa Fe Railway",
+        "American National Insurance Company"
+      ]
+    },
+    "kansas city|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Applebee's",
+        "Kauffman Center for the Performing Arts",
+        "Lyric Opera of Kansas City"
+      ]
+    },
+    "manhattan|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Consolidated Edison",
+        "RKO Pictures",
+        "PR Newswire"
+      ]
+    },
+    "oklahoma city|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Expand Energy",
+        "Devon Energy",
+        "Continental Resources"
+      ]
+    },
+    "charlotte|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Bank of America",
+        "Honeywell International, Inc.",
+        "Duke Energy"
+      ]
+    },
+    "denton|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Peterbilt",
+        "Marmon Motor Company",
+        "Reaper Miniatures"
+      ]
+    },
+    "stillwater|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "las vegas|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "golden|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "merced|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "kingston|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Q407402",
+        "Digicel",
+        "Desnoes & Geddes"
+      ]
+    },
+    "arlington|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "software"
+      ],
+      "localCompanies": [
+        "D. R. Horton",
+        "Six Flags",
+        "Thursby Software"
+      ]
+    },
+    "fayetteville|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Nautilus Productions",
+        "Purolator Filters",
+        "AC Diagnostics (United States)"
+      ]
+    },
+    "reno|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ormat Technologies",
+        "Aerion",
+        "Altairnano"
+      ]
+    },
+    "mississippi state|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "provo|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Qualtrics",
+        "Novell",
+        "Brigham Young University"
+      ]
+    },
+    "villanova|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "san diego|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "electronics",
+        "biotech"
+      ],
+      "localCompanies": [
+        "Qualcomm",
+        "Scripps Health",
+        "General Atomics"
+      ]
+    },
+    "logan|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "rolla|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Culver Props",
+        "InnoCit (United States)",
+        "Frontier Environmental Technology (United States)"
+      ]
+    },
+    "bozeman|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "finance"
+      ],
+      "localCompanies": [
+        "Bozeman Watch Company",
+        "First Security Bank",
+        "Simms Fishing Products"
+      ]
+    },
+    "indianapolis|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "biotech"
+      ],
+      "localCompanies": [
+        "Eli Lilly and Company",
+        "Elevance Health, Inc.",
+        "Emmis Communications"
+      ]
+    },
+    "laramie|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Centennial Airlines",
+        "Firehole Composites",
+        "Alpenglow Instruments (United States )"
+      ]
+    },
+    "houghton|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Great Lakes Sound and Vibration (United States)",
+        "Endres Machining Innovations (United States)",
+        "REL (United States)"
+      ]
+    },
+    "missoula|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Montana Rail Link",
+        "Q4743710",
+        "Bayern Brewing, Inc."
+      ]
+    },
+    "kent|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Cyberian Outpost"
+      ]
+    },
+    "troy|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Meritor",
+        "Altair Engineering",
+        "Kelly Services"
+      ]
+    },
+    "las cruces|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Virgin Galactic",
+        "RoadRUNNER Transit",
+        "Vista Photonics (United States)"
+      ]
+    },
+    "edinburg|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "University of Texas-Pan American University Bookstore"
+      ]
+    },
+    "bethlehem|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ma'an News Agency",
+        "AAU Anastas"
+      ]
+    },
+    "fairbanks|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Everts Air",
+        "University of Alaska System",
+        "Q2926167"
+      ]
+    },
+    "phoenix|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Republic Services",
+        "Tuft & Needle",
+        "Translational Genomics Research Institute"
+      ]
+    },
+    "hoboken|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media"
+      ],
+      "localCompanies": [
+        "Wiley",
+        "Academy Bus",
+        "ENC Press"
+      ]
+    },
+    "fullerton|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "G&L Musical Instruments",
+        "Bootlegger's Brewery",
+        "ThalesRaytheonSystems"
+      ]
+    },
+    "augusta|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "boca raton|united states": {
+      "qid": null,
+      "cityIndustries": [
+        "media",
+        "finance"
+      ],
+      "localCompanies": [
+        "ADT Inc.",
+        "American Media",
+        "Sun Capital Partners"
+      ]
+    },
+    "norfolk|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Affiliated Foods Midwest"
+      ]
+    },
+    "toledo|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": []
+    },
+    "san luis obispo|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Music Man",
+        "iFixit",
+        "Ernie Ball Incorporation"
+      ]
+    },
+    "orono|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Integrity Orthopaedics, Inc."
+      ]
+    },
+    "loma linda|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Loma Linda University Bookstore"
+      ]
+    },
+    "el paso|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Continental Airlines",
+        "Spira Footwear, Inc.",
+        "Chico's Tacos"
+      ]
+    },
+    "lowell|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Wang Laboratories",
+        "Monson Railroad",
+        "Konarka Technologies"
+      ]
+    },
+    "greensboro|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "VF Corporation",
+        "Burlington Industries",
+        "Mack Trucks"
+      ]
+    },
+    "binghamton|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Ansco",
+        "McIntosh Laboratory",
+        "Binghamton Electric"
+      ]
+    },
+    "dekalb|united states": {
+      "qid": null,
+      "cityIndustries": [],
+      "localCompanies": [
+        "Northern Illinois University Bookstore",
+        "Village Commons Bookstore",
+        "The Armoloy Corporation"
+      ]
+    }
+  }
+}

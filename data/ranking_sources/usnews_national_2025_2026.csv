@@ -1,0 +1,395 @@
+name,rank,year
+"Princeton University",1,2025-2026
+"Massachusetts Institute of Technology",2,2025-2026
+"Harvard University",3,2025-2026
+"Stanford University",4,2025-2026
+"Yale University",4,2025-2026
+"University of Chicago",6,2025-2026
+"Duke University",7,2025-2026
+"Johns Hopkins University",7,2025-2026
+"Northwestern University",7,2025-2026
+"University of Pennsylvania",7,2025-2026
+"California Institute of Technology",11,2025-2026
+"Cornell University",12,2025-2026
+"Brown University",13,2025-2026
+"Dartmouth College",13,2025-2026
+"Columbia University",15,2025-2026
+"University of California, Berkeley",15,2025-2026
+"Rice University",17,2025-2026
+"University of California, Los Angeles",17,2025-2026
+"Vanderbilt University",17,2025-2026
+"Carnegie Mellon University",20,2025-2026
+"University of Michigan--Ann Arbor",20,2025-2026
+"University of Notre Dame",20,2025-2026
+"Washington University in St. Louis",20,2025-2026
+"Emory University",24,2025-2026
+"Georgetown University",24,2025-2026
+"University of North Carolina--Chapel Hill",26,2025-2026
+"University of Virginia",26,2025-2026
+"University of Southern California",28,2025-2026
+"University of California San Diego",29,2025-2026
+"The University of Texas--Austin",30,2025-2026
+"University of Florida",30,2025-2026
+"Georgia Institute of Technology",32,2025-2026
+"New York University",32,2025-2026
+"University of California, Davis",32,2025-2026
+"University of California, Irvine",32,2025-2026
+"Boston College",36,2025-2026
+"Tufts University",36,2025-2026
+"University of Illinois Urbana-Champaign",36,2025-2026
+"University of Wisconsin--Madison",36,2025-2026
+"University of California, Santa Barbara",40,2025-2026
+"The Ohio State University",41,2025-2026
+"Boston University",42,2025-2026
+"Rutgers University--New Brunswick",42,2025-2026
+"University of Maryland, College Park",42,2025-2026
+"University of Washington",42,2025-2026
+"Lehigh University",46,2025-2026
+"Northeastern University",46,2025-2026
+"Purdue University--Main Campus",46,2025-2026
+"University of Georgia",46,2025-2026
+"University of Rochester",46,2025-2026
+"Case Western Reserve University",51,2025-2026
+"Florida State University",51,2025-2026
+"Texas A&M University",51,2025-2026
+"Virginia Tech",51,2025-2026
+"Wake Forest University",51,2025-2026
+"William & Mary",51,2025-2026
+"University of California, Merced",57,2025-2026
+"Villanova University",57,2025-2026
+"George Washington University",59,2025-2026
+"Santa Clara University",59,2025-2026
+"Stony Brook University--SUNY",59,2025-2026
+"The Pennsylvania State University--University Park",59,2025-2026
+"University of Minnesota--Twin Cities",59,2025-2026
+"Michigan State University",64,2025-2026
+"North Carolina State University",64,2025-2026
+"Rensselaer Polytechnic Institute",64,2025-2026
+"University of Massachusetts--Amherst",64,2025-2026
+"University of Miami",64,2025-2026
+"Brandeis University",69,2025-2026
+"Tulane University of Louisiana",69,2025-2026
+"University of Connecticut",69,2025-2026
+"University of Pittsburgh",69,2025-2026
+"Binghamton University--SUNY",73,2025-2026
+"Indiana University--Bloomington",73,2025-2026
+"Clemson University",75,2025-2026
+"Rutgers University--Newark",75,2025-2026
+"Syracuse University",75,2025-2026
+"University at Buffalo--SUNY",75,2025-2026
+"University of California, Riverside",75,2025-2026
+"Colorado School of Mines",80,2025-2026
+"Drexel University",80,2025-2026
+"New Jersey Institute of Technology",80,2025-2026
+"Stevens Institute of Technology",80,2025-2026
+"Pepperdine University",84,2025-2026
+"University of Illinois Chicago",84,2025-2026
+"Worcester Polytechnic Institute",84,2025-2026
+"Yeshiva University",84,2025-2026
+"American University",88,2025-2026
+"Baylor University",88,2025-2026
+"Howard University",88,2025-2026
+"Marquette University",88,2025-2026
+"Rochester Institute of Technology",88,2025-2026
+"Southern Methodist University",88,2025-2026
+"University of California, Santa Cruz",88,2025-2026
+"University of Delaware",88,2025-2026
+"University of South Florida",88,2025-2026
+"Florida International University",97,2025-2026
+"Fordham University",97,2025-2026
+"Rutgers University--Camden",97,2025-2026
+"Texas Christian University",97,2025-2026
+"University of Colorado Boulder",97,2025-2026
+"Auburn University",102,2025-2026
+"Gonzaga University",102,2025-2026
+"Loyola Marymount University",102,2025-2026
+"Saint Louis University",102,2025-2026
+"Temple University",102,2025-2026
+"University of Iowa",102,2025-2026
+"University of Missouri",102,2025-2026
+"University of Tennessee--Knoxville",102,2025-2026
+"Brigham Young University",110,2025-2026
+"Chapman University",110,2025-2026
+"The University of Oklahoma",110,2025-2026
+"The University of Texas--Dallas",110,2025-2026
+"University of Oregon",110,2025-2026
+"University of San Diego",110,2025-2026
+"University of San Francisco",110,2025-2026
+"Arizona State University",117,2025-2026
+"Creighton University",117,2025-2026
+"Elon University",117,2025-2026
+"George Mason University",117,2025-2026
+"Illinois Institute of Technology",117,2025-2026
+"Iowa State University of Science and Technology",117,2025-2026
+"San Diego State University",117,2025-2026
+"University of Central Florida",117,2025-2026
+"University of Denver",117,2025-2026
+"University of New Hampshire",117,2025-2026
+"California State University, Long Beach",127,2025-2026
+"University at Albany--SUNY",127,2025-2026
+"University of Arizona",127,2025-2026
+"University of Maryland Baltimore County",127,2025-2026
+"University of South Carolina",127,2025-2026
+"Clark University",132,2025-2026
+"CUNY--City College",132,2025-2026
+"Loyola University Chicago",132,2025-2026
+"Thomas Jefferson University",132,2025-2026
+"University of Alabama at Birmingham",132,2025-2026
+"University of Houston",132,2025-2026
+"University of Vermont",132,2025-2026
+"California State University--Fullerton",139,2025-2026
+"Fairfield University",139,2025-2026
+"University of the Pacific",139,2025-2026
+"Virginia Commonwealth University",139,2025-2026
+"Clarkson University",143,2025-2026
+"Miami University--Oxford",143,2025-2026
+"Oregon State University",143,2025-2026
+"Touro University",143,2025-2026
+"University of Dayton",143,2025-2026
+"University of Kansas",143,2025-2026
+"University of Kentucky",143,2025-2026
+"University of North Carolina at Charlotte",143,2025-2026
+"Colorado State University",151,2025-2026
+"James Madison University",151,2025-2026
+"Seattle University",151,2025-2026
+"St. John's University (NY)",151,2025-2026
+"University of Massachusetts--Lowell",151,2025-2026
+"University of Rhode Island",151,2025-2026
+"University of Utah",151,2025-2026
+"Kansas State University",158,2025-2026
+"Michigan Technological University",158,2025-2026
+"Montclair State University",158,2025-2026
+"Seton Hall University",158,2025-2026
+"Stockton University",158,2025-2026
+"SUNY College of Environmental Science and Forestry",158,2025-2026
+"University of Cincinnati",158,2025-2026
+"University of Louisville",158,2025-2026
+"University of Nebraska -- Lincoln",158,2025-2026
+"University of St. Thomas (MN)",158,2025-2026
+"University of Tulsa",158,2025-2026
+"DePaul University",169,2025-2026
+"Duquesne University",169,2025-2026
+"Florida A&M University",169,2025-2026
+"Louisiana State University--Baton Rouge",169,2025-2026
+"Mercer University",169,2025-2026
+"Rowan University",169,2025-2026
+"The Catholic University of America",169,2025-2026
+"The University of Alabama",169,2025-2026
+"University of Hawaii at Manoa",169,2025-2026
+"University of Mississippi",169,2025-2026
+"California State University--San Bernardino",179,2025-2026
+"Quinnipiac University",179,2025-2026
+"Samford University",179,2025-2026
+"Wayne State University",179,2025-2026
+"Bradley University",183,2025-2026
+"California State University--Fresno",183,2025-2026
+"Drake University",183,2025-2026
+"Florida Atlantic University",183,2025-2026
+"Hofstra University",183,2025-2026
+"Simmons University",183,2025-2026
+"University of Arkansas",183,2025-2026
+"University of Detroit Mercy",183,2025-2026
+"University of Idaho",183,2025-2026
+"East Carolina University",192,2025-2026
+"Indiana University Indianapolis",192,2025-2026
+"Missouri University of Science and Technology",192,2025-2026
+"St. John Fisher University",192,2025-2026
+"University of Nevada--Reno",192,2025-2026
+"Washington State University",192,2025-2026
+"Adelphi University",198,2025-2026
+"Gallaudet University",198,2025-2026
+"Georgia State University",198,2025-2026
+"Ohio University",198,2025-2026
+"Oklahoma State University",198,2025-2026
+"Texas Tech University",198,2025-2026
+"University of North Carolina--Greensboro",198,2025-2026
+"University of North Carolina--Wilmington",198,2025-2026
+"University of St. Thomas (TX)",198,2025-2026
+"Valparaiso University",198,2025-2026
+"Mississippi State University",208,2025-2026
+"Robert Morris University",208,2025-2026
+"San Francisco State University",208,2025-2026
+"University of North Texas",208,2025-2026
+"Xavier University",208,2025-2026
+"Ball State University",213,2025-2026
+"Belmont University",213,2025-2026
+"Chatham University",213,2025-2026
+"Russell Sage College",213,2025-2026
+"The New School",213,2025-2026
+"The University of Texas--Rio Grande Valley",213,2025-2026
+"The University of Texas--San Antonio",213,2025-2026
+"University of La Verne",213,2025-2026
+"University of Massachusetts--Boston",213,2025-2026
+"Illinois State University",222,2025-2026
+"Lipscomb University",222,2025-2026
+"Loyola University New Orleans",222,2025-2026
+"New Mexico State University",222,2025-2026
+"Portland State University",222,2025-2026
+"St. Catherine University",222,2025-2026
+"The University of Texas--Arlington",222,2025-2026
+"University of North Florida",222,2025-2026
+"University of Wyoming",222,2025-2026
+"West Virginia University",222,2025-2026
+"Bethel University (MN)",232,2025-2026
+"Florida Institute of Technology",232,2025-2026
+"Kent State University",232,2025-2026
+"North Carolina Agricultural and Technical State University",232,2025-2026
+"North Dakota State University",232,2025-2026
+"Pacific University",232,2025-2026
+"University of Colorado Denver",232,2025-2026
+"University of Missouri--Kansas City",232,2025-2026
+"University of Nevada--Las Vegas",232,2025-2026
+"Winston-Salem State University",232,2025-2026
+"Andrews University",242,2025-2026
+"Biola University",242,2025-2026
+"D'Youville University",242,2025-2026
+"Grand Valley State University",242,2025-2026
+"Northern Arizona University",242,2025-2026
+"Sacred Heart University",242,2025-2026
+"Seattle Pacific University",242,2025-2026
+"Union University",242,2025-2026
+"University of Alabama at Huntsville",242,2025-2026
+"University of Massachusetts Dartmouth",242,2025-2026
+"University of Missouri--St. Louis",242,2025-2026
+"University of New Mexico",242,2025-2026
+"University of North Dakota",242,2025-2026
+"Utah State University",242,2025-2026
+"West Chester University of Pennsylvania",242,2025-2026
+"California State University--East Bay",257,2025-2026
+"Gannon University",257,2025-2026
+"La Salle University",257,2025-2026
+"Marian University (IN)",257,2025-2026
+"Middle Tennessee State University",257,2025-2026
+"Nova Southeastern University",257,2025-2026
+"Oakland City University",257,2025-2026
+"Sam Houston State University",257,2025-2026
+"South Dakota State University",257,2025-2026
+"Springfield College",257,2025-2026
+"Suffolk University",257,2025-2026
+"Tennessee Tech University",257,2025-2026
+"Texas State University",257,2025-2026
+"The University of Texas--El Paso",257,2025-2026
+"University of Maine",257,2025-2026
+"Western Carolina University",257,2025-2026
+"Augusta University",273,2025-2026
+"Gwynedd Mercy University",273,2025-2026
+"Hampton University",273,2025-2026
+"Marymount University",273,2025-2026
+"Misericordia University",273,2025-2026
+"Pace University",273,2025-2026
+"Regis University",273,2025-2026
+"The Master's University and Seminary",273,2025-2026
+"University of Memphis",273,2025-2026
+"Wichita State University",273,2025-2026
+"Aurora University",283,2025-2026
+"Azusa Pacific University",283,2025-2026
+"Central Michigan University",283,2025-2026
+"DeSales University",283,2025-2026
+"George Fox University",283,2025-2026
+"Maryville University of St. Louis",283,2025-2026
+"Saint Mary's University of Minnesota",283,2025-2026
+"The College of St. Scholastica",283,2025-2026
+"University of South Dakota",283,2025-2026
+"Western New England University",283,2025-2026
+"Bowling Green State University",293,2025-2026
+"Old Dominion University",293,2025-2026
+"The University of Toledo",293,2025-2026
+"University of New England",293,2025-2026
+"University of Puerto Rico--Rio Piedras",293,2025-2026
+"University of St. Francis",293,2025-2026
+"University of the Incarnate Word",293,2025-2026
+"Western Michigan University",293,2025-2026
+"Bellarmine University",301,2025-2026
+"Boise State University",301,2025-2026
+"Dominican University New York",301,2025-2026
+"East Tennessee State University",301,2025-2026
+"Edgewood University",301,2025-2026
+"Harding University",301,2025-2026
+"Immaculata University",301,2025-2026
+"Lesley University",301,2025-2026
+"Northern Illinois University",301,2025-2026
+"Oklahoma City University",301,2025-2026
+"Shenandoah University",301,2025-2026
+"Southern Illinois University--Carbondale",301,2025-2026
+"University of Hartford",301,2025-2026
+"University of Indianapolis",301,2025-2026
+"University of Nebraska Omaha",301,2025-2026
+"University of Wisconsin--Milwaukee",301,2025-2026
+"Widener University",301,2025-2026
+"Concordia University Irvine",318,2025-2026
+"Florida Gulf Coast University",318,2025-2026
+"Kean University",318,2025-2026
+"Louisiana Tech University",318,2025-2026
+"Marshall University",318,2025-2026
+"Montana State University",318,2025-2026
+"Oakland University",318,2025-2026
+"Point Park University",318,2025-2026
+"University of Houston--Clear Lake",318,2025-2026
+"University of Southern Mississippi",318,2025-2026
+"Wilkes University",318,2025-2026
+"Abilene Christian University",329,2025-2026
+"Clark Atlanta University",329,2025-2026
+"Concordia University Wisconsin",329,2025-2026
+"Eastern Kentucky University",329,2025-2026
+"Ferris State University",329,2025-2026
+"Husson University",329,2025-2026
+"Indiana University of Pennsylvania",329,2025-2026
+"Morgan State University",329,2025-2026
+"Radford University",329,2025-2026
+"Texas Woman's University",329,2025-2026
+"The University of Texas at Tyler",329,2025-2026
+"University of Hawaii at Hilo",329,2025-2026
+"University of Lynchburg",329,2025-2026
+"University of Tennessee at Chattanooga",329,2025-2026
+"Campbell University",343,2025-2026
+"Cleveland State University",343,2025-2026
+"Georgia Southern University",343,2025-2026
+"Lincoln Memorial University",343,2025-2026
+"Mount St. Joseph University",343,2025-2026
+"Pontifical Catholic University of Puerto Rico--Ponce",343,2025-2026
+"Prairie View A&M University",343,2025-2026
+"University of Mary",343,2025-2026
+"University of Northern Colorado",343,2025-2026
+"Alvernia University",352,2025-2026
+"Arkansas State University",352,2025-2026
+"Clarke University",352,2025-2026
+"St. Ambrose University",352,2025-2026
+"Texas A & M University-Kingsville",352,2025-2026
+"University of Wisconsin-Oshkosh",352,2025-2026
+"Carson-Newman University",358,2025-2026
+"Daemen University",358,2025-2026
+"Mississippi College",358,2025-2026
+"Missouri State University",358,2025-2026
+"University of Louisiana at Monroe",358,2025-2026
+"Indiana State University",363,2025-2026
+"Jackson State University",363,2025-2026
+"Keiser University",363,2025-2026
+"Southern Illinois University Edwardsville",363,2025-2026
+"Trevecca Nazarene University",363,2025-2026
+"University of Central Arkansas",363,2025-2026
+"University of Montana",363,2025-2026
+"University of South Alabama",363,2025-2026
+"Walsh University",363,2025-2026
+"Western Kentucky University",363,2025-2026
+"Eastern Michigan University",373,2025-2026
+"Kennesaw State University",373,2025-2026
+"Long Island University",373,2025-2026
+"Regent University",373,2025-2026
+"Tarleton State University",373,2025-2026
+"The University of Akron",373,2025-2026
+"University of Findlay",373,2025-2026
+"University of Louisiana at Lafayette",373,2025-2026
+"University of West Georgia",373,2025-2026
+"William Carey University",373,2025-2026
+"Wingate University",373,2025-2026
+"Baker University",384,2025-2026
+"Briar Cliff University",384,2025-2026
+"Capitol Technology University",384,2025-2026
+"Dallas Baptist University",384,2025-2026
+"East Texas A&M University",384,2025-2026
+"Gardner-Webb University",384,2025-2026
+"Mary Baldwin University",384,2025-2026
+"Northern Kentucky University",384,2025-2026
+"Palm Beach Atlantic University",384,2025-2026
+"University of Arkansas--Little Rock",384,2025-2026
+"University of Michigan--Flint",384,2025-2026

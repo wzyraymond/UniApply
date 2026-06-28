@@ -1,0 +1,288 @@
+.editorShell {
+  height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(37, 55, 78, 0.42), transparent 30%),
+    linear-gradient(180deg, #0d1219, #121924 48%, #0b1016);
+  color: #e5edf7;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.editorTopbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.editorTopbar h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.editorTopbar p {
+  margin: 0;
+  color: #95abc4;
+  font-size: 13px;
+}
+
+.editorButtonRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.editorNoticeWrap {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.editorNotice {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #39506f;
+  background: rgba(20, 32, 48, 0.78);
+}
+
+.editorNotice.success {
+  border-color: #2f7d5c;
+  color: #d5f7e7;
+}
+
+.editorNotice.error {
+  border-color: #9e4542;
+  color: #ffd5d1;
+}
+
+.editorLayout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 14px;
+  height: calc(100vh - 120px);
+  min-height: 0;
+}
+
+.editorSidebar,
+.editorCard {
+  border: 1px solid rgba(72, 92, 119, 0.58);
+  border-radius: 16px;
+  background: rgba(15, 21, 29, 0.82);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.24);
+}
+
+.editorSidebar {
+  padding: 12px;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.editorSearch {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #b8c7da;
+}
+
+.editorSearch input,
+.editorFormGrid input,
+.editorTextGrid textarea,
+.algorithmEditor,
+.editorJson,
+.logViewer {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #34465f;
+  border-radius: 10px;
+  background: #101721;
+  color: #edf3fb;
+  padding: 10px 11px;
+  font: inherit;
+}
+
+.editorSchoolList {
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  gap: 8px;
+}
+
+.editorSchoolItem {
+  text-align: left;
+  border: 1px solid #31445d;
+  border-radius: 12px;
+  background: rgba(22, 32, 45, 0.9);
+  padding: 10px 11px;
+  color: #dbe5f1;
+  display: grid;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.editorSchoolItem.active {
+  border-color: #79b0ff;
+  background: rgba(34, 49, 70, 0.98);
+}
+
+.editorSchoolItem span,
+.editorSchoolItem small {
+  color: #95abc4;
+}
+
+.editorMain {
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 14px;
+  min-height: 0;
+  height: 100%;
+}
+
+.editorTabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.editorTabBody {
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  gap: 14px;
+  padding-right: 4px;
+}
+
+.editorGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  gap: 14px;
+}
+
+.editorCard {
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+
+.editorCard h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.editorMuted {
+  margin: 0;
+  color: #8fa5bf;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.editorFormGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.editorFormGrid label,
+.editorTextGrid label,
+.algorithmGrid label,
+.editorJsonLabel {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: #adc0d7;
+}
+
+.editorTextGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.editorTextGrid textarea,
+.algorithmEditor,
+.editorJson {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.previewCard {
+  align-content: start;
+}
+
+.previewGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.previewMetric {
+  border: 1px solid #33475f;
+  border-radius: 12px;
+  background: rgba(18, 28, 40, 0.88);
+  padding: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.previewMetric span {
+  color: #97adca;
+  font-size: 12px;
+}
+
+.previewMetric strong {
+  font-size: 24px;
+}
+
+.previewMetric.overall {
+  grid-column: 1 / -1;
+}
+
+.editorJsonActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.algorithmGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.algorithmEditor {
+  min-height: 340px;
+}
+
+.logViewer {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.editorEmpty {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(72, 92, 119, 0.58);
+  border-radius: 18px;
+  background: rgba(15, 21, 29, 0.82);
+  color: #a8bcd5;
+  text-align: center;
+  padding: 24px;
+}
+
+@media (max-width: 1280px) {
+  .editorLayout,
+  .editorGrid,
+  .algorithmGrid,
+  .editorTextGrid,
+  .editorFormGrid {
+    grid-template-columns: 1fr;
+  }
+}

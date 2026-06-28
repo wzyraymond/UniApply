@@ -1,0 +1,2010 @@
+{
+  "source": "USNews National Universities (Undergraduate)",
+  "totalRows": 393,
+  "matched": 175,
+  "unmatched": 219,
+  "missingSchools": [
+    "University of California San Francisco",
+    "Icahn School of Medicine at Mount Sinai",
+    "University of Texas Southwestern Medical Center Dallas",
+    "Rockefeller University",
+    "Baylor College of Medicine",
+    "University of Colorado Anschutz Medical Campus",
+    "Oregon Health & Science University",
+    "University of Maryland Baltimore",
+    "University of Texas Health Science Center Houston",
+    "University of Texas Health Science Center at San Antonio",
+    "Louisiana State University",
+    "University of Massachusetts Worcester",
+    "Medical University of South Carolina",
+    "Rush University",
+    "Medical College of Wisconsin",
+    "University of Tennessee Health Science Center",
+    "University of Texas Medical Branch Galveston",
+    "University of Oklahoma Health Sciences Center",
+    "University of North Texas Denton",
+    "Oklahoma State University - Stillwater",
+    "City College of New York",
+    "Montana State University Bozeman",
+    "California State University Los Angeles",
+    "State University of New York (SUNY) Upstate Medical Center",
+    "University of Alaska Fairbanks",
+    "California Polytechnic State University San Luis Obispo",
+    "University of Maine Orono",
+    "Loma Linda University",
+    "Embry-Riddle Aeronautical University"
+  ],
+  "items": [
+    {
+      "row": {
+        "name": "William & Mary",
+        "rank": 51,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4828,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Santa Clara University",
+        "rank": 59,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Pepperdine University",
+        "rank": 84,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Worcester Polytechnic Institute",
+        "rank": 84,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4651,
+      "bestSchool": "California Polytechnic State University San Luis Obispo"
+    },
+    {
+      "row": {
+        "name": "Fordham University",
+        "rank": 97,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Rutgers University--Camden",
+        "rank": 97,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Texas Christian University",
+        "rank": 97,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6383,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Gonzaga University",
+        "rank": 102,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7179,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Loyola Marymount University",
+        "rank": 102,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Chapman University",
+        "rank": 110,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "University of San Diego",
+        "rank": 110,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "University of San Francisco",
+        "rank": 110,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8308,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "Creighton University",
+        "rank": 117,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Elon University",
+        "rank": 117,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "California State University, Long Beach",
+        "rank": 127,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "California State University Los Angeles"
+    },
+    {
+      "row": {
+        "name": "Clark University",
+        "rank": 132,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "CUNY--City College",
+        "rank": 132,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5946,
+      "bestSchool": "City College of New York"
+    },
+    {
+      "row": {
+        "name": "Fairfield University",
+        "rank": 139,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6857,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "University of the Pacific",
+        "rank": 139,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7347,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "Clarkson University",
+        "rank": 143,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Miami University--Oxford",
+        "rank": 143,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "Touro University",
+        "rank": 143,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "University of Dayton",
+        "rank": 143,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "James Madison University",
+        "rank": 151,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6222,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Seattle University",
+        "rank": 151,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "St. John's University (NY)",
+        "rank": 151,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7027,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Montclair State University",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Seton Hall University",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Stockton University",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7059,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "SUNY College of Environmental Science and Forestry",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5116,
+      "bestSchool": "Oregon Health & Science University"
+    },
+    {
+      "row": {
+        "name": "University of St. Thomas (MN)",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7451,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "University of Tulsa",
+        "rank": 158,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "DePaul University",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Duquesne University",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Florida A&M University",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6809,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Louisiana State University--Baton Rouge",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8235,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Mercer University",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Rowan University",
+        "rank": 169,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "California State University--San Bernardino",
+        "rank": 179,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7901,
+      "bestSchool": "California State University Los Angeles"
+    },
+    {
+      "row": {
+        "name": "Quinnipiac University",
+        "rank": 179,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Samford University",
+        "rank": 179,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Bradley University",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "California State University--Fresno",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8219,
+      "bestSchool": "California State University Los Angeles"
+    },
+    {
+      "row": {
+        "name": "Drake University",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Hofstra University",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Simmons University",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "University of Detroit Mercy",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6538,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "University of Idaho",
+        "rank": 183,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "East Carolina University",
+        "rank": 192,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "St. John Fisher University",
+        "rank": 192,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6047,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Adelphi University",
+        "rank": 198,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Gallaudet University",
+        "rank": 198,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6857,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Oklahoma State University",
+        "rank": 198,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8197,
+      "bestSchool": "Oklahoma State University - Stillwater"
+    },
+    {
+      "row": {
+        "name": "University of North Carolina--Wilmington",
+        "rank": 198,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7042,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "Valparaiso University",
+        "rank": 198,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Robert Morris University",
+        "rank": 208,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "San Francisco State University",
+        "rank": 208,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "University of North Texas",
+        "rank": 208,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8772,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "Xavier University",
+        "rank": 208,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Ball State University",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.766,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Belmont University",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7179,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Chatham University",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Russell Sage College",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4444,
+      "bestSchool": "University of Massachusetts Worcester"
+    },
+    {
+      "row": {
+        "name": "The New School",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5143,
+      "bestSchool": "University of Massachusetts Worcester"
+    },
+    {
+      "row": {
+        "name": "University of La Verne",
+        "rank": 213,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "Illinois State University",
+        "rank": 222,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8235,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Lipscomb University",
+        "rank": 222,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7059,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Loyola University New Orleans",
+        "rank": 222,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6296,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "St. Catherine University",
+        "rank": 222,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6923,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "University of North Florida",
+        "rank": 222,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7119,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "Bethel University (MN)",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Florida Institute of Technology",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4286,
+      "bestSchool": "California State University Los Angeles"
+    },
+    {
+      "row": {
+        "name": "North Carolina Agricultural and Technical State University",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5133,
+      "bestSchool": "California Polytechnic State University San Luis Obispo"
+    },
+    {
+      "row": {
+        "name": "North Dakota State University",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6909,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Pacific University",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Winston-Salem State University",
+        "rank": 232,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Andrews University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Biola University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7097,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "D'Youville University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Grand Valley State University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Sacred Heart University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6842,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Seattle Pacific University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6129,
+      "bestSchool": "Oregon Health & Science University"
+    },
+    {
+      "row": {
+        "name": "Union University",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "University of Alabama at Huntsville",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6462,
+      "bestSchool": "University of Alaska Fairbanks"
+    },
+    {
+      "row": {
+        "name": "University of Massachusetts Dartmouth",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "University of Massachusetts Worcester"
+    },
+    {
+      "row": {
+        "name": "University of Missouri--St. Louis",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6944,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of North Dakota",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7586,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "West Chester University of Pennsylvania",
+        "rank": 242,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5902,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "California State University--East Bay",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "California State University Los Angeles"
+    },
+    {
+      "row": {
+        "name": "Gannon University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6875,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "La Salle University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Marian University (IN)",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Middle Tennessee State University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6441,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Nova Southeastern University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7037,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Oakland City University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Sam Houston State University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "South Dakota State University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7636,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Springfield College",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4255,
+      "bestSchool": "Medical College of Wisconsin"
+    },
+    {
+      "row": {
+        "name": "Suffolk University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Tennessee Tech University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.65,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Texas State University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "University of Maine",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8636,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "Western Carolina University",
+        "rank": 257,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Gwynedd Mercy University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6154,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Hampton University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Marymount University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Misericordia University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Pace University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7333,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Regis University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8387,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "The Master's University and Seminary",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6032,
+      "bestSchool": "Montana State University Bozeman"
+    },
+    {
+      "row": {
+        "name": "University of Memphis",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "Wichita State University",
+        "rank": 273,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Aurora University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Azusa Pacific University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Central Michigan University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "DeSales University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "George Fox University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Maryville University of St. Louis",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6333,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "Saint Mary's University of Minnesota",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6333,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "The College of St. Scholastica",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5385,
+      "bestSchool": "City College of New York"
+    },
+    {
+      "row": {
+        "name": "University of South Dakota",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7419,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "Western New England University",
+        "rank": 283,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5882,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Bowling Green State University",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "University of New England",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "University of Puerto Rico--Rio Piedras",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5806,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "University of St. Francis",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of the Incarnate Word",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6786,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "Western Michigan University",
+        "rank": 293,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Bellarmine University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Boise State University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8333,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Dominican University New York",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.64,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "East Tennessee State University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Edgewood University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6471,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Harding University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Immaculata University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Lesley University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Oklahoma City University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Oklahoma Health Sciences Center"
+    },
+    {
+      "row": {
+        "name": "Shenandoah University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Southern Illinois University--Carbondale",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.56,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "University of Hartford",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of Indianapolis",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.72,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of Nebraska Omaha",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7241,
+      "bestSchool": "University of Alaska Fairbanks"
+    },
+    {
+      "row": {
+        "name": "Widener University",
+        "rank": 301,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Concordia University Irvine",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.625,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Florida Gulf Coast University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6545,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Kean University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7333,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Louisiana Tech University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.902,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Marshall University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8235,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Montana State University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "Montana State University Bozeman"
+    },
+    {
+      "row": {
+        "name": "Oakland University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8205,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Point Park University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "University of Houston--Clear Lake",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6765,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "University of Southern Mississippi",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6207,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "Wilkes University",
+        "rank": 318,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Abilene Christian University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6296,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Clark Atlanta University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Concordia University Wisconsin",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6061,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "Eastern Kentucky University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Ferris State University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7755,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Husson University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8125,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Indiana University of Pennsylvania",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6429,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "Morgan State University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8163,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Radford University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Texas Woman's University",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "The University of Texas at Tyler",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "University of Hawaii at Hilo",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6792,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "University of Lynchburg",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7111,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "University of Tennessee at Chattanooga",
+        "rank": 329,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6988,
+      "bestSchool": "University of Tennessee Health Science Center"
+    },
+    {
+      "row": {
+        "name": "Campbell University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Cleveland State University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Georgia Southern University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6792,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Lincoln Memorial University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.625,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Mount St. Joseph University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6909,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Pontifical Catholic University of Puerto Rico--Ponce",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5517,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "Prairie View A&M University",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5769,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "University of Mary",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.9,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "University of Northern Colorado",
+        "rank": 343,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6984,
+      "bestSchool": "University of North Texas Denton"
+    },
+    {
+      "row": {
+        "name": "Alvernia University",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Arkansas State University",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7843,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Clarke University",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "St. Ambrose University",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.68,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Texas A & M University-Kingsville",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5357,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "University of Wisconsin-Oshkosh",
+        "rank": 352,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6545,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "Carson-Newman University",
+        "rank": 358,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Daemen University",
+        "rank": 358,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6875,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Mississippi College",
+        "rank": 358,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.4255,
+      "bestSchool": "Medical College of Wisconsin"
+    },
+    {
+      "row": {
+        "name": "Missouri State University",
+        "rank": 358,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7843,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "University of Louisiana at Monroe",
+        "rank": 358,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7077,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "Indiana State University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.88,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Jackson State University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.76,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Keiser University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Southern Illinois University Edwardsville",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5195,
+      "bestSchool": "Oklahoma State University - Stillwater"
+    },
+    {
+      "row": {
+        "name": "Trevecca Nazarene University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6122,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "University of Central Arkansas",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "University of Alaska Fairbanks"
+    },
+    {
+      "row": {
+        "name": "University of South Alabama",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7302,
+      "bestSchool": "Medical University of South Carolina"
+    },
+    {
+      "row": {
+        "name": "Walsh University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8387,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Western Kentucky University",
+        "rank": 363,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Eastern Michigan University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Kennesaw State University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7451,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Long Island University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Regent University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Tarleton State University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7451,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "The University of Akron",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of Maryland Baltimore"
+    },
+    {
+      "row": {
+        "name": "University of Findlay",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of Louisiana at Lafayette",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "University of West Georgia",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.72,
+      "bestSchool": "University of California San Francisco"
+    },
+    {
+      "row": {
+        "name": "William Carey University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.68,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Wingate University",
+        "rank": 373,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "Baker University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Briar Cliff University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Capitol Technology University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "Rockefeller University"
+    },
+    {
+      "row": {
+        "name": "Dallas Baptist University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6122,
+      "bestSchool": "Louisiana State University"
+    },
+    {
+      "row": {
+        "name": "East Texas A&M University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Gardner-Webb University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.6316,
+      "bestSchool": "Rush University"
+    },
+    {
+      "row": {
+        "name": "Mary Baldwin University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "Loma Linda University"
+    },
+    {
+      "row": {
+        "name": "Northern Kentucky University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.625,
+      "bestSchool": "Oregon Health & Science University"
+    },
+    {
+      "row": {
+        "name": "Palm Beach Atlantic University",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.5758,
+      "bestSchool": "Oregon Health & Science University"
+    },
+    {
+      "row": {
+        "name": "University of Arkansas--Little Rock",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.678,
+      "bestSchool": "University of Maine Orono"
+    },
+    {
+      "row": {
+        "name": "University of Michigan--Flint",
+        "rank": 384,
+        "year": "2025-2026"
+      },
+      "bestScore": 0.7308,
+      "bestSchool": "University of California San Francisco"
+    }
+  ]
+}

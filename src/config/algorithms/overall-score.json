@@ -1,0 +1,23 @@
+{
+  "rankToScore": {
+    "defaultWhenMissing": 60,
+    "logBaseOffset": 102,
+    "logMultiplier": 16.5,
+    "minimum": 0,
+    "maximum": 100
+  },
+  "weights": {
+    "rank": 0.3,
+    "safety": 0.15,
+    "value": 0.15,
+    "employment": 0.2,
+    "internship": 0.2
+  },
+  "calibration": {
+    "baseOffset": 62,
+    "neutralScore": 50,
+    "stretch": 1.05,
+    "minimum": 0,
+    "maximum": 100
+  }
+}

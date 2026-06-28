@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-04-08T10:45:48.347Z",
+  "dryRun": false,
+  "totalSchools": 526,
+  "processedSchools": 526,
+  "schoolQidsResolved": 489,
+  "cityPopulationUpdated": 510,
+  "cityZhUpdated": 511,
+  "schoolPopulationUpdated": 751,
+  "studentFacultyRatioUpdated": 302,
+  "nobelUpdated": 55,
+  "cityIndustriesUpdated": 309,
+  "localCompaniesUpdated": 443
+}

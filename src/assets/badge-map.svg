@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" fill="none">
+  <rect width="320" height="240" rx="36" fill="#10263B"/>
+  <rect x="20" y="20" width="280" height="200" rx="28" fill="#173551"/>
+  <path d="M54 142C82 111 112 95 141 92C171 89 196 98 222 114C247 130 261 146 282 162" stroke="#7EE2D7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="95" cy="118" r="18" fill="#F8F9FB"/>
+  <circle cx="95" cy="118" r="8" fill="#20B8A9"/>
+  <circle cx="217" cy="112" r="14" fill="#D1F5EF"/>
+  <circle cx="217" cy="112" r="6" fill="#20B8A9"/>
+  <circle cx="252" cy="165" r="12" fill="#D1F5EF"/>
+  <circle cx="252" cy="165" r="5" fill="#20B8A9"/>
+  <text x="34" y="52" fill="#F8F9FB" font-size="24" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Map</text>
+  <text x="34" y="196" fill="#9EC4DA" font-size="18" font-family="Segoe UI, Arial, sans-serif">Global school search</text>
+</svg>

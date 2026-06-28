@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-04-07T13:14:50.546Z",
+  "dryRun": false,
+  "processedSchools": 204,
+  "totalSchools": 526,
+  "stats": {
+    "wikidataMatched": 0,
+    "usnewsFactHits": 180,
+    "xuanxiaoMajorHits": 0,
+    "wikipediaHits": 0,
+    "cityPopulationHits": 195,
+    "schoolPopulationHits": 180,
+    "tuitionHits": 176,
+    "admissionHits": 180,
+    "ratioHits": 180,
+    "nobelHits": 0,
+    "companyHits": 183,
+    "weatherHits": 204
+  },
+  "usnews": {
+    "source": "USNews National Universities (Undergraduate)",
+    "totalRows": 393,
+    "matchedRows": 180,
+    "missingRows": [
+      {
+        "id": "u-110699",
+        "name": "University of California San Francisco"
+      },
+      {
+        "id": "u-193405",
+        "name": "Icahn School of Medicine at Mount Sinai"
+      },
+      {
+        "id": "u-228635",
+        "name": "University of Texas Southwestern Medical Center Dallas"
+      },
+      {
+        "id": "u-195049",
+        "name": "Rockefeller University"
+      },
+      {
+        "id": "u-223223",
+        "name": "Baylor College of Medicine"
+      },
+      {
+        "id": "u-529678",
+        "name": "University of Colorado Anschutz Medical Campus"
+      },
+      {
+        "id": "u-209490",
+        "name": "Oregon Health & Science University"
+      },
+      {
+        "id": "u-163259",
+        "name": "University of Maryland Baltimore"
+      },
+      {
+        "id": "u-229300",
+        "name": "University of Texas Health Science Center Houston"
+      },
+      {
+        "id": "u-228644",
+        "name": "University of Texas Health Science Center at San Antonio"
+      },
+      {
+        "id": "u-166708",
+        "name": "University of Massachusetts Worcester"
+      },
+      {
+        "id": "u-218335",
+        "name": "Medical University of South Carolina"
+      },
+      {
+        "id": "u-148511",
+        "name": "Rush University"
+      },
+      {
+        "id": "u-239169",
+        "name": "Medical College of Wisconsin"
+      },
+      {
+        "id": "u-499917",
+        "name": "University of Tennessee Health Science Center"
+      },
+      {
+        "id": "u-228653",
+        "name": "University of Texas Medical Branch Galveston"
+      },
+      {
+        "id": "u-207342",
+        "name": "University of Oklahoma Health Sciences Center"
+      },
+      {
+        "id": "u-530209",
+        "name": "California State University Los Angeles"
+      },
+      {
+        "id": "u-529713",
+        "name": "State University of New York (SUNY) Upstate Medical Center"
+      },
+      {
+        "id": "u-102614",
+        "name": "University of Alaska Fairbanks"
+      },
+      {
+        "id": "u-529933",
+        "name": "Arizona State University-Downtown Phoenix"
+      },
+      {
+        "id": "u-110422",
+        "name": "California Polytechnic State University San Luis Obispo"
+      },
+      {
+        "id": "u-117636",
+        "name": "Loma Linda University"
+      },
+      {
+        "id": "u-133553",
+        "name": "Embry-Riddle Aeronautical University"
+      }
+    ]
+  },
+  "notes": [
+    "This summary reflects coverage for the latest profile refresh only.",
+    "Chinese student share and Chinese-friendly score were intentionally left unavailable unless a stable school-level source exists."
+  ]
+}

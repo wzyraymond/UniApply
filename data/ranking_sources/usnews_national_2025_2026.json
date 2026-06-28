@@ -1,0 +1,1972 @@
+{
+  "source": "US News Best Colleges - National Universities",
+  "year": "2025-2026",
+  "count": 393,
+  "items": [
+    {
+      "name": "Princeton University",
+      "rank": 1,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Massachusetts Institute of Technology",
+      "rank": 2,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Harvard University",
+      "rank": 3,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Stanford University",
+      "rank": 4,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Yale University",
+      "rank": 4,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Chicago",
+      "rank": 6,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Duke University",
+      "rank": 7,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Johns Hopkins University",
+      "rank": 7,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Northwestern University",
+      "rank": 7,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Pennsylvania",
+      "rank": 7,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California Institute of Technology",
+      "rank": 11,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Cornell University",
+      "rank": 12,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Brown University",
+      "rank": 13,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Dartmouth College",
+      "rank": 13,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Columbia University",
+      "rank": 15,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Berkeley",
+      "rank": 15,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rice University",
+      "rank": 17,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Los Angeles",
+      "rank": 17,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Vanderbilt University",
+      "rank": 17,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "rank": 20,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Michigan--Ann Arbor",
+      "rank": 20,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Notre Dame",
+      "rank": 20,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Washington University in St. Louis",
+      "rank": 20,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Emory University",
+      "rank": 24,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Georgetown University",
+      "rank": 24,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Carolina--Chapel Hill",
+      "rank": 26,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Virginia",
+      "rank": 26,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Southern California",
+      "rank": 28,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California San Diego",
+      "rank": 29,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--Austin",
+      "rank": 30,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Florida",
+      "rank": 30,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Georgia Institute of Technology",
+      "rank": 32,
+      "year": "2025-2026"
+    },
+    {
+      "name": "New York University",
+      "rank": 32,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Davis",
+      "rank": 32,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Irvine",
+      "rank": 32,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Boston College",
+      "rank": 36,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Tufts University",
+      "rank": 36,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Illinois Urbana-Champaign",
+      "rank": 36,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Wisconsin--Madison",
+      "rank": 36,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Santa Barbara",
+      "rank": 40,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The Ohio State University",
+      "rank": 41,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Boston University",
+      "rank": 42,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rutgers University--New Brunswick",
+      "rank": 42,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Maryland, College Park",
+      "rank": 42,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Washington",
+      "rank": 42,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Lehigh University",
+      "rank": 46,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Northeastern University",
+      "rank": 46,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Purdue University--Main Campus",
+      "rank": 46,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Georgia",
+      "rank": 46,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Rochester",
+      "rank": 46,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Case Western Reserve University",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida State University",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas A&M University",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Virginia Tech",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Wake Forest University",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "William & Mary",
+      "rank": 51,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Merced",
+      "rank": 57,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Villanova University",
+      "rank": 57,
+      "year": "2025-2026"
+    },
+    {
+      "name": "George Washington University",
+      "rank": 59,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Santa Clara University",
+      "rank": 59,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Stony Brook University--SUNY",
+      "rank": 59,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The Pennsylvania State University--University Park",
+      "rank": 59,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Minnesota--Twin Cities",
+      "rank": 59,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Michigan State University",
+      "rank": 64,
+      "year": "2025-2026"
+    },
+    {
+      "name": "North Carolina State University",
+      "rank": 64,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rensselaer Polytechnic Institute",
+      "rank": 64,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Massachusetts--Amherst",
+      "rank": 64,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Miami",
+      "rank": 64,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Brandeis University",
+      "rank": 69,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Tulane University of Louisiana",
+      "rank": 69,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Connecticut",
+      "rank": 69,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Pittsburgh",
+      "rank": 69,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Binghamton University--SUNY",
+      "rank": 73,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Indiana University--Bloomington",
+      "rank": 73,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Clemson University",
+      "rank": 75,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rutgers University--Newark",
+      "rank": 75,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Syracuse University",
+      "rank": 75,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University at Buffalo--SUNY",
+      "rank": 75,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Riverside",
+      "rank": 75,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Colorado School of Mines",
+      "rank": 80,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Drexel University",
+      "rank": 80,
+      "year": "2025-2026"
+    },
+    {
+      "name": "New Jersey Institute of Technology",
+      "rank": 80,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Stevens Institute of Technology",
+      "rank": 80,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Pepperdine University",
+      "rank": 84,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Illinois Chicago",
+      "rank": 84,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Worcester Polytechnic Institute",
+      "rank": 84,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Yeshiva University",
+      "rank": 84,
+      "year": "2025-2026"
+    },
+    {
+      "name": "American University",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Baylor University",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Howard University",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Marquette University",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rochester Institute of Technology",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Southern Methodist University",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of California, Santa Cruz",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Delaware",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of South Florida",
+      "rank": 88,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida International University",
+      "rank": 97,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Fordham University",
+      "rank": 97,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rutgers University--Camden",
+      "rank": 97,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas Christian University",
+      "rank": 97,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Colorado Boulder",
+      "rank": 97,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Auburn University",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Gonzaga University",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Loyola Marymount University",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Saint Louis University",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Temple University",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Iowa",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Missouri",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Tennessee--Knoxville",
+      "rank": 102,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Brigham Young University",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Chapman University",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Oklahoma",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--Dallas",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Oregon",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of San Diego",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of San Francisco",
+      "rank": 110,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Arizona State University",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Creighton University",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Elon University",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "George Mason University",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Illinois Institute of Technology",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Iowa State University of Science and Technology",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "San Diego State University",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Central Florida",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Denver",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of New Hampshire",
+      "rank": 117,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California State University, Long Beach",
+      "rank": 127,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University at Albany--SUNY",
+      "rank": 127,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Arizona",
+      "rank": 127,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Maryland Baltimore County",
+      "rank": 127,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of South Carolina",
+      "rank": 127,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Clark University",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "CUNY--City College",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Loyola University Chicago",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Thomas Jefferson University",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Alabama at Birmingham",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Houston",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Vermont",
+      "rank": 132,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California State University--Fullerton",
+      "rank": 139,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Fairfield University",
+      "rank": 139,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of the Pacific",
+      "rank": 139,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Virginia Commonwealth University",
+      "rank": 139,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Clarkson University",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Miami University--Oxford",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Oregon State University",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Touro University",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Dayton",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Kansas",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Kentucky",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Carolina at Charlotte",
+      "rank": 143,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Colorado State University",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "James Madison University",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Seattle University",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "St. John's University (NY)",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Massachusetts--Lowell",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Rhode Island",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Utah",
+      "rank": 151,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Kansas State University",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Michigan Technological University",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Montclair State University",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Seton Hall University",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Stockton University",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "SUNY College of Environmental Science and Forestry",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Cincinnati",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Louisville",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Nebraska -- Lincoln",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of St. Thomas (MN)",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Tulsa",
+      "rank": 158,
+      "year": "2025-2026"
+    },
+    {
+      "name": "DePaul University",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Duquesne University",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida A&M University",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Louisiana State University--Baton Rouge",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Mercer University",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Rowan University",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The Catholic University of America",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Alabama",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Hawaii at Manoa",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Mississippi",
+      "rank": 169,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California State University--San Bernardino",
+      "rank": 179,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Quinnipiac University",
+      "rank": 179,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Samford University",
+      "rank": 179,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Wayne State University",
+      "rank": 179,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Bradley University",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California State University--Fresno",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Drake University",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida Atlantic University",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Hofstra University",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Simmons University",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Arkansas",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Detroit Mercy",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Idaho",
+      "rank": 183,
+      "year": "2025-2026"
+    },
+    {
+      "name": "East Carolina University",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Indiana University Indianapolis",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Missouri University of Science and Technology",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "St. John Fisher University",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Nevada--Reno",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Washington State University",
+      "rank": 192,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Adelphi University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Gallaudet University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Georgia State University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Ohio University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Oklahoma State University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas Tech University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Carolina--Greensboro",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Carolina--Wilmington",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Valparaiso University",
+      "rank": 198,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Mississippi State University",
+      "rank": 208,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Robert Morris University",
+      "rank": 208,
+      "year": "2025-2026"
+    },
+    {
+      "name": "San Francisco State University",
+      "rank": 208,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Texas",
+      "rank": 208,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Xavier University",
+      "rank": 208,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Ball State University",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Belmont University",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Chatham University",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Russell Sage College",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The New School",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--Rio Grande Valley",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--San Antonio",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of La Verne",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Massachusetts--Boston",
+      "rank": 213,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Illinois State University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Lipscomb University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Loyola University New Orleans",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "New Mexico State University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Portland State University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "St. Catherine University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--Arlington",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Florida",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Wyoming",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "West Virginia University",
+      "rank": 222,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Bethel University (MN)",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida Institute of Technology",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Kent State University",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "North Carolina Agricultural and Technical State University",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "North Dakota State University",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Pacific University",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Colorado Denver",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Missouri--Kansas City",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Nevada--Las Vegas",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Winston-Salem State University",
+      "rank": 232,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Andrews University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Biola University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "D'Youville University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Grand Valley State University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Northern Arizona University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Sacred Heart University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Seattle Pacific University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Union University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Alabama at Huntsville",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Massachusetts Dartmouth",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Missouri--St. Louis",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of New Mexico",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of North Dakota",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Utah State University",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "West Chester University of Pennsylvania",
+      "rank": 242,
+      "year": "2025-2026"
+    },
+    {
+      "name": "California State University--East Bay",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Gannon University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "La Salle University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Marian University (IN)",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Middle Tennessee State University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Nova Southeastern University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Oakland City University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Sam Houston State University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "South Dakota State University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Springfield College",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Suffolk University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Tennessee Tech University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas State University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas--El Paso",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Maine",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Western Carolina University",
+      "rank": 257,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Augusta University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Gwynedd Mercy University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Hampton University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Marymount University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Misericordia University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Pace University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Regis University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The Master's University and Seminary",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Memphis",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Wichita State University",
+      "rank": 273,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Aurora University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Azusa Pacific University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Central Michigan University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "DeSales University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "George Fox University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Maryville University of St. Louis",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Saint Mary's University of Minnesota",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The College of St. Scholastica",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of South Dakota",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Western New England University",
+      "rank": 283,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Bowling Green State University",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Old Dominion University",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Toledo",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of New England",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Puerto Rico--Rio Piedras",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of St. Francis",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of the Incarnate Word",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Western Michigan University",
+      "rank": 293,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Bellarmine University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Boise State University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Dominican University New York",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "East Tennessee State University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Edgewood University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Harding University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Immaculata University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Lesley University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Northern Illinois University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Oklahoma City University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Shenandoah University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Southern Illinois University--Carbondale",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Hartford",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Indianapolis",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Nebraska Omaha",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Wisconsin--Milwaukee",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Widener University",
+      "rank": 301,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Concordia University Irvine",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Florida Gulf Coast University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Kean University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Louisiana Tech University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Marshall University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Montana State University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Oakland University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Point Park University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Houston--Clear Lake",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Southern Mississippi",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Wilkes University",
+      "rank": 318,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Abilene Christian University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Clark Atlanta University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Concordia University Wisconsin",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Eastern Kentucky University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Ferris State University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Husson University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Indiana University of Pennsylvania",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Morgan State University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Radford University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas Woman's University",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Texas at Tyler",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Hawaii at Hilo",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Lynchburg",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Tennessee at Chattanooga",
+      "rank": 329,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Campbell University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Cleveland State University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Georgia Southern University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Lincoln Memorial University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Mount St. Joseph University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Pontifical Catholic University of Puerto Rico--Ponce",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Prairie View A&M University",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Mary",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Northern Colorado",
+      "rank": 343,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Alvernia University",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Arkansas State University",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Clarke University",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "St. Ambrose University",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Texas A & M University-Kingsville",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Wisconsin-Oshkosh",
+      "rank": 352,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Carson-Newman University",
+      "rank": 358,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Daemen University",
+      "rank": 358,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Mississippi College",
+      "rank": 358,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Missouri State University",
+      "rank": 358,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Louisiana at Monroe",
+      "rank": 358,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Indiana State University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Jackson State University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Keiser University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Southern Illinois University Edwardsville",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Trevecca Nazarene University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Central Arkansas",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Montana",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of South Alabama",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Walsh University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Western Kentucky University",
+      "rank": 363,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Eastern Michigan University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Kennesaw State University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Long Island University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Regent University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Tarleton State University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "The University of Akron",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Findlay",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Louisiana at Lafayette",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of West Georgia",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "William Carey University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Wingate University",
+      "rank": 373,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Baker University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Briar Cliff University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Capitol Technology University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Dallas Baptist University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "East Texas A&M University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Gardner-Webb University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Mary Baldwin University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Northern Kentucky University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "Palm Beach Atlantic University",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Arkansas--Little Rock",
+      "rank": 384,
+      "year": "2025-2026"
+    },
+    {
+      "name": "University of Michigan--Flint",
+      "rank": 384,
+      "year": "2025-2026"
+    }
+  ]
+}

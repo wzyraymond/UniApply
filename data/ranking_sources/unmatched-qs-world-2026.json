@@ -1,0 +1,4548 @@
+{
+  "source": "QS World University Rankings 2026",
+  "totalRows": 1503,
+  "matched": 284,
+  "unmatched": 1222,
+  "missingSchools": [
+    "Karolinska Institutet",
+    "Free University of Berlin",
+    "King Abdullah University of Science & Technology",
+    "Weizmann Institute of Science",
+    "University of Gottingen",
+    "Medical University of Vienna",
+    "Eberhard Karls University of Tubingen",
+    "Vita-Salute San Raffaele University",
+    "University of Wurzburg",
+    "Johannes Gutenberg University of Mainz",
+    "University of Cologne",
+    "Cankaya University",
+    "Jiangsu University",
+    "Korea Advanced Institute of Science & Technology",
+    "Northwest A&F University - China",
+    "Westlake University",
+    "ShanghaiTech University",
+    "Zhejiang Normal University",
+    "Qingdao University",
+    "Nanjing Forestry University",
+    "Fuzhou University",
+    "Central China Normal University",
+    "Nanjing University of Information Science & Technology",
+    "University of South Australia",
+    "Xidian University",
+    "Guangzhou University",
+    "Peking Union Medical College",
+    "Southwestern University of Finance & Economics - China",
+    "Guangdong University of Technology",
+    "National Yunlin University of Science and Technology",
+    "Hang Seng University of Hong Kong",
+    "Hong Kong Shue Yan University",
+    "Chu Hai College of Higher Education",
+    "Hong Kong Academy for Performing Arts",
+    "Tung Wah College",
+    "UOW College Hong Kong",
+    "Caritas Institute of Higher Education",
+    "Gratia Christian College"
+  ],
+  "items": [
+    {
+      "row": {
+        "name": "Massachusetts Institute of Technology (MIT)",
+        "rank": "1",
+        "year": "2026"
+      },
+      "bestScore": 0.6437,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Stanford University",
+        "rank": "3",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Harvard University",
+        "rank": "5",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "California Institute of Technology (Caltech)",
+        "rank": "10",
+        "year": "2026"
+      },
+      "bestScore": 0.6429,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "University of Chicago",
+        "rank": "13",
+        "year": "2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Munich"
+    },
+    {
+      "row": {
+        "name": "University of Pennsylvania",
+        "rank": "15",
+        "year": "2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Cornell University",
+        "rank": "16",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Sorbonne Universite"
+    },
+    {
+      "row": {
+        "name": "University of California, Berkeley (UCB)",
+        "rank": "17",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "The University of New South Wales",
+        "rank": "20",
+        "year": "2026"
+      },
+      "bestScore": 0.7917,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Yale University",
+        "rank": "21",
+        "year": "2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Johns Hopkins University",
+        "rank": "24",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Princeton University",
+        "rank": "25",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Columbia University",
+        "rank": "38",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Institut Polytechnique de Paris",
+        "rank": "41",
+        "year": "2026"
+      },
+      "bestScore": 0.4211,
+      "bestSchool": "Weizmann Institute of Science"
+    },
+    {
+      "row": {
+        "name": "Northwestern University",
+        "rank": "42",
+        "year": "2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "University of Michigan-Ann Arbor",
+        "rank": "45",
+        "year": "2026"
+      },
+      "bestScore": 0.6923,
+      "bestSchool": "University of Munich"
+    },
+    {
+      "row": {
+        "name": "University of California, Los Angeles (UCLA)",
+        "rank": "46",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Carnegie Mellon University",
+        "rank": "52",
+        "year": "2026"
+      },
+      "bestScore": 0.6522,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "New York University (NYU)",
+        "rank": "55",
+        "year": "2026"
+      },
+      "bestScore": 0.7027,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Ludwig-Maximilians-Universität Mü nchen",
+        "rank": "58",
+        "year": "2026"
+      },
+      "bestScore": 0.5588,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Duke University",
+        "rank": "62",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "The University of Auckland",
+        "rank": "65",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "University of California, San Diego (UCSD)",
+        "rank": "66",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Texas at Austin",
+        "rank": "68",
+        "year": "2026"
+      },
+      "bestScore": 0.7241,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Brown University",
+        "rank": "69",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Sorbonne Universite"
+    },
+    {
+      "row": {
+        "name": "University of Illinois at Urbana- Champaign",
+        "rank": "70",
+        "year": "2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Washington",
+        "rank": "81",
+        "year": "2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Pennsylvania State University",
+        "rank": "82",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universidad de Buenos Aires",
+        "rank": "84",
+        "year": "2026"
+      },
+      "bestScore": 0.5455,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Boston University",
+        "rank": "88",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Freie Universität Berlin",
+        "rank": "88",
+        "year": "2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Purdue University",
+        "rank": "88",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Karlsruhe Institute of Technology (KIT)",
+        "rank": "98",
+        "year": "2026"
+      },
+      "bestScore": 0.6506,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Politecnico di Milano",
+        "rank": "98",
+        "year": "2026"
+      },
+      "bestScore": 0.4211,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Lomonosov Moscow State University",
+        "rank": "105",
+        "year": "2026"
+      },
+      "bestScore": 0.6154,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universidade de São Paulo (USP)",
+        "rank": "108",
+        "year": "2026"
+      },
+      "bestScore": 0.6364,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "University of Wisconsin-Madison",
+        "rank": "110",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "University of St Andrews",
+        "rank": "113",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Aalto University",
+        "rank": "114",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "University of California, Davis",
+        "rank": "114",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Pontificia Universidad Católica de Chile",
+        "rank": "116",
+        "year": "2026"
+      },
+      "bestScore": 0.5217,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Rice University",
+        "rank": "119",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Georgia Institute of Technology",
+        "rank": "123",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Delhi (IITD)",
+        "rank": "123",
+        "year": "2026"
+      },
+      "bestScore": 0.6279,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Universiti Kebangsaan Malaysia (UKM)",
+        "rank": "126",
+        "year": "2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Bombay (IITB)",
+        "rank": "129",
+        "year": "2026"
+      },
+      "bestScore": 0.6207,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "University of Bath",
+        "rank": "132",
+        "year": "2026"
+      },
+      "bestScore": 0.8649,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Universiti Putra Malaysia (UPM)",
+        "rank": "134",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Universidad Nacional Autónoma de Mé xico (UNAM)",
+        "rank": "136",
+        "year": "2026"
+      },
+      "bestScore": 0.4638,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Eindhoven University of Technology",
+        "rank": "140",
+        "year": "2026"
+      },
+      "bestScore": 0.8529,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of North Carolina, Chapel Hill",
+        "rank": "140",
+        "year": "2026"
+      },
+      "bestScore": 0.807,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Texas A&M University",
+        "rank": "144",
+        "year": "2026"
+      },
+      "bestScore": 0.8077,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "Technische Universität Berlin",
+        "rank": "145",
+        "year": "2026"
+      },
+      "bestScore": 0.7037,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "University of Southern California",
+        "rank": "146",
+        "year": "2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Cape Town",
+        "rank": "150",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Michigan State University",
+        "rank": "161",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Chalmers University of Technology",
+        "rank": "165",
+        "year": "2026"
+      },
+      "bestScore": 0.7761,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Al-Farabi Kazakh National University",
+        "rank": "166",
+        "year": "2026"
+      },
+      "bestScore": 0.597,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "Washington University in St. Louis",
+        "rank": "167",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Universitat Autónoma de Barcelona",
+        "rank": "172",
+        "year": "2026"
+      },
+      "bestScore": 0.5556,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Arizona State University",
+        "rank": "173",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universidad de Chile",
+        "rank": "173",
+        "year": "2026"
+      },
+      "bestScore": 0.6341,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of California, Santa Barbara (UCSB)",
+        "rank": "179",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Madras (IITM)",
+        "rank": "180",
+        "year": "2026"
+      },
+      "bestScore": 0.6207,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Emory University",
+        "rank": "182",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Tecnológico de Monterrey (ITESM)",
+        "rank": "187",
+        "year": "2026"
+      },
+      "bestScore": 0.4,
+      "bestSchool": "Karolinska Institutet"
+    },
+    {
+      "row": {
+        "name": "University Complutense Madrid",
+        "rank": "187",
+        "year": "2026"
+      },
+      "bestScore": 0.625,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "UNIVERSITAS INDONESIA",
+        "rank": "189",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Ohio State University",
+        "rank": "190",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Waseda University",
+        "rank": "196",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Otago",
+        "rank": "197",
+        "year": "2026"
+      },
+      "bestScore": 0.8421,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Vienna University of Technology",
+        "rank": "197",
+        "year": "2026"
+      },
+      "bestScore": 0.8308,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Universität Freiburg",
+        "rank": "201",
+        "year": "2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Twente",
+        "rank": "203",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Ecole Normale Supérieure de Lyon",
+        "rank": "205",
+        "year": "2026"
+      },
+      "bestScore": 0.4828,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidad Autónoma de Madrid",
+        "rank": "206",
+        "year": "2026"
+      },
+      "bestScore": 0.4898,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Maryland, College Park",
+        "rank": "207",
+        "year": "2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "University of Minnesota (System)",
+        "rank": "210",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Universidad de Los Andes Colombia",
+        "rank": "212",
+        "year": "2026"
+      },
+      "bestScore": 0.5634,
+      "bestSchool": "Anhui University of Finance & Economics"
+    },
+    {
+      "row": {
+        "name": "University of Florida",
+        "rank": "212",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Eberhard Karls Universität Tübingen",
+        "rank": "215",
+        "year": "2026"
+      },
+      "bestScore": 0.9167,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Kharagpur (IITKGP)",
+        "rank": "215",
+        "year": "2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Keio University",
+        "rank": "215",
+        "year": "2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Science (IISc) Bangalore",
+        "rank": "219",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Weizmann Institute of Science"
+    },
+    {
+      "row": {
+        "name": "Chulalongkorn University",
+        "rank": "221",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Kanpur (IITK)",
+        "rank": "222",
+        "year": "2026"
+      },
+      "bestScore": 0.6207,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Universitas Gadjah Mada",
+        "rank": "224",
+        "year": "2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "Loughborough University",
+        "rank": "225",
+        "year": "2026"
+      },
+      "bestScore": 0.65,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Massey University",
+        "rank": "230",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universität Erlangen-Nürnberg",
+        "rank": "232",
+        "year": "2026"
+      },
+      "bestScore": 0.6275,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Universidade Estadual de Campinas (Unicamp)",
+        "rank": "233",
+        "year": "2026"
+      },
+      "bestScore": 0.52,
+      "bestSchool": "University of Padua"
+    },
+    {
+      "row": {
+        "name": "University of Rochester",
+        "rank": "236",
+        "year": "2026"
+      },
+      "bestScore": 0.7619,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "American University of Beirut (AUB)",
+        "rank": "237",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of Porto",
+        "rank": "237",
+        "year": "2026"
+      },
+      "bestScore": 0.8421,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Victoria University of Wellington",
+        "rank": "240",
+        "year": "2026"
+      },
+      "bestScore": 0.6897,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Politecnico di Torino",
+        "rank": "242",
+        "year": "2026"
+      },
+      "bestScore": 0.4118,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Georg-August-Universität Göttingen",
+        "rank": "243",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "University College Cork",
+        "rank": "246",
+        "year": "2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Dartmouth College",
+        "rank": "247",
+        "year": "2026"
+      },
+      "bestScore": 0.6429,
+      "bestSchool": "UOW College Hong Kong"
+    },
+    {
+      "row": {
+        "name": "University of Massachusetts, Amherst",
+        "rank": "247",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Vanderbilt University",
+        "rank": "250",
+        "year": "2026"
+      },
+      "bestScore": 0.6842,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Universiti Teknologi Petronas (UTP)",
+        "rank": "251",
+        "year": "2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Strathclyde",
+        "rank": "251",
+        "year": "2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Taylor's University (Malaysia)",
+        "rank": "253",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Technische Universität Darmstadt",
+        "rank": "253",
+        "year": "2026"
+      },
+      "bestScore": 0.5091,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Bandung Institute of Technology (ITB)",
+        "rank": "255",
+        "year": "2026"
+      },
+      "bestScore": 0.7385,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Université Paris 1 Panthéon-Sorbonne",
+        "rank": "257",
+        "year": "2026"
+      },
+      "bestScore": 0.5263,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Universidad Nacional de Colombia",
+        "rank": "259",
+        "year": "2026"
+      },
+      "bestScore": 0.566,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Canterbury",
+        "rank": "261",
+        "year": "2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Navarra",
+        "rank": "262",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Charles University",
+        "rank": "265",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universitat Pompeu Fabra",
+        "rank": "265",
+        "year": "2026"
+      },
+      "bestScore": 0.6522,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Middle East Technical University",
+        "rank": "269",
+        "year": "2026"
+      },
+      "bestScore": 0.6122,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "UCSI University",
+        "rank": "269",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "University of Warsaw",
+        "rank": "271",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "American University of Sharjah (AUS)",
+        "rank": "272",
+        "year": "2026"
+      },
+      "bestScore": 0.7241,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "North Carolina State University",
+        "rank": "272",
+        "year": "2026"
+      },
+      "bestScore": 0.678,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "Universität zu Köln",
+        "rank": "272",
+        "year": "2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Virginia",
+        "rank": "275",
+        "year": "2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Pittsburgh",
+        "rank": "281",
+        "year": "2026"
+      },
+      "bestScore": 0.8261,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Waikato",
+        "rank": "281",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Galway / Ollscoil na Gaillimhe",
+        "rank": "284",
+        "year": "2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Georgetown University",
+        "rank": "285",
+        "year": "2026"
+      },
+      "bestScore": 0.6809,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "Heriot-Watt University",
+        "rank": "287",
+        "year": "2026"
+      },
+      "bestScore": 0.6829,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universitas Airlangga",
+        "rank": "287",
+        "year": "2026"
+      },
+      "bestScore": 0.6047,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Arizona",
+        "rank": "287",
+        "year": "2026"
+      },
+      "bestScore": 0.7619,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of The Witwatersrand",
+        "rank": "291",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Swansea University",
+        "rank": "292",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "University of California, Irvine",
+        "rank": "293",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Case Western Reserve University",
+        "rank": "294",
+        "year": "2026"
+      },
+      "bestScore": 0.64,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Notre Dame",
+        "rank": "294",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Vrije Universiteit Brussel (VUB)",
+        "rank": "294",
+        "year": "2026"
+      },
+      "bestScore": 0.6275,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Istanbul Technical University",
+        "rank": "298",
+        "year": "2026"
+      },
+      "bestScore": 0.6923,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "University of Colorado Boulder",
+        "rank": "299",
+        "year": "2026"
+      },
+      "bestScore": 0.7451,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Universidad Carlos III de Madrid",
+        "rank": "301",
+        "year": "2026"
+      },
+      "bestScore": 0.4906,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Stellenbosch University",
+        "rank": "302",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Jagiellonian University",
+        "rank": "303",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Aalborg University",
+        "rank": "306",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Indiana University Bloomington",
+        "rank": "306",
+        "year": "2026"
+      },
+      "bestScore": 0.6809,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "University of Johannesburg",
+        "rank": "308",
+        "year": "2026"
+      },
+      "bestScore": 0.7917,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Linköping University",
+        "rank": "310",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Universität Stuttgart",
+        "rank": "310",
+        "year": "2026"
+      },
+      "bestScore": 0.65,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Miami",
+        "rank": "314",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "L.N. Gumilyov Eurasian National University",
+        "rank": "317",
+        "year": "2026"
+      },
+      "bestScore": 0.597,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidade Federal do Rio de Janeiro",
+        "rank": "317",
+        "year": "2026"
+      },
+      "bestScore": 0.4762,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Bauman Moscow State Technical University",
+        "rank": "320",
+        "year": "2026"
+      },
+      "bestScore": 0.5758,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "University of Jordan",
+        "rank": "324",
+        "year": "2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Universidade Nova de Lisboa",
+        "rank": "327",
+        "year": "2026"
+      },
+      "bestScore": 0.5652,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Rutgers University – New Brunswick",
+        "rank": "328",
+        "year": "2026"
+      },
+      "bestScore": 0.6316,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "University of Delhi",
+        "rank": "328",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Satbayev University (previously Kazakh Technical University named after K.I. Satpaev)",
+        "rank": "331",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Guwahati (IITG)",
+        "rank": "334",
+        "year": "2026"
+      },
+      "bestScore": 0.6067,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Sultan Qaboos University",
+        "rank": "334",
+        "year": "2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "Tufts University",
+        "rank": "334",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Universidad Politécnica de Madrid",
+        "rank": "334",
+        "year": "2026"
+      },
+      "bestScore": 0.4727,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Illinois Chicago (UIC)",
+        "rank": "334",
+        "year": "2026"
+      },
+      "bestScore": 0.6538,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Roorkee (IITR)",
+        "rank": "339",
+        "year": "2026"
+      },
+      "bestScore": 0.6136,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "University of Oulu",
+        "rank": "342",
+        "year": "2026"
+      },
+      "bestScore": 0.8649,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Pontificia Universidad Católica del Perú (PUCP)",
+        "rank": "345",
+        "year": "2026"
+      },
+      "bestScore": 0.5217,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Cairo University",
+        "rank": "347",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Tilburg University",
+        "rank": "347",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "University of Coimbra",
+        "rank": "347",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Tsukuba",
+        "rank": "350",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Universität Innsbruck",
+        "rank": "350",
+        "year": "2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "National Technical University of Athens",
+        "rank": "355",
+        "year": "2026"
+      },
+      "bestScore": 0.6567,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Università degli Studi di Roma - Tor Vergata",
+        "rank": "355",
+        "year": "2026"
+      },
+      "bestScore": 0.4688,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "George Washington University",
+        "rank": "358",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "Mahidol University",
+        "rank": "358",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Virginia Polytechnic Institute (Virginia Tech)",
+        "rank": "358",
+        "year": "2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "Karolinska Institutet"
+    },
+    {
+      "row": {
+        "name": "University of Pretoria",
+        "rank": "362",
+        "year": "2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Turku",
+        "rank": "366",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "RUDN University",
+        "rank": "367",
+        "year": "2026"
+      },
+      "bestScore": 0.8125,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Sciences Po Paris",
+        "rank": "367",
+        "year": "2026"
+      },
+      "bestScore": 0.4138,
+      "bestSchool": "King Abdullah University of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Universiti Brunei Darussalam (UBD)",
+        "rank": "367",
+        "year": "2026"
+      },
+      "bestScore": 0.6316,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+        "rank": "370",
+        "year": "2026"
+      },
+      "bestScore": 0.7723,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "National University of Sciences And Technology (NUST) Islamabad",
+        "rank": "371",
+        "year": "2026"
+      },
+      "bestScore": 0.8333,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Pontificia Universidad Javeriana",
+        "rank": "371",
+        "year": "2026"
+      },
+      "bestScore": 0.5667,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Oxford Brookes University",
+        "rank": "374",
+        "year": "2026"
+      },
+      "bestScore": 0.619,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Saint Petersburg State University",
+        "rank": "375",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Sharif University of Technology",
+        "rank": "375",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of Liege",
+        "rank": "379",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "The American University in Cairo",
+        "rank": "381",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of East Anglia (UEA)",
+        "rank": "381",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Luxembourg",
+        "rank": "381",
+        "year": "2026"
+      },
+      "bestScore": 0.8261,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Brunel University of London",
+        "rank": "385",
+        "year": "2026"
+      },
+      "bestScore": 0.7308,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Gwangju Institute of Science and Technology (GIST)",
+        "rank": "385",
+        "year": "2026"
+      },
+      "bestScore": 0.8172,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Birkbeck College, University of London",
+        "rank": "388",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Abu Dhabi University",
+        "rank": "391",
+        "year": "2026"
+      },
+      "bestScore": 0.7027,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Universitat Politècnica de Catalunya",
+        "rank": "392",
+        "year": "2026"
+      },
+      "bestScore": 0.4857,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Aston University",
+        "rank": "395",
+        "year": "2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Ruhr-Universität Bochum",
+        "rank": "395",
+        "year": "2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Lappeenranta-Lahti University of Technology LUT",
+        "rank": "397",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of Kent",
+        "rank": "397",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "IPB University (aka Bogor Agricultural University)",
+        "rank": "399",
+        "year": "2026"
+      },
+      "bestScore": 0.7742,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Umeå University",
+        "rank": "401",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Granada",
+        "rank": "401",
+        "year": "2026"
+      },
+      "bestScore": 0.7619,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Limerick",
+        "rank": "401",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Sabanci University",
+        "rank": "404",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Institut National des Sciences Appliquées de Lyon (INSA)",
+        "rank": "406",
+        "year": "2026"
+      },
+      "bestScore": 0.4615,
+      "bestSchool": "Weizmann Institute of Science"
+    },
+    {
+      "row": {
+        "name": "Lincoln University",
+        "rank": "407",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Università Cattolica del Sacro Cuore",
+        "rank": "409",
+        "year": "2026"
+      },
+      "bestScore": 0.5455,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Auckland University of Technology",
+        "rank": "410",
+        "year": "2026"
+      },
+      "bestScore": 0.8657,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Dublin City University",
+        "rank": "410",
+        "year": "2026"
+      },
+      "bestScore": 0.7179,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Sunway University",
+        "rank": "410",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "University at Buffalo SUNY",
+        "rank": "410",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Bilkent University",
+        "rank": "415",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Czech Technical University In Prague",
+        "rank": "416",
+        "year": "2026"
+      },
+      "bestScore": 0.625,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Julius-Maximilians-Universität Würzburg",
+        "rank": "416",
+        "year": "2026"
+      },
+      "bestScore": 0.5902,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Universität Mannheim",
+        "rank": "416",
+        "year": "2026"
+      },
+      "bestScore": 0.5854,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "University of Aveiro",
+        "rank": "419",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "National Taipei University of Technology",
+        "rank": "420",
+        "year": "2026"
+      },
+      "bestScore": 0.7609,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Université de Strasbourg",
+        "rank": "420",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Universitat Politecnica de Valencia",
+        "rank": "422",
+        "year": "2026"
+      },
+      "bestScore": 0.5079,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Murdoch University",
+        "rank": "423",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Tampere University",
+        "rank": "423",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Università degli Studi di Pavia",
+        "rank": "423",
+        "year": "2026"
+      },
+      "bestScore": 0.5283,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Washington State University",
+        "rank": "423",
+        "year": "2026"
+      },
+      "bestScore": 0.72,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Graz University of Technology",
+        "rank": "427",
+        "year": "2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of Dundee",
+        "rank": "428",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Masaryk University",
+        "rank": "430",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universitat de Valencia",
+        "rank": "430",
+        "year": "2026"
+      },
+      "bestScore": 0.6122,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Leibniz Universität Hannover",
+        "rank": "433",
+        "year": "2026"
+      },
+      "bestScore": 0.566,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Prince Mohammad Bin Fahd University",
+        "rank": "436",
+        "year": "2026"
+      },
+      "bestScore": 0.5517,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Universitat Ramon Llull",
+        "rank": "436",
+        "year": "2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "IE University",
+        "rank": "438",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Ajman University",
+        "rank": "440",
+        "year": "2026"
+      },
+      "bestScore": 0.8235,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Macau University of Science and Technology",
+        "rank": "440",
+        "year": "2026"
+      },
+      "bestScore": 0.8511,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "National Research University Higher School of Economics (HSE, Moscow)",
+        "rank": "440",
+        "year": "2026"
+      },
+      "bestScore": 0.5631,
+      "bestSchool": "Southwestern University of Finance & Economics - China"
+    },
+    {
+      "row": {
+        "name": "University of California, Riverside",
+        "rank": "440",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Universität Konstanz",
+        "rank": "440",
+        "year": "2026"
+      },
+      "bestScore": 0.5854,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Vilnius University",
+        "rank": "446",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Belarusian State University",
+        "rank": "447",
+        "year": "2026"
+      },
+      "bestScore": 0.68,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Universität Bayreuth",
+        "rank": "448",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Iowa State University",
+        "rank": "449",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Kazan Federal University",
+        "rank": "450",
+        "year": "2026"
+      },
+      "bestScore": 0.72,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\" (UNESP)",
+        "rank": "450",
+        "year": "2026"
+      },
+      "bestScore": 0.35,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Johannes Gutenberg Universität Mainz",
+        "rank": "452",
+        "year": "2026"
+      },
+      "bestScore": 0.9189,
+      "bestSchool": "Johannes Gutenberg University of Mainz"
+    },
+    {
+      "row": {
+        "name": "Stony Brook University",
+        "rank": "452",
+        "year": "2026"
+      },
+      "bestScore": 0.6829,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Cyprus",
+        "rank": "452",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Amirkabir University of Technology",
+        "rank": "456",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of Essex",
+        "rank": "456",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Colorado State University",
+        "rank": "458",
+        "year": "2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universidad Nacional de La Plata",
+        "rank": "458",
+        "year": "2026"
+      },
+      "bestScore": 0.4706,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of California, Santa Cruz",
+        "rank": "458",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Jordan University of Science & Technology",
+        "rank": "461",
+        "year": "2026"
+      },
+      "bestScore": 0.8421,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Novosibirsk State University",
+        "rank": "461",
+        "year": "2026"
+      },
+      "bestScore": 0.6383,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Royal Holloway University of London",
+        "rank": "461",
+        "year": "2026"
+      },
+      "bestScore": 0.6176,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Università Vita-Salute San Raffaele",
+        "rank": "461",
+        "year": "2026"
+      },
+      "bestScore": 0.6857,
+      "bestSchool": "Vita-Salute San Raffaele University"
+    },
+    {
+      "row": {
+        "name": "Anna University",
+        "rank": "465",
+        "year": "2026"
+      },
+      "bestScore": 0.8485,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "University of Kansas",
+        "rank": "465",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Ben Gurion University of The Negev",
+        "rank": "469",
+        "year": "2026"
+      },
+      "bestScore": 0.6765,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Tashkent Institute of Irrigation and Agricultural Mechanization Engineers - National Research University (TIIAME- NRU)",
+        "rank": "469",
+        "year": "2026"
+      },
+      "bestScore": 0.4079,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Universidad de Sevilla",
+        "rank": "469",
+        "year": "2026"
+      },
+      "bestScore": 0.5366,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Johannes Kepler University Linz",
+        "rank": "473",
+        "year": "2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "Johannes Gutenberg University of Mainz"
+    },
+    {
+      "row": {
+        "name": "Pusan National University",
+        "rank": "473",
+        "year": "2026"
+      },
+      "bestScore": 0.7059,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Università della Svizzera Italiana",
+        "rank": "473",
+        "year": "2026"
+      },
+      "bestScore": 0.5424,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Moscow Institute of Physics and Technology State University",
+        "rank": "477",
+        "year": "2026"
+      },
+      "bestScore": 0.6239,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Universität Potsdam",
+        "rank": "477",
+        "year": "2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Chung-Ang University",
+        "rank": "479",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Hiroshima University",
+        "rank": "480",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Kobe University",
+        "rank": "482",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Aristotle University of Thessaloniki",
+        "rank": "485",
+        "year": "2026"
+      },
+      "bestScore": 0.6557,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "University of Trento",
+        "rank": "485",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Edith Cowan University",
+        "rank": "487",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Technische Universität Bergakademie Freiberg",
+        "rank": "487",
+        "year": "2026"
+      },
+      "bestScore": 0.5455,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Warsaw University of Technology",
+        "rank": "487",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Universidad de Santiago de Chile - USACH",
+        "rank": "490",
+        "year": "2026"
+      },
+      "bestScore": 0.4746,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Imam Abdulrahman Bin Faisal University (formerly University of Dammam)",
+        "rank": "491",
+        "year": "2026"
+      },
+      "bestScore": 0.6027,
+      "bestSchool": "Vita-Salute San Raffaele University"
+    },
+    {
+      "row": {
+        "name": "Universiti Utara Malaysia (UUM)",
+        "rank": "491",
+        "year": "2026"
+      },
+      "bestScore": 0.6857,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Canberra",
+        "rank": "494",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Université de Bordeaux",
+        "rank": "494",
+        "year": "2026"
+      },
+      "bestScore": 0.6341,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Iran University of Science and Technology",
+        "rank": "496",
+        "year": "2026"
+      },
+      "bestScore": 0.8602,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Justus-Liebig-Universität Gießen",
+        "rank": "496",
+        "year": "2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Jyväskylä",
+        "rank": "498",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Central Queensland University Australia (CQUniversity)",
+        "rank": "499",
+        "year": "2026"
+      },
+      "bestScore": 0.7018,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "Tomsk State University",
+        "rank": "499",
+        "year": "2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universidad de Costa Rica",
+        "rank": "499",
+        "year": "2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Shoolini University of Biotechnology and Management Sciences",
+        "rank": "503",
+        "year": "2026"
+      },
+      "bestScore": 0.5745,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Ewha Womans University",
+        "rank": "504",
+        "year": "2026"
+      },
+      "bestScore": 0.7083,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "INTI International University",
+        "rank": "509",
+        "year": "2026"
+      },
+      "bestScore": 0.6545,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Institut Teknologi Sepuluh Nopember (ITS)",
+        "rank": "509",
+        "year": "2026"
+      },
+      "bestScore": 0.4688,
+      "bestSchool": "Weizmann Institute of Science"
+    },
+    {
+      "row": {
+        "name": "Ateneo de Manila University",
+        "rank": "511",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "SOAS University of London",
+        "rank": "511",
+        "year": "2026"
+      },
+      "bestScore": 0.7391,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Singapore Management University",
+        "rank": "511",
+        "year": "2026"
+      },
+      "bestScore": 0.6531,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "University of Bradford",
+        "rank": "511",
+        "year": "2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Lebanese University",
+        "rank": "515",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Universitas Padjadjaran (UNPAD)",
+        "rank": "515",
+        "year": "2026"
+      },
+      "bestScore": 0.5306,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Pontificia Universidad Católica Argentina Santa María de los Buenos Aires - UCA",
+        "rank": "517",
+        "year": "2026"
+      },
+      "bestScore": 0.4407,
+      "bestSchool": "Anhui University of Finance & Economics"
+    },
+    {
+      "row": {
+        "name": "University of Stirling",
+        "rank": "517",
+        "year": "2026"
+      },
+      "bestScore": 0.8182,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Kyungpook National University",
+        "rank": "519",
+        "year": "2026"
+      },
+      "bestScore": 0.6545,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidad Austral - Argentina",
+        "rank": "519",
+        "year": "2026"
+      },
+      "bestScore": 0.5862,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Ural Federal University",
+        "rank": "519",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "University of Huddersfield",
+        "rank": "524",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "The University of Georgia",
+        "rank": "525",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Boston College",
+        "rank": "526",
+        "year": "2026"
+      },
+      "bestScore": 0.72,
+      "bestSchool": "UOW College Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Chiang Mai University",
+        "rank": "526",
+        "year": "2026"
+      },
+      "bestScore": 0.8085,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "University of Hull",
+        "rank": "526",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Salamanca",
+        "rank": "526",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Genoa",
+        "rank": "530",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Iowa",
+        "rank": "530",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Universität Bremen",
+        "rank": "530",
+        "year": "2026"
+      },
+      "bestScore": 0.65,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Connecticut",
+        "rank": "534",
+        "year": "2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Lebanese American University",
+        "rank": "535",
+        "year": "2026"
+      },
+      "bestScore": 0.6275,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Prince Sultan University",
+        "rank": "535",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "University of Ljubljana",
+        "rank": "535",
+        "year": "2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Universität Leipzig",
+        "rank": "535",
+        "year": "2026"
+      },
+      "bestScore": 0.6341,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "University of Utah",
+        "rank": "540",
+        "year": "2026"
+      },
+      "bestScore": 0.9189,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Ain Shams University",
+        "rank": "542",
+        "year": "2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Universiti Teknologi MARA - UiTM",
+        "rank": "542",
+        "year": "2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of the Punjab",
+        "rank": "542",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Hawaii at Mañoa",
+        "rank": "546",
+        "year": "2026"
+      },
+      "bestScore": 0.6897,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Universität Ulm",
+        "rank": "546",
+        "year": "2026"
+      },
+      "bestScore": 0.6111,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Florida State University",
+        "rank": "549",
+        "year": "2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Northumbria University at Newcastle",
+        "rank": "550",
+        "year": "2026"
+      },
+      "bestScore": 0.5789,
+      "bestSchool": "Anhui University of Finance & Economics"
+    },
+    {
+      "row": {
+        "name": "Thammasat University",
+        "rank": "551",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universiti Tenaga Nasional (UNITEN)",
+        "rank": "551",
+        "year": "2026"
+      },
+      "bestScore": 0.549,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Hitotsubashi University",
+        "rank": "553",
+        "year": "2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "University of Delaware",
+        "rank": "553",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "University of Freiburg"
+    },
+    {
+      "row": {
+        "name": "Lahore University of Management Sciences (LUMS)",
+        "rank": "555",
+        "year": "2026"
+      },
+      "bestScore": 0.5806,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Indore",
+        "rank": "556",
+        "year": "2026"
+      },
+      "bestScore": 0.6207,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "University of Houston",
+        "rank": "556",
+        "year": "2026"
+      },
+      "bestScore": 0.85,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Al Ain University",
+        "rank": "558",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Coventry University",
+        "rank": "558",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Jawaharlal Nehru University",
+        "rank": "558",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Sogang University",
+        "rank": "558",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "University of Kwazulu-Natal",
+        "rank": "558",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Ajou University",
+        "rank": "563",
+        "year": "2026"
+      },
+      "bestScore": 0.8125,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "American University of the Middle East",
+        "rank": "563",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of Debrecen",
+        "rank": "563",
+        "year": "2026"
+      },
+      "bestScore": 0.7727,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Bangor University",
+        "rank": "566",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "Guangzhou University"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology BHU Varanasi (IIT BHU Varanasi)",
+        "rank": "566",
+        "year": "2026"
+      },
+      "bestScore": 0.5806,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Savitribai Phule Pune University",
+        "rank": "566",
+        "year": "2026"
+      },
+      "bestScore": 0.6269,
+      "bestSchool": "Vita-Salute San Raffaele University"
+    },
+    {
+      "row": {
+        "name": "University of Minho",
+        "rank": "566",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Colorado School of Mines",
+        "rank": "571",
+        "year": "2026"
+      },
+      "bestScore": 0.5429,
+      "bestSchool": "London School of Hygiene & Tropical Medicine"
+    },
+    {
+      "row": {
+        "name": "Hacettepe University",
+        "rank": "571",
+        "year": "2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Isfahan University of Technology",
+        "rank": "571",
+        "year": "2026"
+      },
+      "bestScore": 0.8182,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Pontificia Universidade Católica do Rio de Janeiro (PUC - Rio)",
+        "rank": "571",
+        "year": "2026"
+      },
+      "bestScore": 0.4557,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Brno University of Technology",
+        "rank": "575",
+        "year": "2026"
+      },
+      "bestScore": 0.8571,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Chandigarh University",
+        "rank": "575",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Universität Jena",
+        "rank": "575",
+        "year": "2026"
+      },
+      "bestScore": 0.6486,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Universidad Adolfo Ibáñez",
+        "rank": "578",
+        "year": "2026"
+      },
+      "bestScore": 0.6383,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Universiti Teknologi Brunei",
+        "rank": "578",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Tabriz",
+        "rank": "578",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Universidad Pontificia Comillas",
+        "rank": "581",
+        "year": "2026"
+      },
+      "bestScore": 0.5769,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Florida International University",
+        "rank": "582",
+        "year": "2026"
+      },
+      "bestScore": 0.6429,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "University of Iceland",
+        "rank": "582",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Charles Darwin University",
+        "rank": "584",
+        "year": "2026"
+      },
+      "bestScore": 0.6512,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Eotvos Lorand University",
+        "rank": "584",
+        "year": "2026"
+      },
+      "bestScore": 0.6977,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Dhaka",
+        "rank": "584",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "American University",
+        "rank": "587",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Université Claude Bernard Lyon 1",
+        "rank": "587",
+        "year": "2026"
+      },
+      "bestScore": 0.5263,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Université Paul Sabatier Toulouse III",
+        "rank": "587",
+        "year": "2026"
+      },
+      "bestScore": 0.5172,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "American University of Ras Al Khaimah ( AURAK )",
+        "rank": "591",
+        "year": "2026"
+      },
+      "bestScore": 0.6462,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Bond University",
+        "rank": "591",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Illinois Institute of Technology",
+        "rank": "591",
+        "year": "2026"
+      },
+      "bestScore": 0.6098,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "National Research Nuclear University MEPhI (Moscow Engineering Physics Institute)",
+        "rank": "591",
+        "year": "2026"
+      },
+      "bestScore": 0.5753,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidade Federal de Minas Gerais",
+        "rank": "595",
+        "year": "2026"
+      },
+      "bestScore": 0.5172,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Zayed University",
+        "rank": "595",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Asia Pacific University of Technology and Innovation (APU) Malaysia",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.6047,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Hasselt University",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Management and Science University - MSU Malaysia",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.623,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Tulane University",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.8333,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "University of Szeged",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Texas at Dallas",
+        "rank": "597",
+        "year": "2026"
+      },
+      "bestScore": 0.7241,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Canadian University of Dubai",
+        "rank": "604",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "National Chengchi University",
+        "rank": "604",
+        "year": "2026"
+      },
+      "bestScore": 0.6441,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "University of Eastern Finland",
+        "rank": "604",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Siena",
+        "rank": "607",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Tennessee",
+        "rank": "607",
+        "year": "2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Nottingham Trent University",
+        "rank": "609",
+        "year": "2026"
+      },
+      "bestScore": 0.68,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Peter the Great St.Petersburg Polytechnic University",
+        "rank": "609",
+        "year": "2026"
+      },
+      "bestScore": 0.4935,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)",
+        "rank": "609",
+        "year": "2026"
+      },
+      "bestScore": 0.4688,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Ulster",
+        "rank": "609",
+        "year": "2026"
+      },
+      "bestScore": 0.8205,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Applied Science University - Bahrain",
+        "rank": "613",
+        "year": "2026"
+      },
+      "bestScore": 0.6102,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "City University of New York",
+        "rank": "613",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "International Islamic University Malaysia (IIUM)",
+        "rank": "613",
+        "year": "2026"
+      },
+      "bestScore": 0.6429,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Universidad de Concepción",
+        "rank": "613",
+        "year": "2026"
+      },
+      "bestScore": 0.6087,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Plymouth",
+        "rank": "613",
+        "year": "2026"
+      },
+      "bestScore": 0.878,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Christian-Albrechts-Universität zu Kiel",
+        "rank": "618",
+        "year": "2026"
+      },
+      "bestScore": 0.5484,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Dongguk University",
+        "rank": "618",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Saint Joseph University of Beirut (USJ)",
+        "rank": "618",
+        "year": "2026"
+      },
+      "bestScore": 0.6786,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Umm Al-Qura University",
+        "rank": "622",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "Diponegoro University",
+        "rank": "624",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Oregon State University",
+        "rank": "624",
+        "year": "2026"
+      },
+      "bestScore": 0.7619,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Universidad del Pais Vasco",
+        "rank": "624",
+        "year": "2026"
+      },
+      "bestScore": 0.5333,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Yeshiva University",
+        "rank": "624",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Istanbul University",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Kazakh National Pedagogical University Abai",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.5405,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "Missouri University of Science and Technology",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.8454,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "National Chung Hsing University",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Universidade de Santiago de Compostela",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.5085,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Crete",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of South Carolina",
+        "rank": "628",
+        "year": "2026"
+      },
+      "bestScore": 0.8772,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Tallinn University of Technology",
+        "rank": "635",
+        "year": "2026"
+      },
+      "bestScore": 0.8485,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "University of Portsmouth",
+        "rank": "635",
+        "year": "2026"
+      },
+      "bestScore": 0.8837,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Universität des Saarlandes",
+        "rank": "635",
+        "year": "2026"
+      },
+      "bestScore": 0.5818,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Southern Cross University",
+        "rank": "638",
+        "year": "2026"
+      },
+      "bestScore": 0.6939,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Universidad de Zaragoza",
+        "rank": "638",
+        "year": "2026"
+      },
+      "bestScore": 0.5778,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Abo Akademi University",
+        "rank": "643",
+        "year": "2026"
+      },
+      "bestScore": 0.7,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Inha University",
+        "rank": "643",
+        "year": "2026"
+      },
+      "bestScore": 0.8485,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Libera Universita' di Bolzano",
+        "rank": "643",
+        "year": "2026"
+      },
+      "bestScore": 0.6038,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Manchester Metropolitan University",
+        "rank": "643",
+        "year": "2026"
+      },
+      "bestScore": 0.6333,
+      "bestSchool": "Northwest A&F University - China"
+    },
+    {
+      "row": {
+        "name": "King Faisal University",
+        "rank": "648",
+        "year": "2026"
+      },
+      "bestScore": 0.7826,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "University of Tromso, The Arctic University of Norway",
+        "rank": "648",
+        "year": "2026"
+      },
+      "bestScore": 0.8205,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "MGIMO University",
+        "rank": "650",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Paris Lodron University of Salzburg",
+        "rank": "650",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Universidad de la República (UdelaR)",
+        "rank": "650",
+        "year": "2026"
+      },
+      "bestScore": 0.5306,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Brescia",
+        "rank": "650",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "China University of Mining and Technology",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "King Abdullah University of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "De La Salle University",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.7317,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Konkuk University",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Fuzhou University"
+    },
+    {
+      "row": {
+        "name": "University of Agriculture, Faisalabad",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of South Florida",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.8261,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Université de Lille",
+        "rank": "654",
+        "year": "2026"
+      },
+      "bestScore": 0.5854,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Bar-Ilan University",
+        "rank": "660",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Ca' Foscari University of Venice",
+        "rank": "660",
+        "year": "2026"
+      },
+      "bestScore": 0.6786,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Indian Institute of Technology Hyderabad (IITH)",
+        "rank": "664",
+        "year": "2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "University of Mumbai",
+        "rank": "664",
+        "year": "2026"
+      },
+      "bestScore": 0.8095,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Oklahoma",
+        "rank": "664",
+        "year": "2026"
+      },
+      "bestScore": 0.7907,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Birla Institute of Technology and Science",
+        "rank": "668",
+        "year": "2026"
+      },
+      "bestScore": 0.6571,
+      "bestSchool": "Weizmann Institute of Science"
+    },
+    {
+      "row": {
+        "name": "Karl-Franzens-Universität Graz",
+        "rank": "668",
+        "year": "2026"
+      },
+      "bestScore": 0.6296,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Lehigh University",
+        "rank": "668",
+        "year": "2026"
+      },
+      "bestScore": 0.7429,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Palacký University in Olomouc",
+        "rank": "668",
+        "year": "2026"
+      },
+      "bestScore": 0.6,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "East China University of Science and Technology",
+        "rank": "673",
+        "year": "2026"
+      },
+      "bestScore": 0.8485,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Stevens Institute of Technology",
+        "rank": "673",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Korea Advanced Institute of Science & Technology"
+    },
+    {
+      "row": {
+        "name": "Technische Universität Dortmund",
+        "rank": "673",
+        "year": "2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Beirut Arab University",
+        "rank": "676",
+        "year": "2026"
+      },
+      "bestScore": 0.6957,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Jadavpur University",
+        "rank": "676",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "American University in Dubai",
+        "rank": "678",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of Haifa",
+        "rank": "678",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "HUFS - Hankuk (Korea) University of Foreign Studies",
+        "rank": "680",
+        "year": "2026"
+      },
+      "bestScore": 0.6047,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Ritsumeikan University",
+        "rank": "680",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "University of Brawijaya",
+        "rank": "680",
+        "year": "2026"
+      },
+      "bestScore": 0.7111,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Comenius University Bratislava",
+        "rank": "684",
+        "year": "2026"
+      },
+      "bestScore": 0.5818,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Cyprus University of Technology",
+        "rank": "686",
+        "year": "2026"
+      },
+      "bestScore": 0.8,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Baku State University",
+        "rank": "688",
+        "year": "2026"
+      },
+      "bestScore": 0.7179,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Tomsk Polytechnic University",
+        "rank": "688",
+        "year": "2026"
+      },
+      "bestScore": 0.6275,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Université Côte d’Azur",
+        "rank": "688",
+        "year": "2026"
+      },
+      "bestScore": 0.6512,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Eastern Mediterranean University",
+        "rank": "691",
+        "year": "2026"
+      },
+      "bestScore": 0.6122,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Universidade Federal do Rio Grande Do Sul",
+        "rank": "691",
+        "year": "2026"
+      },
+      "bestScore": 0.4545,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "Universität Regensburg",
+        "rank": "691",
+        "year": "2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "University of Wurzburg"
+    },
+    {
+      "row": {
+        "name": "Vellore Institute of Technology (VIT), Vellore, India",
+        "rank": "691",
+        "year": "2026"
+      },
+      "bestScore": 0.6667,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Rensselaer Polytechnic Institute",
+        "rank": "695",
+        "year": "2026"
+      },
+      "bestScore": 0.5283,
+      "bestSchool": "Karolinska Institutet"
+    },
+    {
+      "row": {
+        "name": "Symbiosis International (Deemed University)",
+        "rank": "696",
+        "year": "2026"
+      },
+      "bestScore": 0.5538,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "TUHH Hamburg University of Technology",
+        "rank": "696",
+        "year": "2026"
+      },
+      "bestScore": 0.7887,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Ankara Üniversitesi",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Kazakh National Agrarian University",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.5769,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Tokyo Medical and Dental University",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.623,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Universidad de Alcalá",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.56,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Klagenfurt",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.7556,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "University of Missouri, Columbia",
+        "rank": "697",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Jeonbuk National University (formerly known as Chonbuk National University)",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.6792,
+      "bestSchool": "Zhejiang Normal University"
+    },
+    {
+      "row": {
+        "name": "Kasetsart University",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.7368,
+      "bestSchool": "Cankaya University"
+    },
+    {
+      "row": {
+        "name": "Shiraz University",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Universidad Panamericana (UP)",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.5306,
+      "bestSchool": "Free University of Berlin"
+    },
+    {
+      "row": {
+        "name": "University of Central Florida",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.6897,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Zagreb",
+        "rank": "701",
+        "year": "2026"
+      },
+      "bestScore": 0.7805,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Budapest University of Technology and Economics",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.7158,
+      "bestSchool": "Southwestern University of Finance & Economics - China"
+    },
+    {
+      "row": {
+        "name": "Drexel University",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.7222,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Goldsmiths, University of London",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.8293,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "ISCTE - Instituto Universitario de Lisboa",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.5,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "ITMO University",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.7879,
+      "bestSchool": "Qingdao University"
+    },
+    {
+      "row": {
+        "name": "Technische Universität Braunschweig",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.5625,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "University of Nebraska - Lincoln",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.7059,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Universität Hohenheim",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.5714,
+      "bestSchool": "University of Gottingen"
+    },
+    {
+      "row": {
+        "name": "Université de Rennes 1",
+        "rank": "711",
+        "year": "2026"
+      },
+      "bestScore": 0.6047,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "National University of Science and Technology MISiS",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.8738,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "National University of Uzbekistan",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.6557,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "Pakistan Institute of Engineering and Applied Sciences (PIEAS)",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.5934,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "Taras Shevchenko National University of Kyiv",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.6133,
+      "bestSchool": "Central China Normal University"
+    },
+    {
+      "row": {
+        "name": "Temple University",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "UWE Bristol (University of the West of England)",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.5846,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of Cincinnati",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.7391,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "University of Patras",
+        "rank": "721",
+        "year": "2026"
+      },
+      "bestScore": 0.7692,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Auezov South Kazakhstan State University (SKSU)",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.6133,
+      "bestSchool": "Vita-Salute San Raffaele University"
+    },
+    {
+      "row": {
+        "name": "Far Eastern Federal University",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.6296,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "National Institute of Technology Tiruchirappalli",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.56,
+      "bestSchool": "National Yunlin University of Science and Technology"
+    },
+    {
+      "row": {
+        "name": "Princess Nourah bint Abdulrahman University",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.597,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "SEGi University",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.7647,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Sofia University \"St. Kliment Ohridski\"",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.5385,
+      "bestSchool": "Hang Seng University of Hong Kong"
+    },
+    {
+      "row": {
+        "name": "Texas Tech University",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.7273,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Universidad Central de Venezuela - UCV",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.4561,
+      "bestSchool": "University of Cologne"
+    },
+    {
+      "row": {
+        "name": "Université de Tunis El Manar",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.64,
+      "bestSchool": "Eberhard Karls University of Tubingen"
+    },
+    {
+      "row": {
+        "name": "Yildiz Technical University",
+        "rank": "731",
+        "year": "2026"
+      },
+      "bestScore": 0.6818,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Aberystwyth University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.6829,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Adam Mickiewicz University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.6222,
+      "bestSchool": "Westlake University"
+    },
+    {
+      "row": {
+        "name": "Brandeis University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7568,
+      "bestSchool": "Jiangsu University"
+    },
+    {
+      "row": {
+        "name": "Kaunas University of Technology",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.8308,
+      "bestSchool": "Guangdong University of Technology"
+    },
+    {
+      "row": {
+        "name": "Plekhanov Russian University of Economics",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.6829,
+      "bestSchool": "Anhui University of Finance & Economics"
+    },
+    {
+      "row": {
+        "name": "Shahid Beheshti University (SBU)",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7347,
+      "bestSchool": "ShanghaiTech University"
+    },
+    {
+      "row": {
+        "name": "Syracuse University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7442,
+      "bestSchool": "Caritas Institute of Higher Education"
+    },
+    {
+      "row": {
+        "name": "The Catholic University of Korea",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7143,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of Baghdad",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Malta",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7895,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Messina",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.75,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "University of Pecs",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.8108,
+      "bestSchool": "University of South Australia"
+    },
+    {
+      "row": {
+        "name": "Victoria University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.7778,
+      "bestSchool": "Xidian University"
+    },
+    {
+      "row": {
+        "name": "Vytautas Magnus University",
+        "rank": "741",
+        "year": "2026"
+      },
+      "bestScore": 0.623,
+      "bestSchool": "Vita-Salute San Raffaele University"
+    },
+    {
+      "row": {
+        "name": "Martin-Luther-Universität Halle- Wittenberg",
+        "rank": "751",
+        "year": "2026"
+      },
+      "bestScore": 0.5143,
+      "bestSchool": "Medical University of Vienna"
+    },
+    {
+      "row": {
+        "name": "University of New Mexico",
+        "rank": "751",
+        "year": "2026"
+      },
+      "bestScore": 0.8421,
+      "bestSchool": "University of Cologne"
+    }
+  ]
+}

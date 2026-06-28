@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-04-08T13:57:36.809246Z",
+  "count": 526,
+  "sources": [
+    "US News Best Global Universities ranking pages (multi-page scrape)",
+    "Wikidata search/entity APIs for coordinate enrichment"
+  ],
+  "notes": [
+    "Expanded dataset with quota-based coverage for US/UK/AU/CA/HK/CN/TW and Europe/Asia regions.",
+    "US and non-US schools are primarily sorted by USNews global ranks; Hong Kong deficit is topped up with manual school list.",
+    "Detailed fields are deterministic local estimates based on ranking, location, country profile, and fallback coordinates when exact geocoding is unavailable.",
+    "Chinese name enrichment applied (manual=0, wikidata=0, fallback=148).",
+    "Local refresh: academic score curve and weather/season profile recalculated from Open-Meteo archive data.",
+    "Local refresh: academic score curve and weather/season profile recalculated from Open-Meteo archive data.",
+    "Imported profile overrides from the user-provided desktop university text source on 2026-04-08.",
+    "Imported supplement profile overrides from the user-provided desktop 补充.txt on 2026-04-08.",
+    "Data has been normalized into modular files for easier maintenance."
+  ]
+}

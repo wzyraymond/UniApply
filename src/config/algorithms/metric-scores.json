@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "metrics": {
+    "academic": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "Ranking",
+          "field": "ranking.value",
+          "transform": "rank_score",
+          "weight": 0.52,
+          "params": {
+            "defaultWhenMissing": 60,
+            "logBaseOffset": 102,
+            "logMultiplier": 16.5,
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        {
+          "label": "Student Faculty Ratio",
+          "field": "studentFacultyRatio",
+          "transform": "inverse_linear",
+          "weight": 0.2,
+          "params": {
+            "best": 4,
+            "worst": 30,
+            "minimum": 35,
+            "maximum": 100,
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Nobel Laureates",
+          "field": "nobelLaureates",
+          "transform": "log_scale",
+          "weight": 0.13,
+          "params": {
+            "max": 30,
+            "minimum": 25,
+            "maximum": 100,
+            "defaultWhenMissing": 35
+          }
+        },
+        {
+          "label": "Major Breadth",
+          "field": "derived.majorCount",
+          "transform": "linear",
+          "weight": 0.15,
+          "params": {
+            "min": 1,
+            "max": 8,
+            "minimum": 40,
+            "maximum": 92,
+            "defaultWhenMissing": 55
+          }
+        }
+      ]
+    },
+    "safety": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "City Development",
+          "field": "cityDevelopment",
+          "transform": "pass_through",
+          "weight": 0.5,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Chinese Friendly",
+          "field": "chineseFriendly",
+          "transform": "pass_through",
+          "weight": 0.3,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Weather Comfort",
+          "field": "derived.weatherComfort",
+          "transform": "pass_through",
+          "weight": 0.2,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        }
+      ]
+    },
+    "value": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "Tuition Affordability",
+          "field": "derived.tuitionMidUsd",
+          "transform": "inverse_linear",
+          "weight": 0.5,
+          "params": {
+            "best": 0,
+            "worst": 85000,
+            "minimum": 20,
+            "maximum": 100,
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Ranking",
+          "field": "ranking.value",
+          "transform": "rank_score",
+          "weight": 0.25,
+          "params": {
+            "defaultWhenMissing": 60,
+            "logBaseOffset": 102,
+            "logMultiplier": 16.5,
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        {
+          "label": "City Development",
+          "field": "cityDevelopment",
+          "transform": "pass_through",
+          "weight": 0.15,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Chinese Friendly",
+          "field": "chineseFriendly",
+          "transform": "pass_through",
+          "weight": 0.1,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        }
+      ]
+    },
+    "employment": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "Ranking",
+          "field": "ranking.value",
+          "transform": "rank_score",
+          "weight": 0.34,
+          "params": {
+            "defaultWhenMissing": 60,
+            "logBaseOffset": 102,
+            "logMultiplier": 16.5,
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        {
+          "label": "City Development",
+          "field": "cityDevelopment",
+          "transform": "pass_through",
+          "weight": 0.21,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "Local Companies",
+          "field": "derived.companiesCount",
+          "transform": "linear",
+          "weight": 0.25,
+          "params": {
+            "min": 0,
+            "max": 6,
+            "minimum": 35,
+            "maximum": 92,
+            "defaultWhenMissing": 50
+          }
+        },
+        {
+          "label": "City Industries",
+          "field": "derived.industriesCount",
+          "transform": "linear",
+          "weight": 0.1,
+          "params": {
+            "min": 0,
+            "max": 6,
+            "minimum": 35,
+            "maximum": 88,
+            "defaultWhenMissing": 50
+          }
+        },
+        {
+          "label": "Chinese Friendly",
+          "field": "chineseFriendly",
+          "transform": "pass_through",
+          "weight": 0.1,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        }
+      ]
+    },
+    "internship": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "Local Companies",
+          "field": "derived.companiesCount",
+          "transform": "linear",
+          "weight": 0.35,
+          "params": {
+            "min": 0,
+            "max": 6,
+            "minimum": 35,
+            "maximum": 96,
+            "defaultWhenMissing": 50
+          }
+        },
+        {
+          "label": "City Industries",
+          "field": "derived.industriesCount",
+          "transform": "linear",
+          "weight": 0.25,
+          "params": {
+            "min": 0,
+            "max": 6,
+            "minimum": 35,
+            "maximum": 92,
+            "defaultWhenMissing": 50
+          }
+        },
+        {
+          "label": "City Development",
+          "field": "cityDevelopment",
+          "transform": "pass_through",
+          "weight": 0.2,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "School Population",
+          "field": "schoolPopulation",
+          "transform": "log_scale",
+          "weight": 0.1,
+          "params": {
+            "max": 70000,
+            "minimum": 30,
+            "maximum": 90,
+            "defaultWhenMissing": 55
+          }
+        },
+        {
+          "label": "Chinese Friendly",
+          "field": "chineseFriendly",
+          "transform": "pass_through",
+          "weight": 0.1,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        }
+      ]
+    },
+    "weather": {
+      "minimum": 0,
+      "maximum": 100,
+      "components": [
+        {
+          "label": "Weather Comfort",
+          "field": "derived.weatherComfort",
+          "transform": "pass_through",
+          "weight": 0.8,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        },
+        {
+          "label": "City Development",
+          "field": "cityDevelopment",
+          "transform": "pass_through",
+          "weight": 0.2,
+          "params": {
+            "defaultWhenMissing": 60
+          }
+        }
+      ]
+    }
+  }
+}
