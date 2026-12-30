@@ -10,6 +10,14 @@ The project is especially useful for international applicants who need to compar
 
 ![UniApply screenshot](https://github.com/user-attachments/assets/6c053488-fe30-4684-97f7-2b9d8c1d0d39)
 
+## Live Demo
+
+Try UniApply in your browser (no download needed):
+**https://wzyraymond.github.io/UniApply/**
+
+The web demo runs fully in the browser; data you enter stays in your
+browser storage. For the full desktop experience, use the Windows build below.
+
 ## Download
 
 Windows build: see the [latest release](https://github.com/wzyraymond/UniApply/releases/latest)
