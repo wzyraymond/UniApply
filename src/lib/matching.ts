@@ -1,4 +1,4 @@
-import matchingConfigJson from "../config/algorithms/matching.json";
+import matchingConfigJson from "../config/algorithms/matching.json" with { type: "json" };
 import type { StudentProfile } from "../types/profile";
 import type { ClimateBucket, UniversityRecord } from "../types/university";
 

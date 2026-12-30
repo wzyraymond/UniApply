@@ -6,6 +6,48 @@ UniApply is designed to help students manage the full university application jou
 
 The project is especially useful for international applicants who need to compare many universities, manage long application cycles, work across Chinese and English materials, and keep sensitive application information organized locally.
 
+![UniApply screenshot](https://github.com/user-attachments/assets/0548fba8-5dae-4411-b40f-7472d4702ad2)
+
+![UniApply screenshot](https://github.com/user-attachments/assets/6c053488-fe30-4684-97f7-2b9d8c1d0d39)
+
+## Download
+
+Windows build: see the [latest release](https://github.com/wzyraymond/UniApply/releases/latest)
+(`UniApply-v1.02.zip`). Extract the zip and run the UniApply executable.
+The build is not code-signed yet, so Windows SmartScreen may show a warning.
+
+## Run from source
+
+Requires Node.js 24+.
+
+```bash
+npm ci
+npm test          # unit tests for scoring / matching / formatting
+npm run dev       # Vite dev server + Electron
+npm run build     # production build + Windows installer (electron-builder)
+```
+
+## Data and limitations
+
+- Bundled dataset: 526 universities with rankings, tuition, climate, and
+  major information, assembled from public sources (including QS and
+  U.S. News rankings) by the scripts in `scripts/`. Data may be outdated
+  or incomplete; always verify deadlines and requirements on official
+  university websites.
+- Matching and overall scores are heuristic planning aids, not admission
+  predictions.
+- All applicant data stays on the local machine. The optional AI features
+  use a bring-your-own-key model: requests go directly from the app to the
+  provider endpoint the user configures.
+- Windows only for now; the installer is unsigned.
+
+## Development disclosure
+
+UniApply was developed by Raymond Wan with AI-assisted coding tools.
+Product decisions, data curation, testing, and release packaging are the
+author's; AI assistance is disclosed here and in application materials
+where required.
+
 ---
 
 ## Problem

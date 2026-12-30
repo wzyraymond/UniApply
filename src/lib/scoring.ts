@@ -1,4 +1,4 @@
-import overallScoreConfig from "../config/algorithms/overall-score.json";
+import overallScoreConfig from "../config/algorithms/overall-score.json" with { type: "json" };
 import type { ScoreDimension, UniversityRecord } from "../types/university";
 
 type OverallScoreConfig = {

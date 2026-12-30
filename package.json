@@ -26,7 +26,8 @@
     "school:add": "node scripts/add-school.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "package:user:installer": "electron-builder --config build-config/user-installer.json --win nsis --publish never"
+    "package:user:installer": "electron-builder --config build-config/user-installer.json --win nsis --publish never",
+    "test": "node --test \"tests/*.test.mjs\""
   },
   "dependencies": {
     "clsx": "^2.1.1",
