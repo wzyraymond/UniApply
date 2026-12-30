@@ -1,4 +1,4 @@
-import overallScoreConfig from "./algorithms/overall-score.json";
+import overallScoreConfig from "./algorithms/overall-score.json" with { type: "json" };
 
 type LegacyCompatibleOverallConfig = {
   rankToScore: {
