@@ -41,12 +41,6 @@ npm run build     # production build + Windows installer (electron-builder)
   provider endpoint the user configures.
 - Windows only for now; the installer is unsigned.
 
-## Development disclosure
-
-UniApply was developed by Raymond Wan with AI-assisted coding tools.
-Product decisions, data curation, testing, and release packaging are the
-author's; AI assistance is disclosed here and in application materials
-where required.
 
 ---
 
