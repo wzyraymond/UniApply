@@ -4305,6 +4305,22 @@ const exactTextTranslations = new Map<string, string>([
   ["麻省大学纪念医疗中心", "UMass Memorial Medical Center"],
   ["黄石国家公园科研中心", "Yellowstone National Park Research Center"],
   ["黑莓", "BlackBerry"],
+  ["🌱 春", "🌱 Spring"],
+  ["☀️ 夏", "☀️ Summer"],
+  ["🍁 秋", "🍁 Autumn"],
+  ["❄️ 冬", "❄️ Winter"],
+  ["所，", ", "],
+  ["最多", "up to "],
+  ["基本信息", "Basic Info"],
+  ["学术背景", "Academic Background"],
+  ["活动概览", "Activities Overview"],
+  ["竞赛与奖项", "Competitions & Awards"],
+  ["科研/实习/夏校", "Research/Internships/Summer Programs"],
+  ["目标与偏好", "Goals & Preferences"],
+  ["文书材料", "Documents"],
+  ["个）", ")"],
+  ["（0个）", "(0)"],
+  ["目标国家", "Target Countries"],
 ]);
 
 const placeholderTranslations = new Map<string, string>([
