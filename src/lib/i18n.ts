@@ -695,6 +695,30 @@ const exactTextTranslations = new Map<string, string>([
   ["🧵 单线时间轴（阶段三）", "🧵 Single Timeline (Stage 3)"],
   ["🧾 最终申请季总结", "🧾 Final Application Season Summary"],
   ["🧾 背景录入（本地保存）", "🧾 Background Entry (saved locally)"],
+  ["多校对比（最多6所）", "Compare Schools (up to 6)"],
+  ["录取率", "Acceptance Rate"],
+  ["当日任务", "Tasks for This Day"],
+  ["通用材料", "General Materials"],
+  ["主文书", "Main Essay"],
+  ["补充文书", "Supplemental Essays"],
+  ["推荐信", "Recommendation Letters"],
+  ["简历与活动", "Resume & Activities"],
+  ["马来西亚", "Malaysia"],
+  ["中国大陆", "Mainland China"],
+  ["中国台湾", "Taiwan"],
+  ["春", "Spring"],
+  ["夏", "Summer"],
+  ["秋", "Autumn"],
+  ["冬", "Winter"],
+  ["QS 暂无", "QS n/a"],
+  ["直接说你的需求，AI 自动转成筛选条件和国家偏好。", "Describe what you want; AI turns it into filters and country preferences."],
+  ["总结内容基于阶段一到阶段五的全部本地数据实时生成，包含申请时间线、完整活动/BG 列表与录取结论，可导出为 PDF/HTML。", "Generated in real time from all local data across stages 1-5, including the application timeline, full activity/background list, and decision conclusions. Exportable as PDF/HTML."],
+  ["阶段五会把每所申请学校的最终状态统一管理，并联动日历中的 WL/Defer 跟进日期。", "Stage 5 manages the final status of every application and syncs WL/Defer follow-up dates with the calendar."],
+  ["这里会把你所有申请轮次的截止日期汇总成倒计时卡片，并按紧急程度排序。", "All application round deadlines are gathered here as countdown cards, sorted by urgency."],
+  ["支持批量导入：粘贴校名（每行一所，或用逗号/分号分隔）后一键导入。", "Batch import supported: paste school names (one per line, or separated by commas/semicolons) and import in one click."],
+  ["总申请学校", "Total Applications"],
+  ["结果更新率", "Result Update Rate"],
+  ["过程数据", "Process Data"],
 ]);
 
 const placeholderTranslations = new Map<string, string>([
@@ -720,7 +744,7 @@ const textRules: ReplacementRule[] = [
     replace: (m) => `Data updated: ${m[1]} | ${m[2]} schools loaded`,
   },
   {
-    pattern: /^(\d+)\s+个国家正在可视化$/,
+    pattern: /^(\d+)\s*个国家正在可视化$/,
     replace: (m) => `${m[1]} countries visualized`,
   },
   {
@@ -839,6 +863,39 @@ const textRules: ReplacementRule[] = [
   {
     pattern: /^综合评分 (\d+)$/,
     replace: (m) => `Overall score ${m[1]}`,
+  },
+
+  {
+    pattern: /^数据更新时间：(.+)[|｜]共加载\s*(\d+)\s*所学校$/,
+    replace: (m) => `Data updated: ${m[1]} | ${m[2]} schools loaded`,
+  },
+  {
+    pattern: /^收藏学校（(\d+)）$/,
+    replace: (m) => `Favorites (${m[1]})`,
+  },
+  {
+    pattern: /^Essay Progress：已上传(\d+)\/(\d+)篇，剩余(\d+)篇$/,
+    replace: (m) => `Essay Progress: ${m[1]}/${m[2]} uploaded, ${m[3]} remaining`,
+  },
+  {
+    pattern: /^当前卡片数据：总申请(\d+)所，Offer(\d+)所，Defer(\d+)所，Waitlist(\d+)所，Reject(\d+)所。$/,
+    replace: (m) => `Card data: ${m[1]} applications, ${m[2]} offers, ${m[3]} defers, ${m[4]} waitlists, ${m[5]} rejects.`,
+  },
+  {
+    pattern: /^(\d{4})年(\d{1,2})月$/,
+    replace: (m) => `${m[1]}-${m[2].padStart(2, "0")}`,
+  },
+  {
+    pattern: /^周(Sun|Mon|Tue|Wed|Thu|Fri|Sat)$/,
+    replace: (m) => m[1],
+  },
+  {
+    pattern: /^(\d+(?:\.\d+)?)万$/,
+    replace: (m) => `${(parseFloat(m[1]) * 10).toFixed(0)}k`,
+  },
+  {
+    pattern: /^(.+) \((MYS|CHN|TWN|HKG)\)$/,
+    replace: (m) => ({ MYS: "Malaysia (MYS)", CHN: "Mainland China (CHN)", TWN: "Taiwan (TWN)", HKG: "Hong Kong (HKG)" })[m[2]] ?? m[0],
   },
 ];
 
