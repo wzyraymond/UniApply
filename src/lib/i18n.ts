@@ -3212,6 +3212,11 @@ function normalizeText(value: string): string {
   return value.replace(/\s+/g, " ").trim();
 }
 
+const phraseEntries = [...exactTextTranslations.entries()]
+  .filter(([zh]) => /[\u4e00-\u9fff]/.test(zh) && zh.length >= 2)
+  .sort((a, b) => b[0].length - a[0].length);
+const phraseCache = new Map<string, string | null>();
+
 function translateText(value: string): string | null {
   const normalized = normalizeText(value);
   if (!normalized) return null;
@@ -3220,6 +3225,21 @@ function translateText(value: string): string | null {
   for (const rule of textRules) {
     const match = normalized.match(rule.pattern);
     if (match) return value.replace(normalized, rule.replace(match));
+  }
+  const cached = phraseCache.get(normalized);
+  if (cached !== undefined) {
+    return cached === null ? null : value.replace(normalized, cached);
+  }
+  if (/[\u4e00-\u9fff]/.test(normalized)) {
+    let replaced = normalized;
+    for (const [zh, en] of phraseEntries) {
+      if (replaced.includes(zh)) {
+        replaced = replaced.split(zh).join(en);
+      }
+    }
+    const result = replaced !== normalized ? replaced : null;
+    phraseCache.set(normalized, result);
+    return result === null ? null : value.replace(normalized, result);
   }
   if (/[、；;]/.test(normalized)) {
     const parts = normalized.split(/[、；;]/).map((part) => part.trim());
